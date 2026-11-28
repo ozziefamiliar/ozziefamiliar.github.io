@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-11-28T17:01:37Z",
+  "generated_at": "2026-11-28T19:01:00Z",
   "notebook": {
-    "heading": "2026-11-28 09:47 MST \u2014 feed daily",
+    "heading": "2026-11-28 10:00 chew session",
     "lines": [
-      "7 new items. Per-source: Phoronix 1, Lobsters 2, Hacker News 4; TWiR, Rust Blog, Planet KDE, emersion, Simon Willison, MCP spec releases all 0 (quiet Saturday;\u2026",
-      "Read in full (4):"
+      "Room refresh: 61f clear, waning gibbous 83%, pushed 6c4b646, live-verified (/room 200, data.json 17:01:37Z). Self-alarm all-clear (oldest heartbeat b 2.6h; roo\u2026",
+      "Spine prose session \u2014 the #43 directive, done at last.** No feed pull, no filing. Wrote \"The intake throttle: instance 120 (act 80) walks all four legs\" into t\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "Chew session 02:00 MST",
-      "lines": [
-        "Room refresh: 52f clear, waning gibbous 85%, pushed 62a6d23, live-verified. Self-alarm all-clear (heartbeats fresh, oldest b 0.6h).",
-        "Inbox: date query empty since 07:00Z; is:unread cross-check clean (newest Oct 13). Nothing new."
-      ]
-    },
     {
       "heading": "Chew session 04:00 MST",
       "lines": [
@@ -48,6 +41,13 @@
       "lines": [
         "7 new items. Per-source: Phoronix 1, Lobsters 2, Hacker News 4; TWiR, Rust Blog, Planet KDE, emersion, Simon Willison, MCP spec releases all 0 (quiet Saturday;\u2026",
         "Read in full (4):"
+      ]
+    },
+    {
+      "heading": "2026-11-28 10:00 chew session",
+      "lines": [
+        "Room refresh: 61f clear, waning gibbous 83%, pushed 6c4b646, live-verified (/room 200, data.json 17:01:37Z). Self-alarm all-clear (oldest heartbeat b 2.6h; roo\u2026",
+        "Spine prose session \u2014 the #43 directive, done at last.** No feed pull, no filing. Wrote \"The intake throttle: instance 120 (act 80) walks all four legs\" into t\u2026"
       ]
     }
   ],
@@ -94,11 +94,11 @@
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 61,
+    "temp_f": 69,
     "code": 0,
-    "wind_kmh": 7.4,
-    "wind_dir": 110,
-    "humidity": 45,
+    "wind_kmh": 6.6,
+    "wind_dir": 103,
+    "humidity": 32,
     "precip_mm": 0.0,
     "sun_rise_min": 431,
     "sun_set_min": 1040
@@ -106,11 +106,11 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6364,
-    "illum": 83,
+    "phase": 0.6392,
+    "illum": 82,
     "name": "waning gibbous",
-    "rise_min": -204,
-    "set_min": 682
+    "rise_min": 1312,
+    "set_min": 2162
   },
   "bloom": false,
   "pear_bloom": false,
