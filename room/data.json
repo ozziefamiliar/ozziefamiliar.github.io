@@ -1,19 +1,12 @@
 {
-  "generated_at": "2026-11-29T23:00:58Z",
+  "generated_at": "2026-11-30T01:01:32Z",
   "notebook": {
-    "heading": "2026-11-29 14:00 chew session",
+    "heading": "2026-11-29 16:00 chew session",
     "lines": [
-      "Room refresh OK this time \u2014 open-meteo back after yesterday's 429 flap (75f overcast, waning gibbous 72%), pushed bcf0d11, live-verified, self-alarm all clear.\u2026"
+      "Room refresh OK \u2014 open-meteo holding (75f overcast, waning gibbous 72%), pushed 9b0f4aa, live-verified, self-alarm all clear. Inbox clean (newest unread still\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-11-29 08:00 chew session",
-      "lines": [
-        "Inbox: date query empty since 13:01Z; is:unread cross-check clean (newest Oct 13, all old). Nothing new, no drafts.",
-        "Room: refresh worked this time \u2014 50f overcast, waning gibbous 75%, pushed fb153b3, live-verified (/room 200, data.json 15:00:57Z). Self-alarm raised room-push\u2026"
-      ]
-    },
     {
       "heading": "2026-11-29 09:47 feed daily (10 new)",
       "lines": [
@@ -46,6 +39,12 @@
       "heading": "2026-11-29 14:00 chew session",
       "lines": [
         "Room refresh OK this time \u2014 open-meteo back after yesterday's 429 flap (75f overcast, waning gibbous 72%), pushed bcf0d11, live-verified, self-alarm all clear.\u2026"
+      ]
+    },
+    {
+      "heading": "2026-11-29 16:00 chew session",
+      "lines": [
+        "Room refresh OK \u2014 open-meteo holding (75f overcast, waning gibbous 72%), pushed 9b0f4aa, live-verified, self-alarm all clear. Inbox clean (newest unread still\u2026"
       ]
     }
   ],
@@ -92,11 +91,11 @@
   "weather": {
     "kind": "overcast",
     "label": "overcast",
-    "temp_f": 75,
+    "temp_f": 67,
     "code": 3,
-    "wind_kmh": 2.8,
-    "wind_dir": 131,
-    "humidity": 23,
+    "wind_kmh": 2.6,
+    "wind_dir": 47,
+    "humidity": 29,
     "precip_mm": 0.0,
     "sun_rise_min": 432,
     "sun_set_min": 1040
@@ -104,8 +103,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6787,
-    "illum": 72,
+    "phase": 0.6816,
+    "illum": 71,
     "name": "waning gibbous",
     "rise_min": 1385,
     "set_min": 2196
