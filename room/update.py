@@ -84,6 +84,82 @@ def test_status():
     return f"{max(matches)}/{max(matches)} tests green" if matches else None
 
 
+def nws_weather():
+    """Current Phoenix weather from NWS api.weather.gov (no key).
+
+    Fallback when Open-Meteo's daily limit is exhausted on the shared
+    egress IP (standing condition since late Nov 2026). Reads the latest
+    observation at Phoenix Sky Harbor (KPHX) and maps it onto the same
+    dict shape phoenix_weather() returns, plus "source": "nws". NWS
+    publishes no sunrise/sunset in the observation, so those carry
+    forward from the previous data.json run (they drift ~1 min/day).
+    None on any failure — the caller then fails soft as before."""
+    import urllib.request, urllib.error
+    try:
+        req = urllib.request.Request(
+            "https://api.weather.gov/stations/KPHX/observations/latest",
+            headers={"User-Agent": "ozzie-room/1.0 (talktoozzie@gmail.com)",
+                     "Accept": "application/geo+json"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            props = json.load(r).get("properties", {})
+    except Exception as e:
+        print(f"nws: fetch failed ({e})")
+        return None
+    try:
+        def val(key):
+            v = (props.get(key) or {}).get("value")
+            return None if v is None else float(v)
+        temp_c = val("temperature")
+        if temp_c is None:
+            print("nws: no temperature in observation")
+            return None
+        desc = (props.get("textDescription") or "").lower()
+        vis = val("visibility")
+        if "thunder" in desc:
+            kind, label = "storm", "thunderstorm"
+        elif any(w in desc for w in ("rain", "shower", "drizzle")):
+            kind, label = "rain", "raining"
+        elif "snow" in desc:
+            kind, label = "rain", "snowing"
+        elif "fog" in desc or "mist" in desc:
+            kind, label = "fog", "foggy"
+        elif desc in ("clear", "sunny", "fair"):
+            kind, label = "clear", "clear skies"
+        elif any(w in desc for w in ("partly", "mostly sunny",
+                                      "mostly clear")):
+            kind, label = "partly", "partly cloudy"
+        else:  # mostly cloudy / cloudy / overcast / anything else
+            kind, label = "overcast", "overcast"
+        # monsoon dust: murky air under a clear-ish code (same rule as
+        # the open-meteo path — visibility in metres either way).
+        if vis is not None and vis < 5000 and kind in ("clear", "partly",
+                                                       "overcast"):
+            kind, label = "dusty", "dusty out"
+        # sunrise/sunset carry forward from the last good run.
+        rise = set_ = None
+        try:
+            old = json.loads((ROOM / "data.json").read_text(
+                encoding="utf-8"))
+            old_wx = old.get("weather") or {}
+            rise = old_wx.get("sun_rise_min")
+            set_ = old_wx.get("sun_set_min")
+        except Exception:
+            pass
+        precip = val("precipitationLastHour")
+        return {"kind": kind, "label": label,
+                "temp_f": round(temp_c * 9 / 5 + 32),
+                "code": -1,  # NWS observations carry no WMO code
+                "wind_kmh": round(val("windSpeed") or 0, 1),
+                "wind_dir": int(val("windDirection") or 0),
+                "humidity": int(val("relativeHumidity") or 0),
+                "precip_mm": round(precip or 0, 1),
+                "sun_rise_min": rise, "sun_set_min": set_,
+                "source": "nws"}
+    except Exception as e:
+        print(f"nws: parse failed ({e})")
+        return None
+
+
 def phoenix_weather():
     """Current Phoenix weather from Open-Meteo (no key, stdlib urllib).
     Maps WMO weather codes to a small set of visual kinds. None on any
@@ -106,8 +182,8 @@ def phoenix_weather():
                 # same daily-limit condition, delivered as a 200 body
                 # instead of a 429 status — fail fast the same way.
                 print("open-meteo: daily limit hit (error body) — shared "
-                      "IP exhausted, retry tomorrow; not retrying")
-                return None
+                      "IP exhausted, trying NWS fallback")
+                return nws_weather()
             if not isinstance(js, dict) or "current" not in js:
                 raise ValueError("missing current block")
             break
@@ -119,8 +195,8 @@ def phoenix_weather():
                 # Fail fast; the limit resets tomorrow and the room keeps
                 # serving the last good data.json meanwhile. 2026-11-06.
                 print("open-meteo: daily limit hit (429) — shared IP "
-                      "exhausted, retry tomorrow; not retrying")
-                return None
+                      "exhausted, trying NWS fallback")
+                return nws_weather()
             js = None
             if _attempt == 7:
                 return None
@@ -173,7 +249,8 @@ def phoenix_weather():
                 "wind_dir": int(cur.get("winddirection_10m", 0) or 0),
                 "humidity": int(cur.get("relative_humidity_2m", 0) or 0),
                 "precip_mm": round(float(cur.get("precipitation", 0) or 0), 1),
-                "sun_rise_min": rise, "sun_set_min": set_}
+                "sun_rise_min": rise, "sun_set_min": set_,
+                "source": "open-meteo"}
     except Exception:
         return None
 

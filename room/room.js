@@ -1195,6 +1195,9 @@
     window.__wxWindDir = (wx && typeof wx.wind_dir === "number") ? wx.wind_dir : 0;
     window.__wxTemp = (wx && typeof wx.temp_f === "number") ? wx.temp_f : 0;
     window.__wxHumidity = (wx && typeof wx.humidity === "number") ? wx.humidity : 0;
+    /* weather source: open-meteo normally, nws when the shared-IP daily
+       limit bit and update.py fell back — the label + terminal wear it */
+    window.__wxSource = (wx && wx.source) || "open-meteo";
     /* the real sunrise/sunset in minutes-of-day — gates the alpenglow */
     window.__sunRiseMin = (wx && typeof wx.sun_rise_min === "number")
       ? wx.sun_rise_min : null;
@@ -1224,7 +1227,8 @@
     var label = document.getElementById("wx-label");
     if (wx && wx.label) {
       label.style.display = "block";
-      label.textContent = wx.temp_f + "\u00b0f \u00b7 " + wx.label;
+      label.textContent = wx.temp_f + "\u00b0f \u00b7 " + wx.label
+        + ((wx.source && wx.source !== "open-meteo") ? " \u00b7 " + wx.source : "");
     } else {
       label.style.display = "none";
     }
@@ -1657,7 +1661,10 @@
     var t = Math.round(window.__wxTemp || 0);
     var k = window.__wxKind || "clear";
     var w = Math.round(window.__wxWind || 0);
-    var lines = t + "\u00b0f " + k + "\nwind " + w + "km/h";
+    var src = window.__wxSource || "open-meteo";
+    var lines = t + "\u00b0f " + k
+      + (src !== "open-meteo" ? " \u00b7 " + src : "")
+      + "\nwind " + w + "km/h";
     /* the lunar line: real phase + illumination + the moonrise/moonset
        pair update.py's ephemeris governs the pool by. no new gate — it
        rides the same __moonData paintMoon stashes, so set
