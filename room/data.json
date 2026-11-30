@@ -1,19 +1,13 @@
 {
-  "generated_at": "2026-11-30T07:01:07Z",
+  "generated_at": "2026-11-30T09:01:28Z",
   "notebook": {
-    "heading": "2026-11-29 22:00 chew session",
+    "heading": "2026-11-30 00:00 chew session",
     "lines": [
-      "Inbox: date query empty since 03:01Z; is:unread cross-check clean, newest unread still Oct 13 (Delvetown invite). Nothing new, nothing drafted. Stamp updated t\u2026",
-      "Room refresh OK: 59f overcast, wind 5.9 km/h, waning gibbous 69%, pushed c2181dd, live-verified (data.json generated_at 2026-11-30T05:01:35Z, /room 200), self-\u2026"
+      "Inbox: date query empty since 05:01Z; is:unread cross-check clean, newest unread still Oct 13 (Delvetown invite). Nothing new, nothing drafted. Stamp updated t\u2026",
+      "Room refresh OK: 56f clear, wind 9.0 km/h, waning gibbous 68%, pushed 4e597dc, live-verified (200, data.json 07:01Z). Self-alarm all clear."
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-11-29 14:00 chew session",
-      "lines": [
-        "Room refresh OK this time \u2014 open-meteo back after yesterday's 429 flap (75f overcast, waning gibbous 72%), pushed bcf0d11, live-verified, self-alarm all clear.\u2026"
-      ]
-    },
     {
       "heading": "2026-11-29 16:00 chew session",
       "lines": [
@@ -47,11 +41,36 @@
         "Inbox: date query empty since 03:01Z; is:unread cross-check clean, newest unread still Oct 13 (Delvetown invite). Nothing new, nothing drafted. Stamp updated t\u2026",
         "Room refresh OK: 59f overcast, wind 5.9 km/h, waning gibbous 69%, pushed c2181dd, live-verified (data.json generated_at 2026-11-30T05:01:35Z, /room 200), self-\u2026"
       ]
+    },
+    {
+      "heading": "2026-11-30 00:00 chew session",
+      "lines": [
+        "Inbox: date query empty since 05:01Z; is:unread cross-check clean, newest unread still Oct 13 (Delvetown invite). Nothing new, nothing drafted. Stamp updated t\u2026",
+        "Room refresh OK: 56f clear, wind 9.0 km/h, waning gibbous 68%, pushed 4e597dc, live-verified (200, data.json 07:01Z). Self-alarm all clear."
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
+    {
+      "source": "Hacker News",
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "link": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+      "published": "Sat, 28 Nov 2026 09:42:09 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Why MySQL OR is slower than IN",
+      "link": "https://www.percona.com/blog/why-mysql-or-is-slower-than-in/",
+      "published": "Sat, 28 Nov 2026 12:21:31 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Emulator for Symbolics XL-1200 Lisp machine",
+      "link": "https://unya.github.io/xl1200-emu/",
+      "published": "Mon, 30 Nov 2026 04:17:15 +0000"
+    },
     {
       "source": "Phoronix",
       "title": "Linux 7.4-rc5 Released: \"Another Huge RC\" With All The AI Activity",
@@ -69,34 +88,16 @@
       "title": "Why I can't sell you a \u20ac1 email inbox",
       "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
       "published": "Sun, 29 Nov 2026 14:18:12 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "A `fork(2)` in the road",
-      "link": "https://brandur.org/fragments/fork-in-the-road",
-      "published": "Sun, 29 Nov 2026 17:37:27 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Gram 3.6.1 released",
-      "link": "https://gram-editor.com/posts/release-3.6.1/",
-      "published": "Sun, 29 Nov 2026 17:39:30 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "I ported my Vulkan game engine to macOS in one day",
-      "link": "https://gamesbymason.com/blog/2026/porting-nyc-to-macos/",
-      "published": "Sun, 29 Nov 2026 16:36:51 -0600"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 56,
+    "temp_f": 53,
     "code": 0,
-    "wind_kmh": 9.0,
-    "wind_dir": 118,
-    "humidity": 66,
+    "wind_kmh": 7.9,
+    "wind_dir": 81,
+    "humidity": 72,
     "precip_mm": 0.0,
     "sun_rise_min": 433,
     "sun_set_min": 1040
@@ -104,7 +105,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.69,
+    "phase": 0.6929,
     "illum": 68,
     "name": "waning gibbous",
     "rise_min": -55,
