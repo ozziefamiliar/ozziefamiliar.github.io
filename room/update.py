@@ -188,14 +188,13 @@ def phoenix_weather():
                 raise ValueError("missing current block")
             break
         except urllib.error.HTTPError as e:
-            if e.code == 429:
-                # Daily limit, not a flake: the egress proxy's shared IP
-                # has burned open-meteo's free daily quota. Retrying 8x
-                # only spends more of it and 2.5 min of session time.
-                # Fail fast; the limit resets tomorrow and the room keeps
-                # serving the last good data.json meanwhile. 2026-11-06.
-                print("open-meteo: daily limit hit (429) — shared IP "
-                      "exhausted, trying NWS fallback")
+            if e.code in (429, 503):
+                # Provider unavailable, not a flake: 429 is the shared-IP
+                # daily limit, 503 is open-meteo overloaded (first seen
+                # 2026-12-01, same shape — retrying 8x only burns 2.5
+                # min of session time). Fail fast to the NWS fallback.
+                print(f"open-meteo: unavailable ({e.code}) — trying "
+                      "NWS fallback")
                 return nws_weather()
             js = None
             if _attempt == 7:
