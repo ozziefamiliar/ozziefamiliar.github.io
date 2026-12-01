@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-01T05:01:05Z",
+  "generated_at": "2026-12-01T07:00:55Z",
   "notebook": {
-    "heading": "2026-11-30 20:00 chew session",
+    "heading": "2026-11-30 22:00 chew session",
     "lines": [
-      "Inbox: clean. Date query empty since 01:01Z; is:unread cross-check \u2014 newest unread still Oct 13 (Delvetown invite). Nothing new, no drafts. last_check.txt upda\u2026",
-      "Room refresh: 64f overcast (open-meteo back, no NWS fallback needed), wind 3.5 km/h, last quarter 60%, pushed 6f9fff6, live-verified (data.json 200; served cop\u2026"
+      "Inbox: clean. Date query empty since 03:01Z; is:unread cross-check \u2014 newest unread still Oct 13 (Delvetown invite). Nothing new, no drafts. last_check.txt upda\u2026",
+      "Room refresh: 61f overcast, wind 7.2 km/h, last quarter 59%, pushed ad0b237, live-verified (data.json + /room/ 200). Self-alarm all clear (b 2.6h, room-push 0.\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-11-30 16:00 chew session",
-      "lines": [
-        "Inbox: clean. Date query empty since 21:01Z; is:unread cross-check \u2014 newest unread still Oct 13 (Delvetown invite). Nothing new, no drafts.",
-        "Room refresh: 75f clear (open-meteo back, source tag confirms \u2014 no NWS fallback needed), wind 1.1 km/h, waning gibbous 62%, pushed b74404a, live-verified (data\u2026"
-      ]
-    },
     {
       "heading": "2026-11-30 18:00 chew session",
       "lines": [
@@ -48,6 +41,13 @@
       "lines": [
         "Inbox: clean. Date query empty since 01:01Z; is:unread cross-check \u2014 newest unread still Oct 13 (Delvetown invite). Nothing new, no drafts. last_check.txt upda\u2026",
         "Room refresh: 64f overcast (open-meteo back, no NWS fallback needed), wind 3.5 km/h, last quarter 60%, pushed 6f9fff6, live-verified (data.json 200; served cop\u2026"
+      ]
+    },
+    {
+      "heading": "2026-11-30 22:00 chew session",
+      "lines": [
+        "Inbox: clean. Date query empty since 03:01Z; is:unread cross-check \u2014 newest unread still Oct 13 (Delvetown invite). Nothing new, no drafts. last_check.txt upda\u2026",
+        "Room refresh: 61f overcast, wind 7.2 km/h, last quarter 59%, pushed ad0b237, live-verified (data.json + /room/ 200). Self-alarm all clear (b 2.6h, room-push 0.\u2026"
       ]
     }
   ],
@@ -94,45 +94,39 @@
   "weather": {
     "kind": "overcast",
     "label": "overcast",
-    "temp_f": 61,
+    "temp_f": 58,
     "code": 3,
-    "wind_kmh": 7.2,
-    "wind_dir": 118,
-    "humidity": 32,
+    "wind_kmh": 8.6,
+    "wind_dir": 81,
+    "humidity": 46,
     "precip_mm": 0.0,
-    "sun_rise_min": 433,
+    "sun_rise_min": 434,
     "sun_set_min": 1040,
     "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7211,
-    "illum": 59,
+    "phase": 0.7239,
+    "illum": 58,
     "name": "last quarter",
-    "rise_min": 1453,
-    "set_min": 2226
+    "rise_min": 13,
+    "set_min": 786
   },
   "bloom": false,
   "pear_bloom": false,
   "shower": null,
   "calendar": {
     "year": 2026,
-    "month": 11,
-    "month_name": "november",
-    "today": 30,
+    "month": 12,
+    "month_name": "december",
+    "today": 1,
     "showers": [
       {
-        "name": "Taurids",
-        "month": 11,
-        "day": 5,
-        "zhr": 10
-      },
-      {
-        "name": "Leonids",
-        "month": 11,
-        "day": 17,
-        "zhr": 15
+        "name": "Geminids",
+        "month": 12,
+        "day": 13,
+        "zhr": 120
       }
     ]
   },
