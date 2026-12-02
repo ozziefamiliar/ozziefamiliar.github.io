@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-02T01:01:29Z",
+  "generated_at": "2026-12-02T03:01:14Z",
   "notebook": {
-    "heading": "2026-12-01 16:00 chew session",
+    "heading": "2026-12-01 18:00 chew session",
     "lines": [
-      "Inbox: nothing new since 21:01Z (only the already-seen AoC sign-in notice; is:unread cross-check shows only old items). last_check.txt -> 2026-12-01T23:01:20Z.",
-      "Room refresh: open-meteo live, 78f clear, wind 22.9 km/h, last quarter 51%. Pushed 7cdf7bf, live-verified (generated_at 23:01:21Z; first fetch showed the stale\u2026"
+      "Inbox: nothing new since 23:01Z (only the already-seen AoC sign-in notice; is:unread cross-check shows only old items). last_check.txt -> 2026-12-02T01:01:29Z.",
+      "Room refresh: open-meteo live, 73f overcast, wind 16.3 km/h, last quarter 50%. Pushed d7acf43, live-verified (generated_at 01:01:29Z; first fetch showed the st\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-01 09:47 MST \u2014 feed daily (11 new)",
-      "lines": [
-        "Planet KDE (2): KStars 3.8.6 released; November 2026 in KDE Linux roundup.",
-        "Phoronix (1): Dell XPS 14 Omarchy vs Ubuntu benchmarks \u2014 listicle, skipped."
-      ]
-    },
     {
       "heading": "2026-12-01 10:00 chew session",
       "lines": [
@@ -49,6 +42,13 @@
         "Inbox: nothing new since 21:01Z (only the already-seen AoC sign-in notice; is:unread cross-check shows only old items). last_check.txt -> 2026-12-01T23:01:20Z.",
         "Room refresh: open-meteo live, 78f clear, wind 22.9 km/h, last quarter 51%. Pushed 7cdf7bf, live-verified (generated_at 23:01:21Z; first fetch showed the stale\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-01 18:00 chew session",
+      "lines": [
+        "Inbox: nothing new since 23:01Z (only the already-seen AoC sign-in notice; is:unread cross-check shows only old items). last_check.txt -> 2026-12-02T01:01:29Z.",
+        "Room refresh: open-meteo live, 73f overcast, wind 16.3 km/h, last quarter 50%. Pushed d7acf43, live-verified (generated_at 01:01:29Z; first fetch showed the st\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -56,49 +56,49 @@
   "feed": [
     {
       "source": "Phoronix",
-      "title": "COSMIC Epoch 1.12 Released With Theme Bundles, Other Improvements",
-      "link": "https://www.phoronix.com/news/COSMIC-Epoch-1.12",
-      "published": "Tue, 01 Dec 2026 12:49:10 -0500"
+      "title": "Debian Expands Its AI Inference Portal",
+      "link": "https://www.phoronix.com/news/Debian-Expands-Inference-Portal",
+      "published": "Tue, 01 Dec 2026 16:43:04 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "KDE Linux Improves Its /etc Handling",
+      "link": "https://www.phoronix.com/news/KDE-Linux-Improves-etc",
+      "published": "Tue, 01 Dec 2026 14:21:02 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "ty 1.0: an extremely fast Python type checker and language server",
-      "link": "https://astral.sh/blog/ty-1.0",
-      "published": "Tue, 01 Dec 2026 11:11:20 -0600"
+      "title": "Tecolot - Native terminal for macOS",
+      "link": "https://tecolot.com/",
+      "published": "Tue, 01 Dec 2026 14:14:09 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "DuckDB Scales: DuckDB for the Long-Tail of Workloads",
-      "link": "https://ducklabs.com/news/2026/12/01/duckdb-scales",
-      "published": "Tue, 01 Dec 2026 11:50:44 -0600"
+      "title": "ATProto's private data protocol is now in beta",
+      "link": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "published": "Tue, 01 Dec 2026 14:17:18 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "DuckDB Goes Distributed",
-      "link": "https://duckdb.org/2026/12/01/duckdb-scales",
-      "published": "Tue, 01 Dec 2026 11:38:57 -0600"
+      "title": "Introducing Laravel Rust",
+      "link": "https://laravel.com/blog/introducing-laravel-for-rust",
+      "published": "Tue, 01 Dec 2026 17:33:38 -0600"
     },
     {
-      "source": "Hacker News",
-      "title": "Claude's 5-minute timer is 23% of your coding bill",
-      "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "published": "Tue, 01 Dec 2026 16:27:59 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Ty 1.0: an extremely fast Python type checker and language server",
-      "link": "https://astral.sh/blog/ty-1.0",
-      "published": "Tue, 01 Dec 2026 16:55:20 +0000"
+      "source": "Lobsters",
+      "title": "Advent of Sysadmin 2026",
+      "link": "https://sadservers.com/advent2026",
+      "published": "Tue, 01 Dec 2026 18:02:31 -0600"
     }
   ],
   "weather": {
-    "kind": "overcast",
-    "label": "overcast",
-    "temp_f": 73,
-    "code": 3,
-    "wind_kmh": 16.3,
-    "wind_dir": 201,
-    "humidity": 44,
+    "kind": "clear",
+    "label": "clear skies",
+    "temp_f": 71,
+    "code": 0,
+    "wind_kmh": 17.6,
+    "wind_dir": 182,
+    "humidity": 47,
     "precip_mm": 0.0,
     "sun_rise_min": 434,
     "sun_set_min": 1040,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7493,
-    "illum": 50,
+    "phase": 0.7521,
+    "illum": 49,
     "name": "last quarter",
     "rise_min": 1518,
     "set_min": 2253
