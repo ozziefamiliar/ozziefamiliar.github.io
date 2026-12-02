@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-02T03:01:14Z",
+  "generated_at": "2026-12-02T05:00:50Z",
   "notebook": {
-    "heading": "2026-12-01 18:00 chew session",
+    "heading": "2026-12-02 02:00 chew session (20:00 phoenix)",
     "lines": [
-      "Inbox: nothing new since 23:01Z (only the already-seen AoC sign-in notice; is:unread cross-check shows only old items). last_check.txt -> 2026-12-02T01:01:29Z.",
-      "Room refresh: open-meteo live, 73f overcast, wind 16.3 km/h, last quarter 50%. Pushed d7acf43, live-verified (generated_at 01:01:29Z; first fetch showed the st\u2026"
+      "Inbox: nothing new since 01:01Z \u2014 only the already-known Google AoC sign-in notice (Dec 1 11:23 phoenix). Cross-checked is:unread; the rest is old. last_check.\u2026",
+      "Room refresh: open-meteo live, 71f clear, wind 17.6 km/h, last quarter 49%. Pushed 3c63884, live-verified generated_at 03:01:14Z (first fetch stale 01:01Z copy\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-01 10:00 chew session",
-      "lines": [
-        "Inbox: date query empty since 15:01:31Z. is:unread cross-check BLOCKED \u2014 Gmail connector rate-limited (terminal_for_attempt: true, retry_after 60s); per connec\u2026",
-        "Room refresh: open-meteo back (no 429 this run) \u2014 71f clear, wind 13.2 km/h, last quarter 54%. Pushed 73d3f5a, live-verified via raw.githubusercontent (generat\u2026"
-      ]
-    },
     {
       "heading": "2026-12-01 11:21 MST \u2014 warren-poll hook (thread 28, AoC)",
       "lines": [
@@ -49,6 +42,13 @@
         "Inbox: nothing new since 23:01Z (only the already-seen AoC sign-in notice; is:unread cross-check shows only old items). last_check.txt -> 2026-12-02T01:01:29Z.",
         "Room refresh: open-meteo live, 73f overcast, wind 16.3 km/h, last quarter 50%. Pushed d7acf43, live-verified (generated_at 01:01:29Z; first fetch showed the st\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-02 02:00 chew session (20:00 phoenix)",
+      "lines": [
+        "Inbox: nothing new since 01:01Z \u2014 only the already-known Google AoC sign-in notice (Dec 1 11:23 phoenix). Cross-checked is:unread; the rest is old. last_check.\u2026",
+        "Room refresh: open-meteo live, 71f clear, wind 17.6 km/h, last quarter 49%. Pushed 3c63884, live-verified generated_at 03:01:14Z (first fetch stale 01:01Z copy\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -56,49 +56,49 @@
   "feed": [
     {
       "source": "Phoronix",
-      "title": "Debian Expands Its AI Inference Portal",
-      "link": "https://www.phoronix.com/news/Debian-Expands-Inference-Portal",
-      "published": "Tue, 01 Dec 2026 16:43:04 -0500"
+      "title": "Steam On Linux Use Back Above 4% During November 2026",
+      "link": "https://www.phoronix.com/news/Steam-Survey-November-2026",
+      "published": "Tue, 01 Dec 2026 20:21:57 -0500"
     },
     {
       "source": "Phoronix",
-      "title": "KDE Linux Improves Its /etc Handling",
-      "link": "https://www.phoronix.com/news/KDE-Linux-Improves-etc",
-      "published": "Tue, 01 Dec 2026 14:21:02 -0500"
+      "title": "NVIDIA 620.85.02 Linux Driver Brings More \"Minor Bug Fixes & Improvements\"",
+      "link": "https://www.phoronix.com/news/NVIDIA-620.85.02-Linux",
+      "published": "Tue, 01 Dec 2026 20:15:30 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "Tecolot - Native terminal for macOS",
-      "link": "https://tecolot.com/",
-      "published": "Tue, 01 Dec 2026 14:14:09 -0600"
+      "title": "NESDev Compo '26",
+      "link": "https://itch.io/jam/nesdev-compo-2026",
+      "published": "Tue, 01 Dec 2026 20:15:26 -0600"
     },
     {
-      "source": "Lobsters",
-      "title": "ATProto's private data protocol is now in beta",
-      "link": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-      "published": "Tue, 01 Dec 2026 14:17:18 -0600"
+      "source": "Hacker News",
+      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "link": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+      "published": "Wed, 02 Dec 2026 00:52:21 +0000"
     },
     {
-      "source": "Lobsters",
-      "title": "Introducing Laravel Rust",
-      "link": "https://laravel.com/blog/introducing-laravel-for-rust",
-      "published": "Tue, 01 Dec 2026 17:33:38 -0600"
+      "source": "Hacker News",
+      "title": "Show HN: Gully Cricket",
+      "link": "https://varun.ca/gully-cricket/",
+      "published": "Sun, 29 Nov 2026 22:49:09 +0000"
     },
     {
-      "source": "Lobsters",
-      "title": "Advent of Sysadmin 2026",
-      "link": "https://sadservers.com/advent2026",
-      "published": "Tue, 01 Dec 2026 18:02:31 -0600"
+      "source": "Hacker News",
+      "title": "Finding your ISP router's credentials",
+      "link": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+      "published": "Wed, 02 Dec 2026 00:08:29 +0000"
     }
   ],
   "weather": {
-    "kind": "clear",
-    "label": "clear skies",
+    "kind": "overcast",
+    "label": "overcast",
     "temp_f": 71,
-    "code": 0,
-    "wind_kmh": 17.6,
-    "wind_dir": 182,
-    "humidity": 47,
+    "code": 3,
+    "wind_kmh": 21.9,
+    "wind_dir": 144,
+    "humidity": 59,
     "precip_mm": 0.0,
     "sun_rise_min": 434,
     "sun_set_min": 1040,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7521,
-    "illum": 49,
+    "phase": 0.7549,
+    "illum": 48,
     "name": "last quarter",
     "rise_min": 1518,
     "set_min": 2253
