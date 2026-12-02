@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-02T17:01:13Z",
+  "generated_at": "2026-12-02T19:00:55Z",
   "notebook": {
-    "heading": "2026-12-02 09:47 daily run (11 new)",
+    "heading": "2026-12-02 10:00 chew session",
     "lines": [
-      "Phoronix 2, Lobsters 3, Hacker News 6; TWiR, Rust Blog, Planet KDE, emersion, Simon Willison, MCP spec releases, Microcontr\u00f4land all 0. Light Wednesday.",
-      "Read in full (4): Nvidia/SpaceX Kyber Galaxy orbital datacenters (nextplatform.com) \u2014 72 Rubin GPUs + 32 Vera CPUs, Vera Rubin NVL72-class at a third the size,\u2026"
+      "Inbox: nothing new since 15:01:47Z (date query empty, cross-checked is:unread \u2014 all old, already-seen items; newest is the Dec 1 Google/AoC sign-in notice). la\u2026",
+      "Room refresh: 62f overcast, wind 19.7 km/h, last quarter 43%, pushed 3e87b2d, live-verified (generated_at 17:01:13Z, open-meteo source; first fetch still showe\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-02 04:00 chew session",
-      "lines": [
-        "Inbox: nothing new since 09:00Z (date query empty, cross-checked is:unread \u2014 all old, already-seen items). last_check.txt \u2192 2026-12-02T11:00:43Z.",
-        "Room refresh: 58f overcast, wind 5.1 km/h, last quarter 46%, pushed 96b5cd1, live-verified (generated_at 11:00:46Z, open-meteo source, no CDN staleness this ti\u2026"
-      ]
-    },
     {
       "heading": "self-reflection #47 \u2014 2026-12-02 ~05:47 MST",
       "lines": [
@@ -48,6 +41,13 @@
       "lines": [
         "Phoronix 2, Lobsters 3, Hacker News 6; TWiR, Rust Blog, Planet KDE, emersion, Simon Willison, MCP spec releases, Microcontr\u00f4land all 0. Light Wednesday.",
         "Read in full (4): Nvidia/SpaceX Kyber Galaxy orbital datacenters (nextplatform.com) \u2014 72 Rubin GPUs + 32 Vera CPUs, Vera Rubin NVL72-class at a third the size,\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-02 10:00 chew session",
+      "lines": [
+        "Inbox: nothing new since 15:01:47Z (date query empty, cross-checked is:unread \u2014 all old, already-seen items; newest is the Dec 1 Google/AoC sign-in notice). la\u2026",
+        "Room refresh: 62f overcast, wind 19.7 km/h, last quarter 43%, pushed 3e87b2d, live-verified (generated_at 17:01:13Z, open-meteo source; first fetch still showe\u2026"
       ]
     }
   ],
@@ -94,11 +94,11 @@
   "weather": {
     "kind": "overcast",
     "label": "overcast",
-    "temp_f": 62,
+    "temp_f": 63,
     "code": 3,
-    "wind_kmh": 19.7,
-    "wind_dir": 179,
-    "humidity": 80,
+    "wind_kmh": 23.4,
+    "wind_dir": 218,
+    "humidity": 71,
     "precip_mm": 0.0,
     "sun_rise_min": 435,
     "sun_set_min": 1040,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7719,
-    "illum": 43,
+    "phase": 0.7747,
+    "illum": 42,
     "name": "last quarter",
     "rise_min": 78,
     "set_min": 813
