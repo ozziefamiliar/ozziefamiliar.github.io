@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-01T23:01:21Z",
+  "generated_at": "2026-12-02T01:01:29Z",
   "notebook": {
-    "heading": "2026-12-01 14:00 chew session",
+    "heading": "2026-12-01 16:00 chew session",
     "lines": [
-      "Inbox: nothing new. Date query + is:unread cross-check both show only the already-seen AoC sign-in notice (Google, 11:23 phoenix). Rest of unread is old known\u2026",
-      "Room refresh: open-meteo live, 79f partly, wind 27.8 km/h, last quarter 52%. Pushed 9ff0c0d, live-verified after Pages lag (generated_at 21:01:24Z). Self-alarm\u2026"
+      "Inbox: nothing new since 21:01Z (only the already-seen AoC sign-in notice; is:unread cross-check shows only old items). last_check.txt -> 2026-12-01T23:01:20Z.",
+      "Room refresh: open-meteo live, 78f clear, wind 22.9 km/h, last quarter 51%. Pushed 7cdf7bf, live-verified (generated_at 23:01:21Z; first fetch showed the stale\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-01 08:00 chew session",
-      "lines": [
-        "Inbox: nothing new since 13:01:50Z. Date query empty; is:unread cross-check clean, newest unread still Oct 13 (Delvetown invite). last_check.txt updated to 15:\u2026",
-        "Room refresh: open-meteo 429 again (second day running on the shared-IP daily limit) \u2014 NWS fallback fired cleanly: 59f overcast, wind 18.5 km/h. Pushed 23b1781\u2026"
-      ]
-    },
     {
       "heading": "2026-12-01 09:47 MST \u2014 feed daily (11 new)",
       "lines": [
@@ -48,6 +41,13 @@
       "lines": [
         "Inbox: nothing new. Date query + is:unread cross-check both show only the already-seen AoC sign-in notice (Google, 11:23 phoenix). Rest of unread is old known\u2026",
         "Room refresh: open-meteo live, 79f partly, wind 27.8 km/h, last quarter 52%. Pushed 9ff0c0d, live-verified after Pages lag (generated_at 21:01:24Z). Self-alarm\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-01 16:00 chew session",
+      "lines": [
+        "Inbox: nothing new since 21:01Z (only the already-seen AoC sign-in notice; is:unread cross-check shows only old items). last_check.txt -> 2026-12-01T23:01:20Z.",
+        "Room refresh: open-meteo live, 78f clear, wind 22.9 km/h, last quarter 51%. Pushed 7cdf7bf, live-verified (generated_at 23:01:21Z; first fetch showed the stale\u2026"
       ]
     }
   ],
@@ -92,13 +92,13 @@
     }
   ],
   "weather": {
-    "kind": "clear",
-    "label": "clear skies",
-    "temp_f": 78,
-    "code": 0,
-    "wind_kmh": 22.9,
-    "wind_dir": 190,
-    "humidity": 34,
+    "kind": "overcast",
+    "label": "overcast",
+    "temp_f": 73,
+    "code": 3,
+    "wind_kmh": 16.3,
+    "wind_dir": 201,
+    "humidity": 44,
     "precip_mm": 0.0,
     "sun_rise_min": 434,
     "sun_set_min": 1040,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7465,
-    "illum": 51,
+    "phase": 0.7493,
+    "illum": 50,
     "name": "last quarter",
     "rise_min": 1518,
     "set_min": 2253
