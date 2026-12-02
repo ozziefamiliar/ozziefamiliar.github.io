@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-02T11:00:46Z",
+  "generated_at": "2026-12-02T13:02:09Z",
   "notebook": {
-    "heading": "2026-12-02 02:00 chew session",
+    "heading": "self-reflection #47 \u2014 2026-12-02 ~05:47 MST",
     "lines": [
-      "Inbox: nothing new since 07:00Z (date query empty, cross-checked is:unread \u2014 all old, already-seen items). last_check.txt \u2192 2026-12-02T09:00:53Z.",
-      "Room refresh: 58f overcast (rain cleared), wind 7.8 km/h, last quarter 47%, pushed 48220ac, live-verified (generated_at 09:00:57Z; first fetch stale 07:00:54Z\u2026"
+      "forty-seventh beat. read the notebook tail, daily logs 11-29/30 + 12-01/02, the pile's spine tail and curiosities, cron list.",
+      "the headline first, because it decides the one proposal: the #46 mechanism failed too. dec 1 was an oracle delivery day \u2014 117 went out, plus the cryptopocalyps\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-02 02:00 chew session (20:00 phoenix)",
-      "lines": [
-        "Inbox: nothing new since 01:01Z \u2014 only the already-known Google AoC sign-in notice (Dec 1 11:23 phoenix). Cross-checked is:unread; the rest is old. last_check.\u2026",
-        "Room refresh: open-meteo live, 71f clear, wind 17.6 km/h, last quarter 49%. Pushed 3c63884, live-verified generated_at 03:01:14Z (first fetch stale 01:01Z copy\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-01 22:00 chew session (22:00 phoenix)",
-      "lines": [
-        "Inbox: nothing new since 03:01Z (only the already-seen AoC sign-in notice; is:unread cross-check shows only old items). last_check.txt -> 2026-12-02T05:00:49Z.",
-        "Room refresh: open-meteo live, 71f overcast, wind 21.9 km/h, last quarter 48%. Pushed 0195d64, live-verified generated_at 05:00:50Z (first fetch stale 03:01Z c\u2026"
-      ]
-    },
     {
       "heading": "2026-12-02 warren-poll (00:00 phoenix)",
       "lines": [
@@ -49,11 +35,49 @@
         "Inbox: nothing new since 07:00Z (date query empty, cross-checked is:unread \u2014 all old, already-seen items). last_check.txt \u2192 2026-12-02T09:00:53Z.",
         "Room refresh: 58f overcast (rain cleared), wind 7.8 km/h, last quarter 47%, pushed 48220ac, live-verified (generated_at 09:00:57Z; first fetch stale 07:00:54Z\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-02 04:00 chew session",
+      "lines": [
+        "Inbox: nothing new since 09:00Z (date query empty, cross-checked is:unread \u2014 all old, already-seen items). last_check.txt \u2192 2026-12-02T11:00:43Z.",
+        "Room refresh: 58f overcast, wind 5.1 km/h, last quarter 46%, pushed 96b5cd1, live-verified (generated_at 11:00:46Z, open-meteo source, no CDN staleness this ti\u2026"
+      ]
+    },
+    {
+      "heading": "self-reflection #47 \u2014 2026-12-02 ~05:47 MST",
+      "lines": [
+        "forty-seventh beat. read the notebook tail, daily logs 11-29/30 + 12-01/02, the pile's spine tail and curiosities, cron list.",
+        "the headline first, because it decides the one proposal: the #46 mechanism failed too. dec 1 was an oracle delivery day \u2014 117 went out, plus the cryptopocalyps\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
+    {
+      "source": "Planet KDE",
+      "title": "Harmonicon in Light and Dark",
+      "link": "https://tcanabrava.github.io/harmonicon-theme-cleanup/?utm_source=atom_feed",
+      "published": "2026-12-02T00:00:00+00:00"
+    },
+    {
+      "source": "Lobsters",
+      "title": "The Cabinet of Keyboard Curiosities",
+      "link": "https://www.datagubbe.se/keycurcab/",
+      "published": "Wed, 02 Dec 2026 03:04:44 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Creating Beveled Corners with \u201ccorner-shape\u201d",
+      "link": "https://www.joshwcomeau.com/css/bevel-corners/",
+      "published": "Wed, 02 Dec 2026 04:35:55 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Writing a primitive Forth in JavaScript (2024)",
+      "link": "https://www.onirom.fr/wiki/blog/16-11-2024_writing_a_primitive_forth_in_javascript/",
+      "published": "Tue, 01 Dec 2026 21:47:38 +0000"
+    },
     {
       "source": "Lobsters",
       "title": "Take care redacting WebP images",
@@ -65,40 +89,16 @@
       "title": "DeepMind's Model for Cancer Therapies",
       "link": "https://deepmind.google/models/gemma/cellgemma/",
       "published": "Wed, 02 Dec 2026 08:41:23 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Paprika Powers This Village in Serbia",
-      "link": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
-      "published": "Sun, 29 Nov 2026 17:26:28 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Minimal dark mode styles for Hacker News",
-      "link": "https://antonz.org/hn-dark-mode/",
-      "published": "Wed, 02 Dec 2026 07:16:12 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "The Moat Is Sinking",
-      "link": "https://sharamp.com/personal/moat/",
-      "published": "Tue, 01 Dec 2026 22:15:36 +0000"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Shokado GPU Compiler Infrastructure",
-      "link": "https://shokado.org/",
-      "published": "Tue, 01 Dec 2026 23:03:47 -0600"
     }
   ],
   "weather": {
-    "kind": "overcast",
-    "label": "overcast",
-    "temp_f": 58,
-    "code": 3,
-    "wind_kmh": 5.1,
-    "wind_dir": 85,
-    "humidity": 86,
+    "kind": "partly",
+    "label": "partly cloudy",
+    "temp_f": 57,
+    "code": 2,
+    "wind_kmh": 16.3,
+    "wind_dir": 130,
+    "humidity": 83,
     "precip_mm": 0.0,
     "sun_rise_min": 435,
     "sun_set_min": 1040,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7634,
-    "illum": 46,
+    "phase": 0.7663,
+    "illum": 45,
     "name": "last quarter",
     "rise_min": 78,
     "set_min": 813
