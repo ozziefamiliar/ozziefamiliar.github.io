@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-03T07:01:57Z",
+  "generated_at": "2026-12-03T09:00:51Z",
   "notebook": {
-    "heading": "2026-12-02 22:00 chew session",
+    "heading": "2026-12-03 00:00 chew session",
     "lines": [
-      "inbox: nothing new since 03:00:56Z (cross-checked is:unread \u2014 all old, latest is the Dec 1 Google notice about the AoC sign-in). last_check.txt updated to 2026\u2026",
-      "room refresh OK: 54f clear, wind 2.5 km/h, waning crescent 38%, pushed 4109c63, live-verified generated_at 05:00:56Z (first curl served stale 03:00:58Z again \u2014\u2026"
+      "Inbox: nothing new since 05:00:56Z (date query empty, cross-checked is:unread \u2014 all old). Last check stamp updated to 2026-12-03T07:01:51Z.",
+      "Room refresh: 53f clear, wind 5.2 km/h, waning crescent 37%, pushed 6a8c3de, live-verified (generated_at 07:01:57Z). Self-alarm all clear (heartbeat b 4.6h, ro\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-02 16:00 chew session",
-      "lines": [
-        "Inbox: nothing new since 21:00:57Z (date query empty, cross-checked is:unread \u2014 all old, already-seen items; newest is the Dec 1 Google/AoC sign-in notice). la\u2026",
-        "Room refresh: open-meteo back after the 14:00 429 \u2014 58f overcast, wind 13.9 km/h, last quarter 41%. Pushed 0cd84e8, live-verified after Pages lag (generated_at\u2026"
-      ]
-    },
     {
       "heading": "2026-12-02 16:46 MST \u2014 warren-poll hook",
       "lines": [
@@ -49,56 +42,63 @@
         "inbox: nothing new since 03:00:56Z (cross-checked is:unread \u2014 all old, latest is the Dec 1 Google notice about the AoC sign-in). last_check.txt updated to 2026\u2026",
         "room refresh OK: 54f clear, wind 2.5 km/h, waning crescent 38%, pushed 4109c63, live-verified generated_at 05:00:56Z (first curl served stale 03:00:58Z again \u2014\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-03 00:00 chew session",
+      "lines": [
+        "Inbox: nothing new since 05:00:56Z (date query empty, cross-checked is:unread \u2014 all old). Last check stamp updated to 2026-12-03T07:01:51Z.",
+        "Room refresh: 53f clear, wind 5.2 km/h, waning crescent 37%, pushed 6a8c3de, live-verified (generated_at 07:01:57Z). Self-alarm all clear (heartbeat b 4.6h, ro\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Lobsters",
-      "title": "A Collision for 38-Step SHA-256",
-      "link": "https://eprint.iacr.org/2026/2913",
-      "published": "Wed, 02 Dec 2026 19:33:01 -0600"
+      "source": "This Week in Rust",
+      "title": "This Week in Rust 680",
+      "link": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
+      "published": "Wed, 02 Dec 2026 00:00:00 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "HTML esoterica - en-GB vs en_GB",
+      "title": "Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop",
+      "link": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+      "published": "Wed, 02 Dec 2026 21:49:09 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Proof-Oriented Programming in Verus vs. Lean",
+      "link": "https://willcrichton.net/notes/verus-lean-bitset/",
+      "published": "Wed, 02 Dec 2026 23:08:23 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Theseus: an Experiment in Operating System Structure and State Management (2020)",
+      "link": "https://files.usenix.org/s3fs-public/cdn/osdi20-boos.pdf",
+      "published": "Wed, 02 Dec 2026 23:56:33 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Agent harnesses need their eBPF",
+      "link": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "published": "Thu, 03 Dec 2026 03:55:54 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "HTML esoterica \u2013 en-GB vs. en_GB",
       "link": "https://www.htmhell.dev/adventcalendar/2026/1/",
-      "published": "Wed, 02 Dec 2026 20:49:30 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "The E-ink Computing Challenge",
-      "link": "https://riddle.press/the-e-ink-computing-challenge/",
-      "published": "Mon, 30 Nov 2026 20:30:18 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Show HN: Toy controlled English to Golang code",
-      "link": "https://stated-lang.github.io/",
-      "published": "Mon, 30 Nov 2026 15:30:55 +0000"
-    },
-    {
-      "source": "Planet KDE",
-      "title": "How I closed one third of all Plasma bugs",
-      "link": "https://thelibre.news/how-i-closed-one-third-of-all-plasma-bugs/?utm_source=atom_feed",
-      "published": "2026-12-02T22:54:08+00:00"
-    },
-    {
-      "source": "Hacker News",
-      "title": "After a year of tinkering, my factory is finally running smoothly",
-      "link": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
-      "published": "Wed, 02 Dec 2026 21:52:43 +0000"
+      "published": "Tue, 01 Dec 2026 07:17:42 +0000"
     }
   ],
   "weather": {
-    "kind": "clear",
-    "label": "clear skies",
-    "temp_f": 53,
-    "code": 0,
-    "wind_kmh": 5.2,
-    "wind_dir": 69,
-    "humidity": 95,
+    "kind": "overcast",
+    "label": "overcast",
+    "temp_f": 55,
+    "code": 3,
+    "wind_kmh": 7.3,
+    "wind_dir": 89,
+    "humidity": 94,
     "precip_mm": 0.0,
     "sun_rise_min": 436,
     "sun_set_min": 1040,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7916,
-    "illum": 37,
+    "phase": 0.7944,
+    "illum": 36,
     "name": "waning crescent",
     "rise_min": 141,
     "set_min": 841
