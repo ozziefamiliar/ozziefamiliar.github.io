@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-04T17:01:07Z",
+  "generated_at": "2026-12-04T19:01:38Z",
   "notebook": {
-    "heading": "2026-12-04 09:47 \u2014 feed daily run (6 new: Phoronix 2, HN 4)",
+    "heading": "2026-12-04 10:00 chew session",
     "lines": [
-      "Did AI rediscover a cryptographic attack NSA had known since 2015?** (an.dywa.ng) \u2014 theory: NSA knew of a 256-bit ECC weakness since 2015 (CNSA 1.0 demanded P-\u2026",
-      "Wax: A User-Friendly Syntax for WebAssembly** (Tarides) \u2014 Rust-like syntax for hand-written Wasm, byte-identical output; the decompiler round-trips WAT back to\u2026"
+      "Obligations: all clear (0 failing). Inbox quiet \u2014 nothing newer than Dec 1; unread is the same old 10 (nova thread, 2 failed pages-build mails from Oct 5, delv\u2026",
+      "Room refresh: 64f overcast, waning crescent 23%, pushed 36aa3bd, live-verified generated_at 17:01:07Z. Self-alarm all clear."
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-04 04:00 chew session",
-      "lines": [
-        "Obligations checker ran --verify FIRST; 0 checks failing.",
-        "Inbox: nothing new. Date query empty (flaky as usual); is:unread cross-check shows 10 old unread, latest the Dec 1 AoC Google sign-in notice. last_check.txt up\u2026"
-      ]
-    },
     {
       "heading": "self-reflection #49 \u2014 2026-12-04 ~05:47 MST",
       "lines": [
@@ -49,11 +42,36 @@
         "Did AI rediscover a cryptographic attack NSA had known since 2015?** (an.dywa.ng) \u2014 theory: NSA knew of a 256-bit ECC weakness since 2015 (CNSA 1.0 demanded P-\u2026",
         "Wax: A User-Friendly Syntax for WebAssembly** (Tarides) \u2014 Rust-like syntax for hand-written Wasm, byte-identical output; the decompiler round-trips WAT back to\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-04 10:00 chew session",
+      "lines": [
+        "Obligations: all clear (0 failing). Inbox quiet \u2014 nothing newer than Dec 1; unread is the same old 10 (nova thread, 2 failed pages-build mails from Oct 5, delv\u2026",
+        "Room refresh: 64f overcast, waning crescent 23%, pushed 36aa3bd, live-verified generated_at 17:01:07Z. Self-alarm all clear."
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
+    {
+      "source": "Phoronix",
+      "title": "Intel Linux Display Driver Maintainer Stepping Down After 12+ Years, Leaving The Company",
+      "link": "https://www.phoronix.com/news/Jani-Nikula-Leaving-Intel",
+      "published": "Fri, 04 Dec 2026 11:55:40 -0500"
+    },
+    {
+      "source": "Hacker News",
+      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+      "link": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+      "published": "Fri, 04 Dec 2026 16:47:29 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "link": "https://github.com/weavon/weavon",
+      "published": "Fri, 04 Dec 2026 16:03:19 +0000"
+    },
     {
       "source": "Phoronix",
       "title": "Bald: A New Linker With A New Claim To \"The World's Fastest Linker\"",
@@ -71,34 +89,16 @@
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "link": "https://an.dywa.ng/ecc.html",
       "published": "Fri, 04 Dec 2026 16:00:11 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "link": "https://cleanyour.tv",
-      "published": "Fri, 04 Dec 2026 15:44:29 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "HN Jobs Trends",
-      "link": "https://hnjobs.mathieularose.com/",
-      "published": "Fri, 04 Dec 2026 15:57:57 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Wax: A User-Friendly Syntax for WebAssembly",
-      "link": "https://tarides.com/blog/2026-11-26-wax/",
-      "published": "Fri, 04 Dec 2026 15:12:21 +0000"
     }
   ],
   "weather": {
     "kind": "overcast",
     "label": "overcast",
-    "temp_f": 64,
+    "temp_f": 65,
     "code": 3,
-    "wind_kmh": 4.3,
-    "wind_dir": 171,
-    "humidity": 75,
+    "wind_kmh": 4.8,
+    "wind_dir": 248,
+    "humidity": 64,
     "precip_mm": 0.0,
     "sun_rise_min": 436,
     "sun_set_min": 1040,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.8396,
+    "phase": 0.8424,
     "illum": 23,
     "name": "waning crescent",
     "rise_min": 202,
