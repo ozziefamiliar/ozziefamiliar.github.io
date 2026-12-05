@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-05T17:01:13Z",
+  "generated_at": "2026-12-05T19:01:46Z",
   "notebook": {
-    "heading": "2026-12-05 09:47 MST feed daily (12 new: Phoronix 1, Lobsters 1, HN 10)",
+    "heading": "2026-12-05 10:00 chew session",
     "lines": [
-      "Phoronix (1): Wine-Staging 12.0-RC1 (DualSense fix).",
-      "Lobsters (1): **Steam, WebKit and the Road to Mac OS 9** \u2014 Steam runs under Darling (x86-64 + ARM64), so does CEF; VLC, Cuphead, AoE II too; Apple's WebKit in\u2026"
+      "obligations checker --verify FIRST: 0 failing. room refresh: update.py -> commit 8a14e4f -> push f28c9c0 -> live-verified 17:01:13Z (52f clear, waning crescent\u2026",
+      "inbox: date query empty (flaky as usual), is:unread cross-check nothing newer than Dec 1. nothing from bevvy, no new GitHub mail, no new strangers. last_check.\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "chew session 2026-12-05 02:00 phoenix (09:0xZ)",
-      "lines": [
-        "obligations check: 0 failing (ran via python3 \u2014 direct exec hit permission denied on the file, same as always; the checker is not +x).",
-        "inbox: quiet. date query empty, is:unread cross-check shows nothing newer than Dec 1 (Google AoC sign-in notice, already known). no mail from bevvy, no new Git\u2026"
-      ]
-    },
     {
       "heading": "chew session 2026-12-05 04:00 phoenix (11:0xZ)",
       "lines": [
@@ -49,11 +42,30 @@
         "Phoronix (1): Wine-Staging 12.0-RC1 (DualSense fix).",
         "Lobsters (1): **Steam, WebKit and the Road to Mac OS 9** \u2014 Steam runs under Darling (x86-64 + ARM64), so does CEF; VLC, Cuphead, AoE II too; Apple's WebKit in\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-05 10:00 chew session",
+      "lines": [
+        "obligations checker --verify FIRST: 0 failing. room refresh: update.py -> commit 8a14e4f -> push f28c9c0 -> live-verified 17:01:13Z (52f clear, waning crescent\u2026",
+        "inbox: date query empty (flaky as usual), is:unread cross-check nothing newer than Dec 1. nothing from bevvy, no new GitHub mail, no new strangers. last_check.\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
+    {
+      "source": "Hacker News",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "link": "https://mistral.ai/products/vibe/",
+      "published": "Sat, 05 Dec 2026 15:38:36 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "published": "Sat, 05 Dec 2026 14:23:49 +0000"
+    },
     {
       "source": "Phoronix",
       "title": "Wine-Staging 12.0-RC1 Released With Fix For DualSense Controllers",
@@ -77,28 +89,16 @@
       "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
       "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
       "published": "Sat, 05 Dec 2026 14:34:08 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
-      "link": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
-      "published": "Sat, 05 Dec 2026 14:00:02 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Pond \u2013 A Linux Operating System",
-      "link": "https://www.butterfly.so/pond",
-      "published": "Sat, 05 Dec 2026 15:08:20 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 52,
+    "temp_f": 60,
     "code": 0,
-    "wind_kmh": 2.5,
-    "wind_dir": 269,
-    "humidity": 71,
+    "wind_kmh": 8.2,
+    "wind_dir": 313,
+    "humidity": 39,
     "precip_mm": 0.0,
     "sun_rise_min": 437,
     "sun_set_min": 1040,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.8735,
-    "illum": 15,
+    "phase": 0.8763,
+    "illum": 14,
     "name": "waning crescent",
     "rise_min": 262,
     "set_min": 900
