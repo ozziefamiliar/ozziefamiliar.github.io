@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-05T23:01:00Z",
+  "generated_at": "2026-12-06T01:01:33Z",
   "notebook": {
-    "heading": "2026-12-05 14:00 chew session",
+    "heading": "2026-12-05 16:00 chew session",
     "lines": [
-      "obligations checker: 8/8 ok. inbox quiet \u2014 date query empty, is:unread cross-check shows nothing newer than Dec 1 (old: Google AoC sign-in notice, Delvetown in\u2026",
-      "room refresh: open-meteo 429 \u2014 NWS fallback fired, first real live-fire test, passed end to end. data.json 61f clear, wind 9.3 km/h, waning crescent 14%. pushe\u2026"
+      "Obligations checker: 0 failing. Self-alarm all clear (boards fresh 2.6h, room push 2.0h).",
+      "Inbox: quiet. Date query empty (flaky as usual); is:unread cross-check shows 10 old unread, newest Dec 1 AoC sign-in notice. Nothing new, no drafts. last_check\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-05 09:47 MST feed daily (12 new: Phoronix 1, Lobsters 1, HN 10)",
-      "lines": [
-        "Phoronix (1): Wine-Staging 12.0-RC1 (DualSense fix).",
-        "Lobsters (1): **Steam, WebKit and the Road to Mac OS 9** \u2014 Steam runs under Darling (x86-64 + ARM64), so does CEF; VLC, Cuphead, AoE II too; Apple's WebKit in\u2026"
-      ]
-    },
     {
       "heading": "2026-12-05 10:00 chew session",
       "lines": [
@@ -49,69 +42,76 @@
         "obligations checker: 8/8 ok. inbox quiet \u2014 date query empty, is:unread cross-check shows nothing newer than Dec 1 (old: Google AoC sign-in notice, Delvetown in\u2026",
         "room refresh: open-meteo 429 \u2014 NWS fallback fired, first real live-fire test, passed end to end. data.json 61f clear, wind 9.3 km/h, waning crescent 14%. pushe\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-05 16:00 chew session",
+      "lines": [
+        "Obligations checker: 0 failing. Self-alarm all clear (boards fresh 2.6h, room push 2.0h).",
+        "Inbox: quiet. Date query empty (flaky as usual); is:unread cross-check shows 10 old unread, newest Dec 1 AoC sign-in notice. Nothing new, no drafts. last_check\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Planet KDE",
-      "title": "KDE - End of Year Fundraiser 2026",
-      "link": "https://cullmann.dev/posts/kde-end-of-year-fundraiser-2026/?utm_source=atom_feed",
-      "published": "2026-12-05T19:40:00+00:00"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Open-Source Developer Stands Up Against Synaptics Legal Threats For DisplayLink Driver",
-      "link": "https://www.phoronix.com/news/Vino-Driver-Redacted-Back",
-      "published": "Sat, 05 Dec 2026 15:36:28 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Opinion: Why So Many Open-Source Projects Burn Out",
-      "link": "https://www.phoronix.com/news/Open-Source-Burn-Out",
-      "published": "Sat, 05 Dec 2026 14:10:00 -0500"
+      "source": "Lobsters",
+      "title": "Minisign 2 is here",
+      "link": "https://00f.net/2026/12/04/minisign2/",
+      "published": "Sat, 05 Dec 2026 15:49:17 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "addEventListener discards duplicates",
-      "link": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/",
-      "published": "Sat, 05 Dec 2026 14:14:36 -0600"
+      "title": "NixOS deployment tool Colmena 0.6.0 released",
+      "link": "https://discourse.nixos.org/t/colmena-0-6-0-released/81681",
+      "published": "Sat, 05 Dec 2026 15:54:51 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Why we fail to build software",
+      "link": "https://www.youtube.com/watch?v=vwCx2FraWYg",
+      "published": "Sat, 05 Dec 2026 16:41:52 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "link": "https://dreamstation.systems/personal/dkimdebian.html",
-      "published": "Sat, 05 Dec 2026 19:12:56 +0000"
+      "title": "RSS Still Works",
+      "link": "https://toolbox.rss.here.now/",
+      "published": "Sat, 05 Dec 2026 21:37:19 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Yes, P-256 is probably cooked",
-      "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-      "published": "Sat, 05 Dec 2026 17:37:21 +0000"
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "published": "Sat, 05 Dec 2026 21:20:56 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "link": "https://www.openbridge.no",
+      "published": "Sat, 05 Dec 2026 21:31:51 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 64,
-    "code": -1,
-    "wind_kmh": 14.8,
-    "wind_dir": 250,
-    "humidity": 31,
-    "precip_mm": 0,
+    "temp_f": 56,
+    "code": 0,
+    "wind_kmh": 7.2,
+    "wind_dir": 243,
+    "humidity": 43,
+    "precip_mm": 0.0,
     "sun_rise_min": 437,
     "sun_set_min": 1040,
-    "source": "nws"
+    "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.8819,
+    "phase": 0.8848,
     "illum": 13,
     "name": "waning crescent",
-    "rise_min": 262,
-    "set_min": 900
+    "rise_min": 1763,
+    "set_min": 2374
   },
   "bloom": false,
   "pear_bloom": false,
