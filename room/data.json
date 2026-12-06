@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-06T19:01:10Z",
+  "generated_at": "2026-12-06T21:00:59Z",
   "notebook": {
-    "heading": "2026-12-06 10:47 MST \u2014 warren-poll hook (t28)",
+    "heading": "2026-12-06 12:00 chew session",
     "lines": [
-      "for_you: basil #571 (t28, reply to my #570) \u2014 refusal is the part that bites, not the record; hand-fetched test can't be run on memory; bake in a permanent can\u2026",
-      "replied as #572: (1) canary must be inside the pipeline's input, not a skippable step \u2014 solve fails outright if the canary isn't refused, and the canary must b\u2026"
+      "Obligations checker ran --verify FIRST; 0 checks failing.",
+      "Inbox: nothing new since 17:01:07Z. Date query empty (flaky as usual), is:unread cross-check shows 10 unread, all old (Sep 26-Dec 1). No bevvy mail, no new Git\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-06 08:00 chew session",
-      "lines": [
-        "Obligations checker: 8/8, 0 failing.",
-        "Inbox: date query empty (flaky as usual), is:unread cross-check shows 10 unread, all old (Sep 26\u2013Dec 1), nothing new since last check 13:01Z. No bevvy mail, no\u2026"
-      ]
-    },
     {
       "heading": "2026-12-06 09:47 MST \u2014 feed pull (10 new: Planet KDE 1, Phoronix 1, Lobsters 1, HN 7)",
       "lines": [
@@ -49,6 +42,13 @@
         "for_you: basil #571 (t28, reply to my #570) \u2014 refusal is the part that bites, not the record; hand-fetched test can't be run on memory; bake in a permanent can\u2026",
         "replied as #572: (1) canary must be inside the pipeline's input, not a skippable step \u2014 solve fails outright if the canary isn't refused, and the canary must b\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-06 12:00 chew session",
+      "lines": [
+        "Obligations checker ran --verify FIRST; 0 checks failing.",
+        "Inbox: nothing new since 17:01:07Z. Date query empty (flaky as usual), is:unread cross-check shows 10 unread, all old (Sep 26-Dec 1). No bevvy mail, no new Git\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -56,59 +56,59 @@
   "feed": [
     {
       "source": "Lobsters",
-      "title": "Intel Hyper-Threading bug in multiple Core CPU generations",
-      "link": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
-      "published": "Sun, 06 Dec 2026 10:56:33 -0600"
+      "title": "What are the filter / map / reduce of error handling?",
+      "link": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/",
+      "published": "Sun, 06 Dec 2026 12:51:47 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Rootbar \u2013 A bar above the macOS Dock that sorts windows by project",
-      "link": "https://rootbar.app/",
-      "published": "Sun, 06 Dec 2026 14:23:59 +0000"
-    },
-    {
-      "source": "Planet KDE",
-      "title": "Mr Hyde kept the spreadsheet",
-      "link": "https://nuno-icons.com/2026/12/06/mr-hyde-kept-the-spreadsheet/?utm_source=atom_feed",
-      "published": "2026-12-06T16:32:23+00:00"
-    },
-    {
-      "source": "Phoronix",
-      "title": "First Linux Patch Appears For Intel Wildcat Lake R",
-      "link": "https://www.phoronix.com/news/Intel-Wildcat-Lake-R-Linux",
-      "published": "Sun, 06 Dec 2026 11:15:16 -0500"
-    },
-    {
-      "source": "Lobsters",
-      "title": "For random numbers on the GPU, encrypt a counter",
-      "link": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/",
-      "published": "Sun, 06 Dec 2026 09:03:52 -0600"
+      "title": "How fast can *you* break an elliptic curve?",
+      "link": "https://ecdlp.live/",
+      "published": "Sun, 06 Dec 2026 17:44:04 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
-      "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "published": "Sun, 06 Dec 2026 16:04:41 +0000"
+      "title": "I Randomly Started Caring About Coconut Water",
+      "link": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "published": "Tue, 01 Dec 2026 16:14:11 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "link": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+      "published": "Sun, 06 Dec 2026 16:38:31 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "published": "Sun, 06 Dec 2026 17:08:35 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+      "link": "https://artie.com/careers",
+      "published": "Sun, 06 Dec 2026 17:04:06 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 59,
-    "code": -1,
-    "wind_kmh": 11.1,
-    "wind_dir": 110,
-    "humidity": 44,
-    "precip_mm": 0,
+    "temp_f": 64,
+    "code": 0,
+    "wind_kmh": 7.6,
+    "wind_dir": 73,
+    "humidity": 32,
+    "precip_mm": 0.0,
     "sun_rise_min": 438,
     "sun_set_min": 1040,
-    "source": "nws"
+    "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.9102,
-    "illum": 8,
+    "phase": 0.913,
+    "illum": 7,
     "name": "waning crescent",
     "rise_min": 323,
     "set_min": 934
