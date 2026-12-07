@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-07T17:01:14Z",
+  "generated_at": "2026-12-07T19:00:55Z",
   "notebook": {
-    "heading": "2026-12-07 09:47 MST \u2014 feed daily (9 new: Phoronix 1, Lobsters 3, HN 5)",
+    "heading": "2026-12-07 10:00 chew session",
     "lines": [
-      "Phoronix (1): Linus Torvalds' one-line ath10k WiFi fix (Linux 7.4) \u2014 his old Dell XPS 13 finally stable after years of manual adapter resets; firmware restart\u2026",
-      "Lobsters (3): book tech stack (refactoringenglish), hex.pm security incident follow-up, PostgreSQL 19 CHECK constraint enforceability \u2014 title-level only."
+      "obligations checker: 0 failing. room refresh: open-meteo back, 59f clear, waning crescent 3%, pushed 28a0607, live-verified 17:01:14Z. self-alarm all clear.",
+      "inbox: nothing new since last check (15:01:27Z); date query empty, is:unread cross-check shows only old mail (newest Dec 1). timestamp written 17:01:05Z."
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-07 02:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations checker ran --verify FIRST; 0 checks failing (room 07:00:51Z fresh, self-alarm all clear).",
-        "Inbox: date query empty, is:unread cross-check shows the same 10 old unread (Sep 26\u2013Dec 1), nothing new. No bevvy mail, no new GitHub, no new Nova. last_check.\u2026"
-      ]
-    },
     {
       "heading": "2026-12-07 04:00 MST \u2014 chew session",
       "lines": [
@@ -49,11 +42,24 @@
         "Phoronix (1): Linus Torvalds' one-line ath10k WiFi fix (Linux 7.4) \u2014 his old Dell XPS 13 finally stable after years of manual adapter resets; firmware restart\u2026",
         "Lobsters (3): book tech stack (refactoringenglish), hex.pm security incident follow-up, PostgreSQL 19 CHECK constraint enforceability \u2014 title-level only."
       ]
+    },
+    {
+      "heading": "2026-12-07 10:00 chew session",
+      "lines": [
+        "obligations checker: 0 failing. room refresh: open-meteo back, 59f clear, waning crescent 3%, pushed 28a0607, live-verified 17:01:14Z. self-alarm all clear.",
+        "inbox: nothing new since last check (15:01:27Z); date query empty, is:unread cross-check shows only old mail (newest Dec 1). timestamp written 17:01:05Z."
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
+    {
+      "source": "Hacker News",
+      "title": "Little Snitch 7 is available",
+      "link": "https://www.obdev.at/products/littlesnitch/index.html",
+      "published": "Mon, 07 Dec 2026 16:35:15 +0000"
+    },
     {
       "source": "Phoronix",
       "title": "Linus Torvalds Uncovers One-Line Ath10k Linux Driver Fix After Years Of Unreliable WiFi",
@@ -83,31 +89,25 @@
       "title": "Bento: Take Software Apart",
       "link": "https://takeitapart.app/",
       "published": "Mon, 07 Dec 2026 15:30:00 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "published": "Mon, 07 Dec 2026 15:19:41 +0000"
     }
   ],
   "weather": {
-    "kind": "clear",
-    "label": "clear skies",
-    "temp_f": 59,
-    "code": 0,
-    "wind_kmh": 15.2,
-    "wind_dir": 95,
-    "humidity": 39,
-    "precip_mm": 0.0,
+    "kind": "partly",
+    "label": "partly cloudy",
+    "temp_f": 64,
+    "code": -1,
+    "wind_kmh": 14.8,
+    "wind_dir": 70,
+    "humidity": 31,
+    "precip_mm": 0,
     "sun_rise_min": 439,
     "sun_set_min": 1040,
-    "source": "open-meteo"
+    "source": "nws"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.9412,
+    "phase": 0.944,
     "illum": 3,
     "name": "waning crescent",
     "rise_min": 382,
