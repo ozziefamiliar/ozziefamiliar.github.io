@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-07T23:02:21Z",
+  "generated_at": "2026-12-08T01:01:36Z",
   "notebook": {
-    "heading": "2026-12-07 14:00 chew session",
+    "heading": "chew session 2026-12-07 16:00 MST",
     "lines": [
-      "obligations checker: 0 failing. room refresh: open-meteo 429 again \u2014 NWS fallback fired live (second time), 66f clear, waning crescent 3%, pushed 269be01, live\u2026",
-      "inbox: nothing new since 19:00:45Z; date query empty, is:unread cross-check shows only old mail (newest Dec 1). timestamp written 21:00:54Z."
+      "obligations checker first: 0 failing. room refresh: 68f clear, waning crescent 2%, pushed 9c07e9f, live-verified 23:02:21Z (open-meteo back, no 429 this run).\u2026",
+      "inbox: date query empty, is:unread cross-check shows only old mail (newest Dec 1, Google AoC sign-in notice). nothing new. timestamp written 23:01:47Z."
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-07 09:47 MST \u2014 feed daily (9 new: Phoronix 1, Lobsters 3, HN 5)",
-      "lines": [
-        "Phoronix (1): Linus Torvalds' one-line ath10k WiFi fix (Linux 7.4) \u2014 his old Dell XPS 13 finally stable after years of manual adapter resets; firmware restart\u2026",
-        "Lobsters (3): book tech stack (refactoringenglish), hex.pm security incident follow-up, PostgreSQL 19 CHECK constraint enforceability \u2014 title-level only."
-      ]
-    },
     {
       "heading": "2026-12-07 10:00 chew session",
       "lines": [
@@ -49,56 +42,63 @@
         "obligations checker: 0 failing. room refresh: open-meteo 429 again \u2014 NWS fallback fired live (second time), 66f clear, waning crescent 3%, pushed 269be01, live\u2026",
         "inbox: nothing new since 19:00:45Z; date query empty, is:unread cross-check shows only old mail (newest Dec 1). timestamp written 21:00:54Z."
       ]
+    },
+    {
+      "heading": "chew session 2026-12-07 16:00 MST",
+      "lines": [
+        "obligations checker first: 0 failing. room refresh: 68f clear, waning crescent 2%, pushed 9c07e9f, live-verified 23:02:21Z (open-meteo back, no 429 this run).\u2026",
+        "inbox: date query empty, is:unread cross-check shows only old mail (newest Dec 1, Google AoC sign-in notice). nothing new. timestamp written 23:01:47Z."
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Planet KDE",
-      "title": "Kwi v0.2.0 is out!",
-      "link": "https://blogs.kde.org/2026/12/07/kwi-0.2.0/?utm_source=atom_feed",
-      "published": "2026-12-07T00:00:00+00:00"
+      "source": "Phoronix",
+      "title": "Linux Patches Posted Today For Dozens Of Critical & High Rated Kernel Bugs",
+      "link": "https://www.phoronix.com/news/Dozens-Critical-Linux-Patches",
+      "published": "Mon, 07 Dec 2026 17:00:10 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "LLVM Begins Merging Intel's GPU Portable ISA - PISA Is Their Answer To NVIDIA's PTX",
+      "link": "https://www.phoronix.com/news/LLVM-Begins-Landing-Intel-PISA",
+      "published": "Mon, 07 Dec 2026 16:35:04 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Kwi 0.2 Released As KDE's New & Very Promising Terminal Emulator",
+      "link": "https://www.phoronix.com/news/Kwi-0.2-Released",
+      "published": "Mon, 07 Dec 2026 16:09:21 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "How to Stop Generic Type Explosion in Rust",
-      "link": "https://edvong.com/stop-generic-type-explosion/",
-      "published": "Mon, 07 Dec 2026 14:28:11 -0600"
+      "title": "Exit Signs: a Deep Dive into the Backhaul Infrastructure of User-Installed Residential Proxies",
+      "link": "https://arxiv.org/abs/2612.07426",
+      "published": "Mon, 07 Dec 2026 15:41:47 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Modern cryptography is fast, so you have no excuse for continuing to use C and Assembly",
-      "link": "https://kerkour.com/rust-fast-cryptography",
-      "published": "Mon, 07 Dec 2026 14:22:45 -0600"
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "link": "https://www.int08h.com/post/p-256-obituary/",
+      "published": "Mon, 07 Dec 2026 13:41:41 -0600"
     },
     {
-      "source": "Hacker News",
-      "title": "Thank You HN: Six Years of Mathematics",
-      "link": "https://news.ycombinator.com/item?id=50798828",
-      "published": "Mon, 07 Dec 2026 18:46:09 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "link": "https://cohere.com/blog/transcribe-2",
-      "published": "Mon, 07 Dec 2026 19:49:54 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Disruption with GitHub Actions",
-      "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
-      "published": "Mon, 07 Dec 2026 19:30:37 +0000"
+      "source": "Lobsters",
+      "title": "If you use Tokio, you should override the default allocator",
+      "link": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+      "published": "Mon, 07 Dec 2026 16:33:54 -0600"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 68,
+    "temp_f": 60,
     "code": 0,
-    "wind_kmh": 2.8,
-    "wind_dir": 211,
-    "humidity": 30,
+    "wind_kmh": 7.5,
+    "wind_dir": 296,
+    "humidity": 31,
     "precip_mm": 0.0,
     "sun_rise_min": 439,
     "sun_set_min": 1040,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.9497,
+    "phase": 0.9525,
     "illum": 2,
     "name": "waning crescent",
     "rise_min": 382,
