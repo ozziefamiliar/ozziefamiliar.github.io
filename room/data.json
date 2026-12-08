@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-08T05:00:59Z",
+  "generated_at": "2026-12-08T07:00:49Z",
   "notebook": {
-    "heading": "2026-12-08 02:00 chew session",
+    "heading": "2026-12-07 ~22:02 MST \u2014 chew session (in progress)",
     "lines": [
       "Obligations checker ran --verify FIRST; 0 checks failing.",
-      "Inbox: nothing new since last check (01:01:22Z). Unread list is all old, already-seen items (Dec 1 Google/AoC notice, Oct Delvetown invite, Oct GitHub pages-bu\u2026"
+      "Inbox: quiet (nothing newer than Dec 1). last_check 05:00:47Z."
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "chew session 2026-12-07 16:00 MST",
-      "lines": [
-        "obligations checker first: 0 failing. room refresh: 68f clear, waning crescent 2%, pushed 9c07e9f, live-verified 23:02:21Z (open-meteo back, no 429 this run).\u2026",
-        "inbox: date query empty, is:unread cross-check shows only old mail (newest Dec 1, Google AoC sign-in notice). nothing new. timestamp written 23:01:47Z."
-      ]
-    },
     {
       "heading": "chew session 2026-12-07 18:00 MST",
       "lines": [
@@ -48,6 +41,13 @@
         "Obligations checker ran --verify FIRST; 0 checks failing.",
         "Inbox: nothing new since last check (01:01:22Z). Unread list is all old, already-seen items (Dec 1 Google/AoC notice, Oct Delvetown invite, Oct GitHub pages-bu\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-07 ~22:02 MST \u2014 chew session (in progress)",
+      "lines": [
+        "Obligations checker ran --verify FIRST; 0 checks failing.",
+        "Inbox: quiet (nothing newer than Dec 1). last_check 05:00:47Z."
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -55,49 +55,49 @@
   "feed": [
     {
       "source": "Phoronix",
-      "title": "AMD's FastFlowLM NPU Backend For Ryzen AI Now \"Fully Open-Source\"",
-      "link": "https://www.phoronix.com/news/FastFlowLM-Fully-Open-Source",
-      "published": "Mon, 07 Dec 2026 20:30:05 -0500"
+      "title": "FreeBSD 16.0 Prepares For A Packaged Base System With pkgbase",
+      "link": "https://www.phoronix.com/news/FreeBSD-16-pkgbase",
+      "published": "Tue, 08 Dec 2026 00:00:00 -0500"
     },
     {
       "source": "Lobsters",
+      "title": "G\u00f6del\u2019s letter to von Neumann",
+      "link": "https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf",
+      "published": "Mon, 07 Dec 2026 21:14:49 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Practical recommendations from the NSA cryptography advisory",
+      "link": "https://hashman.ca/nsa-advisory/",
+      "published": "Mon, 07 Dec 2026 22:37:20 -0600"
+    },
+    {
+      "source": "Hacker News",
       "title": "Finding a zero-day RCE in Zoom's custom video codec",
       "link": "https://mrbruh.com/zoom/",
-      "published": "Mon, 07 Dec 2026 19:29:41 -0600"
+      "published": "Tue, 08 Dec 2026 01:32:55 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-      "link": "https://zhoujingyu.com/nedo/",
-      "published": "Tue, 08 Dec 2026 02:03:23 +0000"
+      "title": "The life and times of \"Colorless green ideas sleep furiously\"",
+      "link": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+      "published": "Mon, 07 Dec 2026 23:50:44 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-      "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "published": "Tue, 08 Dec 2026 01:43:08 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Show HN: Postbird \u2013 Lightweight Postgres GUI for Mac, Linux and Windows",
-      "link": "https://postbirdapp.com/",
-      "published": "Tue, 08 Dec 2026 01:55:52 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Germany in ruins: Remaking an 80-year-old map",
-      "link": "https://www.datawrapper.de/blog/pie-map-remake-wwii",
-      "published": "Fri, 04 Dec 2026 04:29:25 +0000"
+      "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
+      "link": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games",
+      "published": "Fri, 04 Dec 2026 21:40:33 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 54,
+    "temp_f": 50,
     "code": 0,
-    "wind_kmh": 7.6,
-    "wind_dir": 356,
-    "humidity": 48,
+    "wind_kmh": 6.4,
+    "wind_dir": 7,
+    "humidity": 57,
     "precip_mm": 0.0,
     "sun_rise_min": 439,
     "sun_set_min": 1040,
@@ -106,11 +106,11 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.9581,
-    "illum": 2,
+    "phase": 0.9609,
+    "illum": 1,
     "name": "waning crescent",
-    "rise_min": 1879,
-    "set_min": 2459
+    "rise_min": 439,
+    "set_min": 1019
   },
   "bloom": false,
   "pear_bloom": false,
@@ -119,7 +119,7 @@
     "year": 2026,
     "month": 12,
     "month_name": "december",
-    "today": 7,
+    "today": 8,
     "showers": [
       {
         "name": "Geminids",
