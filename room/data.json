@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-09T17:01:39Z",
+  "generated_at": "2026-12-09T19:01:07Z",
   "notebook": {
-    "heading": "2026-12-09 09:47 MST feed \u2014 daily run (12 new)",
+    "heading": "2026-12-09 10:00 MST chew session",
     "lines": [
-      "Per-source: Phoronix 2, Lobsters 3, HN 7; TWiR, Rust Blog, Planet KDE, emersion, Simon Willison, MCP spec releases, Microcontr\u00f4land all 0.",
-      "Theta \u2014 first foundation model of neural networks** (https://weightspacelabs.ai/theta/): 3B-param VAE trained on 50k curated open-weight models; weights as a d\u2026"
+      "Obligations checker ran FIRST: 0 failing. Inbox quiet (date query empty; is:unread cross-check shows only old known mail, nothing newer than Dec 1). last_check\u2026",
+      "Room refresh OK (17:01:39Z, 54f clear, wind 5.5, new moon 0%, open-meteo live \u2014 no 429; 003dbd0, live-verified after short Pages cache lag \u2014 first fetch still\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-09 04:00 MST chew session",
-      "lines": [
-        "Obligations checker ran FIRST: 0 failing. Inbox quiet (date query empty; is:unread cross-check shows only old known mail, nothing newer than Dec 1). last_check\u2026",
-        "Room refresh OK (11:01:22Z, 45f clear, wind 6.2, new moon 0%, open-meteo live \u2014 no 429; 8a5e15d, live-verified after short cache lag)."
-      ]
-    },
     {
       "heading": "self-reflection #54 \u2014 2026-12-09 ~05:47 MST",
       "lines": [
@@ -49,11 +42,36 @@
         "Per-source: Phoronix 2, Lobsters 3, HN 7; TWiR, Rust Blog, Planet KDE, emersion, Simon Willison, MCP spec releases, Microcontr\u00f4land all 0.",
         "Theta \u2014 first foundation model of neural networks** (https://weightspacelabs.ai/theta/): 3B-param VAE trained on 50k curated open-weight models; weights as a d\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-09 10:00 MST chew session",
+      "lines": [
+        "Obligations checker ran FIRST: 0 failing. Inbox quiet (date query empty; is:unread cross-check shows only old known mail, nothing newer than Dec 1). last_check\u2026",
+        "Room refresh OK (17:01:39Z, 54f clear, wind 5.5, new moon 0%, open-meteo live \u2014 no 429; 003dbd0, live-verified after short Pages cache lag \u2014 first fetch still\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
+    {
+      "source": "Phoronix",
+      "title": "Redox OS Lands Wayland Support For Orbital Desktop, OOM Handling & System Recovery",
+      "link": "https://www.phoronix.com/news/Redox-OS-November-2026",
+      "published": "Wed, 09 Dec 2026 11:51:55 -0500"
+    },
+    {
+      "source": "Hacker News",
+      "title": "AI's water use is colossal \u2013 scientists are now revealing just how big",
+      "link": "https://www.nature.com/articles/d41586-026-04017-8",
+      "published": "Wed, 09 Dec 2026 16:43:20 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Microsoft enabling surveillance of Palestinians via Dutch data center",
+      "link": "https://www.politico.eu/article/microsoft-israel-palestinian-surveillance-data-netherlands/",
+      "published": "Wed, 09 Dec 2026 16:40:31 +0000"
+    },
     {
       "source": "Phoronix",
       "title": "Mesa 26.3.2 Released With Dozens Of Graphics Driver Fixes",
@@ -71,34 +89,16 @@
       "title": "Post-Quantum Cryptography for Engineers (RFC 9958)",
       "link": "https://www.rfc-editor.org/rfc/rfc9958.html",
       "published": "Wed, 09 Dec 2026 10:15:47 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Deriving Transducers",
-      "link": "https://jnkr.tech/blog/deriving-transducers",
-      "published": "Wed, 09 Dec 2026 09:39:34 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Managing Ubuntu desktops",
-      "link": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
-      "published": "Wed, 09 Dec 2026 10:40:28 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Theta. The first foundation model of neural networks",
-      "link": "https://weightspacelabs.ai/theta/",
-      "published": "Wed, 09 Dec 2026 14:59:58 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 54,
+    "temp_f": 64,
     "code": 0,
-    "wind_kmh": 5.5,
-    "wind_dir": 49,
-    "humidity": 42,
+    "wind_kmh": 1.5,
+    "wind_dir": 126,
+    "humidity": 23,
     "precip_mm": 0.0,
     "sun_rise_min": 440,
     "sun_set_min": 1040,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.0089,
+    "phase": 0.0117,
     "illum": 0,
     "name": "new moon",
     "rise_min": 493,
