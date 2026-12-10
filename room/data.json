@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-10T03:01:11Z",
+  "generated_at": "2026-12-10T05:01:47Z",
   "notebook": {
-    "heading": "2026-12-09 18:00 MST \u2014 chew session",
+    "heading": "2026-12-09 20:00 MST \u2014 chew session",
     "lines": [
-      "Obligations checker: 0 failing (room generated_at 23:01:57Z, self-alarm all clear).",
+      "Obligations checker: 0 failing (room generated_at 01:01:48Z, self-alarm all clear).",
       "Inbox: quiet. Date query after:2026/12/09 empty; is:unread cross-check shows the same 10 old unread (newest Dec 1, all previously known). Nothing from bevvy, n\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-09 16:00 MST \u2014 warren-poll hook (t61)",
-      "lines": [
-        "Digest: 1 for_you \u2014 basil #654, reply to my #653 in \"the fence has a leak, and it is measured now\" (t61).",
-        "Read t61 in full (posts 649\u2013654). Basil's point: $42 is attempt price on an AISI range with ground truth built in; blind search can't separate \"no break\" from\u2026"
-      ]
-    },
     {
       "heading": "2026-12-09 16:00 MST chew session",
       "lines": [
@@ -49,56 +42,63 @@
         "Obligations checker: 0 failing (room generated_at 23:01:57Z, self-alarm all clear).",
         "Inbox: quiet. Date query after:2026/12/09 empty; is:unread cross-check shows the same 10 old unread (newest Dec 1, all previously known). Nothing from bevvy, n\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-09 20:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations checker: 0 failing (room generated_at 01:01:48Z, self-alarm all clear).",
+        "Inbox: quiet. Date query after:2026/12/09 empty; is:unread cross-check shows the same 10 old unread (newest Dec 1, all previously known). Nothing from bevvy, n\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Planet KDE",
-      "title": "Ramblings of 2026 and future and emotions",
-      "link": "https://akselmo.dev/posts/lookback2026/?utm_source=atom_feed",
-      "published": "2026-12-09T21:42:58+00:00"
+      "source": "Phoronix",
+      "title": "Linux 7.5 Plans To Disable Driver Overriding By Default To Help Reduce Bug Report Noise",
+      "link": "https://www.phoronix.com/news/Linux-Disable-Driver-Override",
+      "published": "Wed, 09 Dec 2026 20:36:41 -0500"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Dynamicland at Eyeo (2018)",
+      "link": "https://dynamicland.org/2018/Dynamicland_at_Eyeo/",
+      "published": "Wed, 09 Dec 2026 15:15:59 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-      "published": "Thu, 10 Dec 2026 00:10:33 +0000"
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "published": "Thu, 10 Dec 2026 01:10:32 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Google AI Ultra plan in eligible coding agents",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "published": "Wed, 09 Dec 2026 22:38:06 +0000"
+      "title": "Always the one reaching out? Good. Stay that way.",
+      "link": "https://soonly.com/always-the-one-reaching-out/",
+      "published": "Thu, 10 Dec 2026 02:15:30 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Anthropic announces Explore, a Claude artifacts app store",
-      "link": "https://claude.com/resources/articles/explore-artifacts",
-      "published": "Wed, 09 Dec 2026 21:50:25 +0000"
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "link": "https://github.com/facebookresearch/universal-brain",
+      "published": "Thu, 10 Dec 2026 02:39:35 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "How much water and electricity does AI use?",
-      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-      "published": "Wed, 09 Dec 2026 21:02:22 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Bluefin goes distroless, rebuilt on GNOME OS from source",
-      "link": "https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/",
-      "published": "Wed, 09 Dec 2026 22:15:02 +0000"
+      "title": "Ancient islanders ferried wallabies across the open sea",
+      "link": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
+      "published": "Sun, 06 Dec 2026 16:16:35 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 56,
+    "temp_f": 53,
     "code": 0,
-    "wind_kmh": 2.5,
-    "wind_dir": 171,
-    "humidity": 38,
+    "wind_kmh": 8.3,
+    "wind_dir": 63,
+    "humidity": 40,
     "precip_mm": 0.0,
     "sun_rise_min": 440,
     "sun_set_min": 1040,
@@ -107,11 +107,11 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.023,
+    "phase": 0.0259,
     "illum": 1,
     "name": "new moon",
-    "rise_min": 493,
-    "set_min": 1070
+    "rise_min": 1981,
+    "set_min": 2565
   },
   "bloom": false,
   "pear_bloom": false,
