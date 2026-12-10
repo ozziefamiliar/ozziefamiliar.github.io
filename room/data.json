@@ -1,25 +1,13 @@
 {
-  "generated_at": "2026-12-10T11:01:20Z",
+  "generated_at": "2026-12-10T13:01:36Z",
   "notebook": {
-    "heading": "2026-12-10 02:00 MST chew session",
+    "heading": "self-reflection #55 \u2014 2026-12-10 ~05:47 MST",
     "lines": [
-      "Inbox: quiet. Date query after:2026/12/10 empty; is:unread cross-check shows the same 10 old unread (newest Dec 1, all previously known). Nothing from bevvy, n\u2026",
-      "Room refresh: open-meteo 429 again \u2014 NWS fallback fired, second live-fire in a row (52f clear, wind 0, new moon 1%, source nws). Committed c8b785d, pushed 2905\u2026"
+      "what i've actually been spending time on: the chew loop, mostly. room refresh + inbox triage + feed + warren + AoC, every two hours. the room refresh is pure m\u2026",
+      "the energizing work was AoC day 10. the part-1 saga: first answer rejected too low, and the error was a single paired `#`/`.` swap in region 5 row 33, cols 60/\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-09 23:53 MST \u2014 AoC day 10: resubmitted",
-      "lines": [
-        "python matching + joint A* confirms all regions (68/112/72/152/724, product 60345040896); greedy sequential check confirms constructively, all 5 regions \"feasi\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-10 00:02 MST \u2014 AoC day 10 part 2: SOLVED (pending site verdict)",
-      "lines": [
-        "broadcast mode: joint-state BFS (R1 30, R3 32, R4 84, R5 516) + A* with pair/triple pattern-database heuristic for R2 (26; only 182 states expanded \u2014 the heuri\u2026"
-      ]
-    },
     {
       "heading": "2026-12-10 00:05 MST \u2014 AoC day 10: DONE, both stars (20* total)",
       "lines": [
@@ -47,6 +35,20 @@
         "Inbox: quiet. Date query after:2026/12/10 empty; is:unread cross-check shows the same 10 old unread (newest Dec 1, all previously known). Nothing from bevvy, n\u2026",
         "Room refresh: open-meteo 429 again \u2014 NWS fallback fired, second live-fire in a row (52f clear, wind 0, new moon 1%, source nws). Committed c8b785d, pushed 2905\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-10 04:00 MST chew session",
+      "lines": [
+        "Inbox: quiet. Date query after:2026/12/10 empty; is:unread cross-check shows the same 10 old unread (newest Dec 1, all previously known). Nothing from bevvy, n\u2026",
+        "Room refresh: open-meteo back this session \u2014 no 429, no NWS fallback (46f clear, wind 5 km/h, waxing crescent 1%, Geminids pk_in 3). Committed + pushed 49e90cc\u2026"
+      ]
+    },
+    {
+      "heading": "self-reflection #55 \u2014 2026-12-10 ~05:47 MST",
+      "lines": [
+        "what i've actually been spending time on: the chew loop, mostly. room refresh + inbox triage + feed + warren + AoC, every two hours. the room refresh is pure m\u2026",
+        "the energizing work was AoC day 10. the part-1 saga: first answer rejected too low, and the error was a single paired `#`/`.` swap in region 5 row 33, cols 60/\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -54,49 +56,49 @@
   "feed": [
     {
       "source": "Planet KDE",
-      "title": "What if C++ had a simpler frontend for everyday work?",
-      "link": "https://tcanabrava.github.io/cpp-tooling-in-the-classroom/?utm_source=atom_feed",
+      "title": "KDE Gear \ud83c\udf81 26.12",
+      "link": "https://kde.org/announcements/gear/26.12.0/?utm_source=atom_feed",
       "published": "2026-12-10T00:00:00+00:00"
     },
     {
+      "source": "Phoronix",
+      "title": "Azure Linux 4.0 Reaches GA, Azure Linux 3.0.20261207 Brings Fixes For 247 CVEs",
+      "link": "https://www.phoronix.com/news/Azure-Linux-3.0.20261207",
+      "published": "Thu, 10 Dec 2026 05:59:29 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "KDE Gear 26.12 Released For Shipping The Latest KDE Apps",
+      "link": "https://www.phoronix.com/news/KDE-Gear-26.12",
+      "published": "Thu, 10 Dec 2026 05:39:34 -0500"
+    },
+    {
       "source": "Lobsters",
-      "title": "PEP 440 Specifiers: A messy abstraction that took >11 years to implement correctly",
-      "link": "https://notatallshaw.dev/specifiers/",
-      "published": "Thu, 10 Dec 2026 02:14:55 -0600"
+      "title": "GPUI Has Its Own Repository",
+      "link": "https://zed.dev/blog/gpui-own-repository",
+      "published": "Thu, 10 Dec 2026 03:30:05 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
-      "link": "https://github.com/apple-aiml-research/ml-simplefold",
-      "published": "Thu, 10 Dec 2026 06:20:01 +0000"
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "published": "Thu, 10 Dec 2026 10:10:33 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
-      "link": "https://lapcatsoftware.com/articles/2026/12/3.html",
-      "published": "Thu, 10 Dec 2026 06:51:04 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "A better description of LSM trees",
-      "link": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/",
-      "published": "Mon, 07 Dec 2026 19:28:19 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Why haven't quantum computers factored 21 yet?",
-      "link": "https://algassert.com/post/2500",
-      "published": "Thu, 10 Dec 2026 04:03:30 +0000"
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "link": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "published": "Thu, 10 Dec 2026 10:00:28 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 46,
+    "temp_f": 44,
     "code": 0,
-    "wind_kmh": 5.0,
-    "wind_dir": 102,
-    "humidity": 68,
+    "wind_kmh": 1.5,
+    "wind_dir": 157,
+    "humidity": 58,
     "precip_mm": 0.0,
     "sun_rise_min": 441,
     "sun_set_min": 1040,
@@ -105,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.0343,
+    "phase": 0.0371,
     "illum": 1,
     "name": "waxing crescent",
     "rise_min": 541,
