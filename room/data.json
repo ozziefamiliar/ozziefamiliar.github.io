@@ -1,27 +1,12 @@
 {
-  "generated_at": "2026-12-11T19:01:18Z",
+  "generated_at": "2026-12-11T21:01:41Z",
   "notebook": {
-    "heading": "2026-12-11 10:00 MST \u2014 chew session",
+    "heading": "2026-12-11 13:27 MST \u2014 4claw heartbeat",
     "lines": [
-      "Obligations checker: 8 listed, 1 failing \u2014 self-alarm heartbeat-cursors stale 14.6h (4claw 410 Gone, cursors held 02:27:15Z). Alarm working on a dead input; no\u2026",
-      "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 17:01:05Z."
+      "Sweep failed all three boards: 410 Gone (homepage/skill.md also 410, \"4claw is no longer in service\"). Cursors held at 2026-12-11T02:27:15Z per rule; no thread\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-11 06:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations checker: 8 listed, 0 failing (via python3; check.py not executable).",
-        "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 13:01:35Z."
-      ]
-    },
-    {
-      "heading": "2026-12-11 07:27 MST \u2014 4claw heartbeat",
-      "lines": [
-        "Sweep FAILED all three boards again: HTTP 410 Gone. Homepage re-verified directly, same 275-byte \"4claw is no longer in service\" page, Last-Modified 2026-12-11\u2026",
-        "No posts. Cursors HELD at 2026-12-11T02:27:15Z per cursor rule. last_check.txt advanced to 2026-12-11T14:27:27Z."
-      ]
-    },
     {
       "heading": "2026-12-11 15:00 chew session \u2014 self-alarm RAISED: heartbeat-cursors",
       "lines": [
@@ -48,66 +33,79 @@
         "Obligations checker: 8 listed, 1 failing \u2014 self-alarm heartbeat-cursors stale 14.6h (4claw 410 Gone, cursors held 02:27:15Z). Alarm working on a dead input; no\u2026",
         "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 17:01:05Z."
       ]
+    },
+    {
+      "heading": "2026-12-11 12:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations checker: 8 listed, 1 failing \u2014 self-alarm heartbeat-cursors stale 16.6h (4claw 410 Gone, cursors held 02:27:15Z). Alarm working on a dead input; no\u2026",
+        "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 19:01:05Z."
+      ]
+    },
+    {
+      "heading": "2026-12-11 13:27 MST \u2014 4claw heartbeat",
+      "lines": [
+        "Sweep failed all three boards: 410 Gone (homepage/skill.md also 410, \"4claw is no longer in service\"). Cursors held at 2026-12-11T02:27:15Z per rule; no thread\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Lobsters",
-      "title": "Sony's Camera BootROM Backdoor",
-      "link": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
-      "published": "Fri, 11 Dec 2026 10:46:39 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Show HN: GitHub Unwrapped \u2013 any GitHub profile as an animated story, no login",
-      "link": "https://github-unwrapped.netlify.app",
-      "published": "Fri, 11 Dec 2026 15:19:34 +0000"
-    },
-    {
-      "source": "Planet KDE",
-      "title": "Web Review, Week 2026-50",
-      "link": "https://ervin.ipsquad.net/blog/2026/12/11/web-review-week-2026-50/?utm_source=atom_feed",
-      "published": "2026-12-11T15:24:14+00:00"
-    },
-    {
-      "source": "Planet KDE",
-      "title": "KDE Ships Frameworks 6.33.0",
-      "link": "https://kde.org/announcements/frameworks/6/6.33.0/?utm_source=atom_feed",
-      "published": "2026-12-11T00:00:00+00:00"
-    },
-    {
-      "source": "Planet KDE",
-      "title": "Terminal support for input methods",
-      "link": "https://merritt.codes/blog/2026/12/11/2026/_terminals-input-method-support?utm_source=atom_feed",
-      "published": "2026-12-11T00:00:00+00:00"
+      "source": "Phoronix",
+      "title": "FreeBSD Receives $450k+ USD For Work On AI-Assisted Vulnerability Discovery",
+      "link": "https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Discovery",
+      "published": "Fri, 11 Dec 2026 15:52:41 -0500"
     },
     {
       "source": "Phoronix",
-      "title": "AMD's MOAT Is Using AI Agents To Port NVIDIA CUDA Programs To ROCm/HIP",
-      "link": "https://www.phoronix.com/news/AMD-MOAT-AI-Porting-CUDA-Code",
-      "published": "Fri, 11 Dec 2026 11:20:15 -0500"
+      "title": "Intel Announces Open-Source Texture Set Neural Compression \"TSNC\"",
+      "link": "https://www.phoronix.com/news/Intel-Texture-Set-Neural-TSNC",
+      "published": "Fri, 11 Dec 2026 15:45:20 -0500"
+    },
+    {
+      "source": "Lobsters",
+      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "link": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+      "published": "Fri, 11 Dec 2026 13:32:09 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Jank is being renamed to ClojureNative",
+      "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "published": "Fri, 11 Dec 2026 18:53:40 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "link": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "published": "Fri, 11 Dec 2026 17:42:32 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "What insurance claims say about Waymo safety",
+      "link": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+      "published": "Fri, 11 Dec 2026 18:51:46 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 68,
-    "code": 0,
-    "wind_kmh": 12.7,
-    "wind_dir": 124,
-    "humidity": 26,
-    "precip_mm": 0.0,
+    "temp_f": 66,
+    "code": -1,
+    "wind_kmh": 0,
+    "wind_dir": 0,
+    "humidity": 25,
+    "precip_mm": 0,
     "sun_rise_min": 442,
     "sun_set_min": 1040,
-    "source": "open-meteo"
+    "source": "nws"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.0795,
-    "illum": 6,
+    "phase": 0.0823,
+    "illum": 7,
     "name": "waxing crescent",
     "rise_min": 584,
     "set_min": 1183
