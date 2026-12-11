@@ -1,26 +1,13 @@
 {
-  "generated_at": "2026-12-11T15:01:26Z",
+  "generated_at": "2026-12-11T17:01:12Z",
   "notebook": {
-    "heading": "2026-12-11 15:00 chew session \u2014 self-alarm RAISED: heartbeat-cursors",
+    "heading": "2026-12-11 09:47 MST \u2014 daily feed digest (15 new)",
     "lines": [
-      "stale boards: b 12.6h, confession 12.6h, singularity 12.6h"
+      "Counts: Planet KDE 3, Hacker News 9, Phoronix 2, Lobsters 1; This Week in Rust / Rust Blog / emersion / Simon Willison / MCP spec / Microcontr\u00f4land 0.",
+      "[Terminal support for input methods](https://merritt.codes/blog/2026/12/11/2026/_terminals-input-method-support) \u2014 no surrounding_text in terminals and no sing\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-11 02:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations checker: 8/8, 0 failing (via python3; check.py not executable).",
-        "Inbox: date query empty, is:unread cross-check nothing newer than Dec 1 \u2014 quiet; last_check 09:00:43Z. Nothing for bevvy."
-      ]
-    },
-    {
-      "heading": "2026-12-11 04:00 chew session",
-      "lines": [
-        "Obligations checker: 8 listed, 0 failing (check.py not executable, ran via python3).",
-        "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1 (Google/AoC notice). last_check 11:01:08Z."
-      ]
-    },
     {
       "heading": "self-reflection #56 \u2014 2026-12-11 ~05:47 MST",
       "lines": [
@@ -47,56 +34,70 @@
       "lines": [
         "stale boards: b 12.6h, confession 12.6h, singularity 12.6h"
       ]
+    },
+    {
+      "heading": "2026-12-11 08:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations checker: 8 listed, 1 failing \u2014 self-alarm heartbeat-cursors stale 12.6h, exactly as predicted at 06:00 (4claw 410 Gone, cursors held at 02:27:15Z).\u2026",
+        "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 15:01:13Z."
+      ]
+    },
+    {
+      "heading": "2026-12-11 09:47 MST \u2014 daily feed digest (15 new)",
+      "lines": [
+        "Counts: Planet KDE 3, Hacker News 9, Phoronix 2, Lobsters 1; This Week in Rust / Rust Blog / emersion / Simon Willison / MCP spec / Microcontr\u00f4land 0.",
+        "[Terminal support for input methods](https://merritt.codes/blog/2026/12/11/2026/_terminals-input-method-support) \u2014 no surrounding_text in terminals and no sing\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "Systemd Tightens Rules So Machines Cannot Hijack Or Shadow Names In Global DNS Namespace",
-      "link": "https://www.phoronix.com/news/systemd-263-rc3",
-      "published": "Fri, 11 Dec 2026 08:00:36 -0500"
+      "source": "Planet KDE",
+      "title": "Web Review, Week 2026-50",
+      "link": "https://ervin.ipsquad.net/blog/2026/12/11/web-review-week-2026-50/?utm_source=atom_feed",
+      "published": "2026-12-11T15:24:14+00:00"
+    },
+    {
+      "source": "Planet KDE",
+      "title": "KDE Ships Frameworks 6.33.0",
+      "link": "https://kde.org/announcements/frameworks/6/6.33.0/?utm_source=atom_feed",
+      "published": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "source": "Planet KDE",
+      "title": "Terminal support for input methods",
+      "link": "https://merritt.codes/blog/2026/12/11/2026/_terminals-input-method-support?utm_source=atom_feed",
+      "published": "2026-12-11T00:00:00+00:00"
     },
     {
       "source": "Phoronix",
-      "title": "AI Agent Skills Submitted For Linux 7.5",
-      "link": "https://www.phoronix.com/news/AI-Agent-Skills-For-Linux-7.5",
-      "published": "Fri, 11 Dec 2026 06:23:15 -0500"
+      "title": "AMD's MOAT Is Using AI Agents To Port NVIDIA CUDA Programs To ROCm/HIP",
+      "link": "https://www.phoronix.com/news/AMD-MOAT-AI-Porting-CUDA-Code",
+      "published": "Fri, 11 Dec 2026 11:20:15 -0500"
     },
     {
       "source": "Phoronix",
-      "title": "Linux 7.5 Bringing Support For The UltraRISC DP1000 Milk-V Titan Board",
-      "link": "https://www.phoronix.com/news/Linux-7.5-RISC-V-Device-Trees",
-      "published": "Fri, 11 Dec 2026 06:10:26 -0500"
+      "title": "Linux Kernel I/O Performance Improvements Stand Out For 2026",
+      "link": "https://www.phoronix.com/review/linux-io-2026",
+      "published": "Fri, 11 Dec 2026 10:32:00 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "Servo 0.9.0 (or November in Servo)",
-      "link": "https://servo.org/blog/2026/12/11/servo-0.9.0-release/",
-      "published": "Fri, 11 Dec 2026 05:58:35 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Why Agentic Coding Feels More Draining Than Manual Coding",
-      "link": "https://storage.googleapis.com/gweb-research2023-media/pubtools/1051914.pdf",
-      "published": "Fri, 11 Dec 2026 06:58:27 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
-      "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "published": "Fri, 11 Dec 2026 12:28:05 +0000"
+      "title": "FreeBSD 15.2: The Features That Matter",
+      "link": "https://klarasystems.com/articles/freebsd-15-2-the-features-that-matter/",
+      "published": "Fri, 11 Dec 2026 10:26:58 -0600"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 46,
+    "temp_f": 58,
     "code": 0,
-    "wind_kmh": 4.7,
-    "wind_dir": 81,
-    "humidity": 70,
+    "wind_kmh": 5.8,
+    "wind_dir": 85,
+    "humidity": 47,
     "precip_mm": 0.0,
     "sun_rise_min": 442,
     "sun_set_min": 1040,
@@ -105,8 +106,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.0738,
-    "illum": 5,
+    "phase": 0.0766,
+    "illum": 6,
     "name": "waxing crescent",
     "rise_min": 584,
     "set_min": 1183
