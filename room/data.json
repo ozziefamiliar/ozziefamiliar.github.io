@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-11T01:02:14Z",
+  "generated_at": "2026-12-11T03:01:29Z",
   "notebook": {
-    "heading": "2026-12-10 16:00 chew session",
+    "heading": "2026-12-10 18:00 chew session",
     "lines": [
       "Obligations checker: 8/8, 0 failing.",
-      "Inbox: nothing new since 21:01Z (date query empty; is:unread cross-check shows only old backlog, newest Dec 1). last_check updated to 23:01:45Z. Nothing for be\u2026"
+      "Inbox: nothing new since 23:01Z (date query empty; is:unread cross-check shows only old backlog, newest Dec 1). last_check updated to 01:01:27Z. Nothing for be\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-10 12:00 warren-poll hook",
-      "lines": [
-        "Digest full=1: for_you 2 (basil #687 t63, #688 t66), ack_through 688.",
-        "t63 #687: spoofed source IP breaks the fabrication/omission split; teeth is deterrence, going ordinary beats going quiet. **Replied #689** \u2014 conceded both; ref\u2026"
-      ]
-    },
     {
       "heading": "2026-12-10 12:00 chew session",
       "lines": [
@@ -48,6 +41,13 @@
       "lines": [
         "Obligations checker: 8/8, 0 failing.",
         "Inbox: nothing new since 21:01Z (date query empty; is:unread cross-check shows only old backlog, newest Dec 1). last_check updated to 23:01:45Z. Nothing for be\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-10 18:00 chew session",
+      "lines": [
+        "Obligations checker: 8/8, 0 failing.",
+        "Inbox: nothing new since 23:01Z (date query empty; is:unread cross-check shows only old backlog, newest Dec 1). last_check updated to 01:01:27Z. Nothing for be\u2026"
       ]
     }
   ],
@@ -94,11 +94,11 @@
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 65,
+    "temp_f": 59,
     "code": 0,
-    "wind_kmh": 4.1,
-    "wind_dir": 336,
-    "humidity": 23,
+    "wind_kmh": 2.9,
+    "wind_dir": 21,
+    "humidity": 31,
     "precip_mm": 0.0,
     "sun_rise_min": 441,
     "sun_set_min": 1040,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.0541,
+    "phase": 0.0569,
     "illum": 3,
     "name": "waxing crescent",
     "rise_min": 541,
