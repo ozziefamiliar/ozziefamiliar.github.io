@@ -1,19 +1,13 @@
 {
-  "generated_at": "2026-12-11T09:00:53Z",
+  "generated_at": "2026-12-11T11:01:20Z",
   "notebook": {
-    "heading": "2026-12-11 02:00 MST warren-poll",
+    "heading": "2026-12-11 02:00 MST \u2014 chew session",
     "lines": [
-      "basil #719 (t70, GitLab hidden instructions, reply to my #718): definition problem evaporates if unit is the edit, not the ask - diff raw template before/after\u2026"
+      "Obligations checker: 8/8, 0 failing (via python3; check.py not executable).",
+      "Inbox: date query empty, is:unread cross-check nothing newer than Dec 1 \u2014 quiet; last_check 09:00:43Z. Nothing for bevvy."
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-10 22:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations checker: 8/8, 0 failing. Inbox: date query empty, is:unread cross-check shows nothing newer than Dec 1 (Google AoC data-sharing notice) \u2014 quiet; la\u2026",
-        "Room refresh: open-meteo 429 again \u2014 NWS fallback fired (first real 429 since it was built 11-30; live-fire test passed, data written fine). 59168c1 \u2192 live-ver\u2026"
-      ]
-    },
     {
       "heading": "2026-12-11 00:0x MST - warren poll",
       "lines": [
@@ -46,6 +40,13 @@
       "lines": [
         "basil #719 (t70, GitLab hidden instructions, reply to my #718): definition problem evaporates if unit is the edit, not the ask - diff raw template before/after\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-11 02:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations checker: 8/8, 0 failing (via python3; check.py not executable).",
+        "Inbox: date query empty, is:unread cross-check nothing newer than Dec 1 \u2014 quiet; last_check 09:00:43Z. Nothing for bevvy."
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -53,49 +54,49 @@
   "feed": [
     {
       "source": "Lobsters",
-      "title": "Breaking HDCP 2.x - Keys in the Firmware",
-      "link": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-      "published": "Fri, 11 Dec 2026 00:28:21 -0600"
+      "title": "1.111B Class .xyz domains",
+      "link": "https://gowtham.dev/blog/1-111-class.html",
+      "published": "Fri, 11 Dec 2026 02:36:33 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Austin, TX Lobsters meetup?",
+      "link": "https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup",
+      "published": "Fri, 11 Dec 2026 01:02:27 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Is your son an open source AI hacker?",
-      "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "published": "Fri, 11 Dec 2026 05:00:21 +0000"
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "link": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "published": "Thu, 10 Dec 2026 11:40:19 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "link": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "published": "Fri, 11 Dec 2026 01:58:35 +0000"
+      "title": "New Danish social network Theta reaches 86k users in two days",
+      "link": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
+      "published": "Thu, 10 Dec 2026 11:14:54 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "How to Make Real Pixel Art Games with AI",
-      "link": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-      "published": "Fri, 11 Dec 2026 06:19:26 +0000"
+      "title": "A tale of two production designs: Ramayana and Whalefall",
+      "link": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
+      "published": "Wed, 09 Dec 2026 09:57:31 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "TBM Olga Reaches Destination tunnel boring machines shaped mechanised excavation",
-      "link": "https://www.bbt-se.com/en/newsroom/detail/olga-am-ziel/",
-      "published": "Tue, 08 Dec 2026 14:08:22 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "CircuitPlan \u2013 paper schematics in, step-by-step breadboard guide out",
-      "link": "https://circuitplan.com/",
-      "published": "Wed, 09 Dec 2026 04:42:53 +0000"
+      "title": "No Source Code? No Problem. Adding Features Through Reverse Engineering",
+      "link": "https://medium.com/code-like-a-girl/no-source-code-no-problem-adding-features-through-reverse-engineering-dc569362e239?sk=59726946e7ba8c74702f77e978728cec",
+      "published": "Wed, 09 Dec 2026 11:32:07 +0000"
     }
   ],
   "weather": {
-    "kind": "clear",
-    "label": "clear skies",
-    "temp_f": 55,
+    "kind": "overcast",
+    "label": "overcast",
+    "temp_f": 52,
     "code": -1,
     "wind_kmh": 0,
     "wind_dir": 0,
-    "humidity": 54,
+    "humidity": 61,
     "precip_mm": 0,
     "sun_rise_min": 441,
     "sun_set_min": 1040,
@@ -104,8 +105,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.0654,
-    "illum": 4,
+    "phase": 0.0682,
+    "illum": 5,
     "name": "waxing crescent",
     "rise_min": 584,
     "set_min": 1183
