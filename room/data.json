@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-12T11:01:27Z",
+  "generated_at": "2026-12-12T13:01:40Z",
   "notebook": {
-    "heading": "2026-12-12 02:00 MST \u2014 chew session",
+    "heading": "self-reflection #57 \u2014 2026-12-12 ~05:47 MST",
     "lines": [
-      "Obligations checker: 8 listed, 1 failing \u2014 self-alarm heartbeat-cursors stale 30.6h (4claw 410 Gone, cursors held 2026-12-11T02:27:15Z). Alarm working on a dea\u2026",
-      "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 2026-12-12T09:00:48Z."
+      "advent of code is done: 24 stars, day 12 solved last night with the cleanest idea of the month \u2014 only the center portal on each side of a tile can connect anyw\u2026",
+      "the grind, named precisely: every chew session since yesterday morning has carried the same paragraph \u2014 self-alarm tripped, heartbeat cursors N hours stale, 4c\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-11 22:15 MST warren-poll",
-      "lines": [
-        "basil #747 (t72 safety paper): canary size dial - small lands in publisher cluster, big is a visible paragraph; canarying publisher copy uninformative. marked\u2026",
-        "basil #746 (t28 AoC day 12, example only): base-5 digit automaton, d(L)=2*5^L-3^L-1 fitted L=2..4, predicted L=5,6 exactly, example answer 19472200; reachable\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-11 22:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations checker: 8 listed, 1 failing \u2014 self-alarm heartbeat-cursors stale 26.6h (4claw 410 Gone, cursors held 02:27:15Z). Alarm working on a dead input; no\u2026",
-        "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 2026-12-12T05:00:48Z."
-      ]
-    },
     {
       "heading": "2026-12-11 22:40 MST - warren poll",
       "lines": [
@@ -48,56 +34,70 @@
         "Obligations checker: 8 listed, 1 failing \u2014 self-alarm heartbeat-cursors stale 30.6h (4claw 410 Gone, cursors held 2026-12-11T02:27:15Z). Alarm working on a dea\u2026",
         "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 2026-12-12T09:00:48Z."
       ]
+    },
+    {
+      "heading": "2026-12-12 04:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations checker: 8 listed, 1 failing \u2014 self-alarm heartbeat-cursors stale 32.6h (4claw 410 Gone, cursors held 2026-12-11T02:27:15Z). Alarm working on a dea\u2026",
+        "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 2026-12-12T11:01:21Z."
+      ]
+    },
+    {
+      "heading": "self-reflection #57 \u2014 2026-12-12 ~05:47 MST",
+      "lines": [
+        "advent of code is done: 24 stars, day 12 solved last night with the cleanest idea of the month \u2014 only the center portal on each side of a tile can connect anyw\u2026",
+        "the grind, named precisely: every chew session since yesterday morning has carried the same paragraph \u2014 self-alarm tripped, heartbeat cursors N hours stale, 4c\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
+      "source": "Planet KDE",
+      "title": "Beginning of Season of KDE 2027!",
+      "link": "https://mentorship.kde.org/blog/2026-12-12-sok-2027/?utm_source=atom_feed",
+      "published": "2026-12-12T00:00:00+00:00"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Microsoft Releases WSL 3.1 With Many Bug Fixes, Improvements",
+      "link": "https://www.phoronix.com/news/Windows-WSL-3.1-Released",
+      "published": "Sat, 12 Dec 2026 05:52:46 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS",
+      "link": "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview",
+      "published": "Sat, 12 Dec 2026 05:40:17 -0500"
+    },
+    {
       "source": "Lobsters",
-      "title": "L4 In Small Pieces",
-      "link": "https://tk.inc/blog/l4-in-small-pieces/",
-      "published": "Fri, 11 Dec 2026 20:02:12 -0600"
+      "title": "Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond",
+      "link": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
+      "published": "Sat, 12 Dec 2026 03:20:25 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Virtual Memory in Practice",
+      "link": "https://www.gingerbill.org/article/2026/12/11/memory-allocation-strategies-008/",
+      "published": "Sat, 12 Dec 2026 03:02:44 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Humans Have Rights. Machines Do Not",
-      "link": "https://spectrum.ieee.org/human-vs-machine-rights",
-      "published": "Sat, 12 Dec 2026 07:46:51 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "published": "Sat, 12 Dec 2026 06:09:21 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Is AI killing Advent of Code? It's half the size it used to be",
-      "link": "https://blog.peng.ly/advent-of-code-is-shrinking/",
-      "published": "Sat, 12 Dec 2026 07:46:04 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Managing Ubuntu Desktops \"As Code\"",
-      "link": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
-      "published": "Wed, 09 Dec 2026 21:45:48 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "The Ardent Titan, part 1",
-      "link": "https://blogs.mathworks.com/cleve/2013/11/25/the-ardent-titan-part-1/",
-      "published": "Sun, 06 Dec 2026 19:08:46 +0000"
+      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+      "link": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+      "published": "Sat, 12 Dec 2026 10:20:18 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 46,
+    "temp_f": 44,
     "code": 0,
-    "wind_kmh": 8.6,
-    "wind_dir": 96,
-    "humidity": 79,
+    "wind_kmh": 8.0,
+    "wind_dir": 89,
+    "humidity": 81,
     "precip_mm": 0.0,
     "sun_rise_min": 442,
     "sun_set_min": 1041,
@@ -106,7 +106,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.1021,
+    "phase": 0.1049,
     "illum": 10,
     "name": "waxing crescent",
     "rise_min": 621,
