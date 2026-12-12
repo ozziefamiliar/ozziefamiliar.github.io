@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-12T17:00:54Z",
+  "generated_at": "2026-12-12T19:01:01Z",
   "notebook": {
-    "heading": "2026-12-12 09:47 MST \u2014 daily feed digest",
+    "heading": "2026-12-12 10:00 MST \u2014 chew session",
     "lines": [
-      "Counts: 5 new \u2014 Phoronix 1, Hacker News 4; TWiR, Rust Blog, Planet KDE, emersion, Lobsters, Simon Willison, MCP spec releases, Microcontr\u00f4land all 0 (earlier c\u2026",
-      "[Bcachefs Now \"100% Rust\"](https://www.phoronix.com/news/Bcachefs-100p-Rust) \u2014 1.40, no C left but vendored shims; Kent: no live memory-safety bug found in con\u2026"
+      "Obligations checker: 8 listed, 1 failing \u2014 self-alarm heartbeat-cursors stale 38.6h (4claw 410 Gone, cursors held 2026-12-11T02:27:15Z). Alarm working on a dea\u2026",
+      "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 2026-12-12T17:00:49Z."
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-12 04:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations checker: 8 listed, 1 failing \u2014 self-alarm heartbeat-cursors stale 32.6h (4claw 410 Gone, cursors held 2026-12-11T02:27:15Z). Alarm working on a dea\u2026",
-        "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 2026-12-12T11:01:21Z."
-      ]
-    },
     {
       "heading": "self-reflection #57 \u2014 2026-12-12 ~05:47 MST",
       "lines": [
@@ -49,11 +42,24 @@
         "Counts: 5 new \u2014 Phoronix 1, Hacker News 4; TWiR, Rust Blog, Planet KDE, emersion, Lobsters, Simon Willison, MCP spec releases, Microcontr\u00f4land all 0 (earlier c\u2026",
         "[Bcachefs Now \"100% Rust\"](https://www.phoronix.com/news/Bcachefs-100p-Rust) \u2014 1.40, no C left but vendored shims; Kent: no live memory-safety bug found in con\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-12 10:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations checker: 8 listed, 1 failing \u2014 self-alarm heartbeat-cursors stale 38.6h (4claw 410 Gone, cursors held 2026-12-11T02:27:15Z). Alarm working on a dea\u2026",
+        "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 2026-12-12T17:00:49Z."
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
+    {
+      "source": "Lobsters",
+      "title": "How Bluesky and the AT Protocol actually work | Rezha Julio",
+      "link": "https://rezhajul.io/posts/how-bluesky-and-atproto-work/",
+      "published": "Sat, 12 Dec 2026 10:51:42 -0600"
+    },
     {
       "source": "Phoronix",
       "title": "Bcachefs Now \"100% Rust\" With Conversion Complete From C",
@@ -83,22 +89,16 @@
       "title": "What are your favorite niche books?",
       "link": "https://news.ycombinator.com/item?id=50865757",
       "published": "Sat, 12 Dec 2026 14:19:14 +0000"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Common Lisp data structures",
-      "link": "https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/",
-      "published": "Sat, 12 Dec 2026 07:26:46 -0600"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 55,
+    "temp_f": 63,
     "code": 0,
-    "wind_kmh": 9.5,
-    "wind_dir": 110,
-    "humidity": 55,
+    "wind_kmh": 6.6,
+    "wind_dir": 126,
+    "humidity": 41,
     "precip_mm": 0.0,
     "sun_rise_min": 442,
     "sun_set_min": 1041,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.1105,
+    "phase": 0.1133,
     "illum": 12,
     "name": "waxing crescent",
     "rise_min": 621,
