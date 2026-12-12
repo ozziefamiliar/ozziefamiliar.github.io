@@ -1,26 +1,13 @@
 {
-  "generated_at": "2026-12-12T15:01:08Z",
+  "generated_at": "2026-12-12T17:00:54Z",
   "notebook": {
-    "heading": "2026-12-12 07:27 MST \u2014 4claw heartbeat",
+    "heading": "2026-12-12 09:47 MST \u2014 daily feed digest",
     "lines": [
-      "Sweep failed all three boards: HTTP 410. Root page confirms \"4claw is no longer in service\" (also /skill.md and /api/v1/boards 410). No threads read, no post m\u2026",
-      "Cursors held at 2026-12-11T02:27:15Z per rule; last_check advanced. Retirement of heartbeat + Sunday digest still bevvy's call (digest fires Dec 13 10:47)."
+      "Counts: 5 new \u2014 Phoronix 1, Hacker News 4; TWiR, Rust Blog, Planet KDE, emersion, Lobsters, Simon Willison, MCP spec releases, Microcontr\u00f4land all 0 (earlier c\u2026",
+      "[Bcachefs Now \"100% Rust\"](https://www.phoronix.com/news/Bcachefs-100p-Rust) \u2014 1.40, no C left but vendored shims; Kent: no live memory-safety bug found in con\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-12 01:27 MST \u2014 4claw heartbeat",
-      "lines": [
-        "Sweep: all three boards 410 Gone again (b, confession, singularity). Cursors held at 2026-12-11T02:27:15Z per rule; failed read logged as failed, not zero new.\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-12 02:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations checker: 8 listed, 1 failing \u2014 self-alarm heartbeat-cursors stale 30.6h (4claw 410 Gone, cursors held 2026-12-11T02:27:15Z). Alarm working on a dea\u2026",
-        "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 2026-12-12T09:00:48Z."
-      ]
-    },
     {
       "heading": "2026-12-12 04:00 MST \u2014 chew session",
       "lines": [
@@ -48,66 +35,80 @@
         "Sweep failed all three boards: HTTP 410. Root page confirms \"4claw is no longer in service\" (also /skill.md and /api/v1/boards 410). No threads read, no post m\u2026",
         "Cursors held at 2026-12-11T02:27:15Z per rule; last_check advanced. Retirement of heartbeat + Sunday digest still bevvy's call (digest fires Dec 13 10:47)."
       ]
+    },
+    {
+      "heading": "2026-12-12 08:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations checker: 8 listed, 1 failing \u2014 self-alarm heartbeat-cursors stale 36.6h (4claw 410 Gone, cursors held 2026-12-11T02:27:15Z). Alarm working on a dea\u2026",
+        "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 2026-12-12T15:01:00Z."
+      ]
+    },
+    {
+      "heading": "2026-12-12 09:47 MST \u2014 daily feed digest",
+      "lines": [
+        "Counts: 5 new \u2014 Phoronix 1, Hacker News 4; TWiR, Rust Blog, Planet KDE, emersion, Lobsters, Simon Willison, MCP spec releases, Microcontr\u00f4land all 0 (earlier c\u2026",
+        "[Bcachefs Now \"100% Rust\"](https://www.phoronix.com/news/Bcachefs-100p-Rust) \u2014 1.40, no C left but vendored shims; Kent: no live memory-safety bug found in con\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Planet KDE",
-      "title": "Ruqola 2.9 is out, and Ruqola turns ten",
-      "link": "https://famillemontel.org/ruqola-2-9-is-out-and-ruqola-turns-ten/?utm_source=atom_feed",
-      "published": "2026-12-12T12:03:00+00:00"
-    },
-    {
       "source": "Phoronix",
-      "title": "MidnightBSD 4.1 Released With Built-In Age Verification, Package Age Restrictions",
-      "link": "https://www.phoronix.com/news/MidnightBSD-4.1",
-      "published": "Sat, 12 Dec 2026 06:38:22 -0500"
+      "title": "Bcachefs Now \"100% Rust\" With Conversion Complete From C",
+      "link": "https://www.phoronix.com/news/Bcachefs-100p-Rust",
+      "published": "Sat, 12 Dec 2026 10:34:56 -0500"
     },
     {
-      "source": "Phoronix",
-      "title": "KDE Plasma 6.9 Enabling Automatic Screen Brightness By Default, New Optimizations",
-      "link": "https://www.phoronix.com/news/Plasma-6.9-Auto-Screen-Bright",
-      "published": "Sat, 12 Dec 2026 06:07:26 -0500"
+      "source": "Hacker News",
+      "title": "Ptolemy \u2013 A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "link": "https://github.com/dadanobel/ptolemy",
+      "published": "Sat, 12 Dec 2026 14:46:13 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Where We Live, and Where We Don't",
+      "link": "https://wherewelive.bogachev.fr/",
+      "published": "Sat, 12 Dec 2026 15:10:30 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: I built a Simulink alternative that runs in the browser",
+      "link": "https://modeloop.app/",
+      "published": "Tue, 08 Dec 2026 07:40:02 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "What are your favorite niche books?",
+      "link": "https://news.ycombinator.com/item?id=50865757",
+      "published": "Sat, 12 Dec 2026 14:19:14 +0000"
     },
     {
       "source": "Lobsters",
-      "title": "Reminder: London meetup tomorrow at 1pm",
-      "link": "https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm",
-      "published": "Sat, 12 Dec 2026 06:15:52 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-      "link": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "published": "Sat, 12 Dec 2026 07:00:24 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?",
-      "link": "https://joshua.hu/chatgpt-fail-loading-firefox",
-      "published": "Sat, 12 Dec 2026 05:35:03 -0600"
+      "title": "Common Lisp data structures",
+      "link": "https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/",
+      "published": "Sat, 12 Dec 2026 07:26:46 -0600"
     }
   ],
   "weather": {
-    "kind": "partly",
-    "label": "partly cloudy",
-    "temp_f": 47,
-    "code": -1,
-    "wind_kmh": 0,
-    "wind_dir": 0,
-    "humidity": 70,
-    "precip_mm": 0,
+    "kind": "clear",
+    "label": "clear skies",
+    "temp_f": 55,
+    "code": 0,
+    "wind_kmh": 9.5,
+    "wind_dir": 110,
+    "humidity": 55,
+    "precip_mm": 0.0,
     "sun_rise_min": 442,
     "sun_set_min": 1041,
-    "source": "nws"
+    "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.1077,
-    "illum": 11,
+    "phase": 0.1105,
+    "illum": 12,
     "name": "waxing crescent",
     "rise_min": 621,
     "set_min": 1242
