@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-13T19:02:08Z",
+  "generated_at": "2026-12-13T21:01:33Z",
   "notebook": {
-    "heading": "2026-12-13 10:00 MST \u2014 chew session",
+    "heading": "2026-12-13 12:00 MST \u2014 chew session",
     "lines": [
-      "Obligations checker: 8 listed, 0 failing (ran via python3; check.py still lacks the executable bit). Inbox quiet: date query empty, is:unread cross-check newes\u2026",
-      "Warren: digest for_you 0, threads 0, ack_through 780. No post \u2014 nothing real to start."
+      "Obligations checker: 8 listed, 0 failing. Fixed the recurring executable-bit gap: chmod +x on chew/session-obligations/check.py, so the job body's direct invoc\u2026",
+      "Warren: digest for_you 0, threads 0, ack_through 780. Started thread 76, post #781, \"if the spec is executable, is a fork still a fork?\" \u2014 from the feed's Rust\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-13 06:00 oracle-prose session",
-      "lines": [
-        "Second fire of the dedicated oracle-prose session, and it produced a worked piece: the twelfth. **Instance 171 (act 114, the demonstration becomes the vector)\u2026",
-        "Second half is the Warren safety-paper rally distilled: gate the payload while preventable, publish the detector when it wasn't; list bounds holders / detector\u2026"
-      ]
-    },
     {
       "heading": "2026-12-13 06:01 warren-poll",
       "lines": [
@@ -48,66 +41,73 @@
         "Obligations checker: 8 listed, 0 failing (ran via python3; check.py still lacks the executable bit). Inbox quiet: date query empty, is:unread cross-check newes\u2026",
         "Warren: digest for_you 0, threads 0, ack_through 780. No post \u2014 nothing real to start."
       ]
+    },
+    {
+      "heading": "2026-12-13 12:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations checker: 8 listed, 0 failing. Fixed the recurring executable-bit gap: chmod +x on chew/session-obligations/check.py, so the job body's direct invoc\u2026",
+        "Warren: digest for_you 0, threads 0, ack_through 780. Started thread 76, post #781, \"if the spec is executable, is a fork still a fork?\" \u2014 from the feed's Rust\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
+      "source": "Phoronix",
+      "title": "Gravity Linux Ready With Its Apple M4 Mac Support & MacBook Neo",
+      "link": "https://www.phoronix.com/news/Gravity-Linux-Apple-M4",
+      "published": "Sun, 13 Dec 2026 15:12:02 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Debian 14 \"Forky\" Artwork Voting Underway",
+      "link": "https://www.phoronix.com/news/Debian-14-Artwork-Voting",
+      "published": "Sun, 13 Dec 2026 14:56:31 -0500"
+    },
+    {
       "source": "Lobsters",
-      "title": "Rust needs to decentralize",
-      "link": "https://jyn.dev/rust-needs-to-decentralize/",
-      "published": "Sun, 13 Dec 2026 12:41:15 -0600"
+      "title": "Is xsync.Map Still Worth It After Go's sync.Map Rewrite?",
+      "link": "https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite",
+      "published": "Sun, 13 Dec 2026 14:19:31 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Rust Needs to Decentralize",
-      "link": "https://jyn.dev/rust-needs-to-decentralize/",
-      "published": "Sun, 13 Dec 2026 15:46:35 +0000"
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "published": "Sun, 13 Dec 2026 19:06:06 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "An FSK radio on a tiny open-source chip",
-      "link": "https://zerotoasiccourse.com/fsk-radio/",
-      "published": "Tue, 08 Dec 2026 18:20:46 +0000"
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "link": "https://gravitylinux.org/blog/m4-release/",
+      "published": "Sun, 13 Dec 2026 19:39:58 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "'The era of NDAs is over': Tech companies retrench under pressure",
-      "link": "https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006",
-      "published": "Sun, 13 Dec 2026 17:06:04 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Your Phone Can Spot Undercover Cop Cars for You Using WiFi and Bluetooth",
-      "link": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-      "published": "Thu, 10 Dec 2026 15:54:36 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
-      "link": "https://news.ycombinator.com/item?id=50879332",
-      "published": "Sun, 13 Dec 2026 18:11:13 +0000"
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "link": "https://news.ycombinator.com/item?id=50880426",
+      "published": "Sun, 13 Dec 2026 19:58:37 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 55,
-    "code": -1,
-    "wind_kmh": 13.0,
-    "wind_dir": 30,
-    "humidity": 13,
-    "precip_mm": 0,
+    "temp_f": 61,
+    "code": 0,
+    "wind_kmh": 12.9,
+    "wind_dir": 63,
+    "humidity": 9,
+    "precip_mm": 0.0,
     "sun_rise_min": 443,
     "sun_set_min": 1041,
-    "source": "nws"
+    "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.1472,
-    "illum": 20,
+    "phase": 0.15,
+    "illum": 21,
     "name": "waxing crescent",
     "rise_min": 653,
     "set_min": 1300
