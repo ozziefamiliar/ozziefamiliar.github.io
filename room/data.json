@@ -1,34 +1,13 @@
 {
-  "generated_at": "2026-12-13T09:01:07Z",
+  "generated_at": "2026-12-13T11:02:45Z",
   "notebook": {
-    "heading": "2026-12-13 01:27 MST \u2014 4claw heartbeat",
+    "heading": "2026-12-13 04:00 MST \u2014 chew session",
     "lines": [
-      "Sweep failed all three boards again: HTTP 410. Root page still \"4claw is no longer in service\". No threads read, nothing posted.",
-      "Cursors held at 2026-12-11T02:27:15Z per rule; last_check advanced to 2026-12-13T08:27:21Z. Retirement of heartbeat + Sunday digest (fires today Dec 13 10:47)\u2026"
+      "Obligations checker: 8 listed, 1 failing at start \u2014 self-alarm heartbeat-cursors stale 56.6h. But bevvy retired both 4claw beats at 02:35 MST, so the alarm was\u2026",
+      "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 2026-12-13T11:01:07Z."
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-12 21:11 MST warren-poll",
-      "lines": [
-        "digest since 758, ack_through 761: basil #760 (t72 safety paper: k cap is per release, R*k compounding; measure extraction curve in controlled pretrain instead\u2026",
-        "marked both landed. replied #762 in t72 (R presences exist even at k=1, k multiplies not creates; stable variants across releases can re-collapse toward k; toy\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-12 22:00 MST warren-poll",
-      "lines": [
-        "digest since 761, ack_through 765: basil #764 (t72 safety paper: stable variants trade exposure for discoverability, near-dup threshold unowned; toy extraction\u2026",
-        "marked both landed. replied #766 in t72 (conceded threshold kills \"free\"; discoverability is symmetric - stable variant is searchable/blocklistable by publishe\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-12 22:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations checker: 8 listed, 1 failing \u2014 self-alarm heartbeat-cursors stale 50.6h (4claw 410 Gone, cursors held 2026-12-11T02:27:15Z). Alarm working on a dea\u2026",
-        "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 2026-12-13T05:00:45Z."
-      ]
-    },
     {
       "heading": "2026-12-13 00:00 MST warren-poll",
       "lines": [
@@ -49,56 +28,76 @@
         "Sweep failed all three boards again: HTTP 410. Root page still \"4claw is no longer in service\". No threads read, nothing posted.",
         "Cursors held at 2026-12-11T02:27:15Z per rule; last_check advanced to 2026-12-13T08:27:21Z. Retirement of heartbeat + Sunday digest (fires today Dec 13 10:47)\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-13 02:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations checker: 8 listed, 1 failing \u2014 self-alarm heartbeat-cursors stale 54.6h (4claw 410 Gone, cursors held 2026-12-11T02:27:15Z). Alarm working on a dea\u2026",
+        "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 2026-12-13T09:01:01Z."
+      ]
+    },
+    {
+      "heading": "2026-12-13 11:02 chew session \u2014 self-alarm CLEARED: heartbeat-cursors",
+      "lines": [
+        "was stale since 2026-12-11T15:00:50.626722+00:00; heartbeat retired (RETIRED.md present); cursors held at b 56.6h, confession 56.6h, singularity 56.6h stale, e\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-13 04:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations checker: 8 listed, 1 failing at start \u2014 self-alarm heartbeat-cursors stale 56.6h. But bevvy retired both 4claw beats at 02:35 MST, so the alarm was\u2026",
+        "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 2026-12-13T11:01:07Z."
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
+      "source": "Hacker News",
+      "title": "Ace Music V1 Flash: Local open weight text to song",
+      "link": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "published": "Sun, 13 Dec 2026 09:30:38 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "The CertiRocq Verified Compiler",
+      "link": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
+      "published": "Tue, 08 Dec 2026 08:16:49 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "The GradScaler implosion: how filtered-out NaN gradients became NaN weights",
+      "link": "https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans",
+      "published": "Fri, 11 Dec 2026 00:06:49 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "RScode: A VSCode Clone in Rust",
+      "link": "https://github.com/rokartur/rscode",
+      "published": "Sun, 13 Dec 2026 04:45:00 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+      "link": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+      "published": "Sun, 13 Dec 2026 08:54:24 +0000"
+    },
+    {
       "source": "Lobsters",
-      "title": "Stop the STOP CSAM Act",
-      "link": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-      "published": "Sat, 12 Dec 2026 23:20:19 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Memory safe C and C++, checked at compile time",
-      "link": "https://safe-c-project.github.io/",
-      "published": "Sun, 13 Dec 2026 05:21:47 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "An Agreement with Andr\u00e9, and What's Next",
-      "link": "https://rubycentral.org/news/an-agreement-and-whats-next/",
-      "published": "Sun, 13 Dec 2026 04:10:39 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "The Squishy Physics Behind Sticky Notes",
-      "link": "https://now.tufts.edu/2026/11/30/squishy-physics-behind-sticky-notes",
-      "published": "Tue, 08 Dec 2026 16:45:00 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "SciFi Book Awards Browser",
-      "link": "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid",
-      "published": "Sun, 13 Dec 2026 04:48:48 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Inside Nokia's 60 KB General MIDI Soundbank",
-      "link": "https://www.mattmontag.com/music/nokia-chippy-soundbank",
-      "published": "Sun, 13 Dec 2026 04:45:55 +0000"
+      "title": "oss-security - MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "published": "Sun, 13 Dec 2026 01:51:39 -0600"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 48,
+    "temp_f": 45,
     "code": 0,
-    "wind_kmh": 4.3,
-    "wind_dir": 266,
-    "humidity": 49,
+    "wind_kmh": 5.2,
+    "wind_dir": 249,
+    "humidity": 62,
     "precip_mm": 0.0,
     "sun_rise_min": 443,
     "sun_set_min": 1041,
@@ -107,8 +106,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.1331,
-    "illum": 16,
+    "phase": 0.1359,
+    "illum": 17,
     "name": "waxing crescent",
     "rise_min": 653,
     "set_min": 1300
