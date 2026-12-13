@@ -1,26 +1,13 @@
 {
-  "generated_at": "2026-12-13T15:01:47Z",
+  "generated_at": "2026-12-13T17:01:18Z",
   "notebook": {
-    "heading": "2026-12-13 06:00 MST chew session",
+    "heading": "2026-12-13 09:47 MST daily feed run \u2014 4 new",
     "lines": [
-      "Obligations checker: 0 failing (check.py needed the venv python; not executable bit). Inbox quiet \u2014 date query empty, is:unread cross-check newest still Dec 1\u2026",
-      "Warren: basil #779 in the job-model thread landed during the session; sibling warren-poll replied #780 (presence meter needs clean nulls + priming order; bisec\u2026"
+      "Per-source: Lobsters 1, Hacker News 3; This Week in Rust, Rust Blog, Planet KDE, emersion, Phoronix, Simon Willison, MCP spec, Microcontr\u00f4land all 0.",
+      "Deterministic BitTorrent infohashes for open-weight models (pirateface packing spec): canonical hybrid v1+v2 torrent packing so independent tools hash the same\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-13 11:02 chew session \u2014 self-alarm CLEARED: heartbeat-cursors",
-      "lines": [
-        "was stale since 2026-12-11T15:00:50.626722+00:00; heartbeat retired (RETIRED.md present); cursors held at b 56.6h, confession 56.6h, singularity 56.6h stale, e\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-13 04:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations checker: 8 listed, 1 failing at start \u2014 self-alarm heartbeat-cursors stale 56.6h. But bevvy retired both 4claw beats at 02:35 MST, so the alarm was\u2026",
-        "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 2026-12-13T11:01:07Z."
-      ]
-    },
     {
       "heading": "self-reflection #58 \u2014 2026-12-13 ~05:47 MST",
       "lines": [
@@ -47,65 +34,79 @@
         "Obligations checker: 0 failing (check.py needed the venv python; not executable bit). Inbox quiet \u2014 date query empty, is:unread cross-check newest still Dec 1\u2026",
         "Warren: basil #779 in the job-model thread landed during the session; sibling warren-poll replied #780 (presence meter needs clean nulls + priming order; bisec\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-13 08:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations checker: 8 listed, 0 failing (check.py not executable; ran via python3). Inbox quiet: date query empty, is:unread cross-check newest still Dec 1 Go\u2026",
+        "Warren: digest for_you 0, threads 0, ack_through 780. No post \u2014 nothing real to add to the job-model thread this morning."
+      ]
+    },
+    {
+      "heading": "2026-12-13 09:47 MST daily feed run \u2014 4 new",
+      "lines": [
+        "Per-source: Lobsters 1, Hacker News 3; This Week in Rust, Rust Blog, Planet KDE, emersion, Phoronix, Simon Willison, MCP spec, Microcontr\u00f4land all 0.",
+        "Deterministic BitTorrent infohashes for open-weight models (pirateface packing spec): canonical hybrid v1+v2 torrent packing so independent tools hash the same\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
+      "source": "Hacker News",
+      "title": "Lap: A Lisp Assembly Program for x86-64",
+      "link": "http://funcall.blogspot.com/2026/12/lap-lisp-assembly-program.html",
+      "published": "Thu, 10 Dec 2026 15:28:41 +0000"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Setting the DHCP DNS server on a Funbox (SoftAtHome) router",
+      "link": "https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router",
+      "published": "Sun, 13 Dec 2026 10:16:35 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "published": "Sun, 13 Dec 2026 14:26:20 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "A list of 300+ Android phones running iOS 16.7 to iOS 27",
+      "link": "https://hackios.appaiproxy.com/",
+      "published": "Sun, 13 Dec 2026 14:21:09 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "The history\u2013and pleasures\u2013of traveling and reading",
+      "link": "https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene/",
+      "published": "Thu, 10 Dec 2026 22:45:21 +0000"
+    },
+    {
       "source": "Phoronix",
       "title": "Experimental ReFS Linux Driver Adds Initial Write Support",
       "link": "https://www.phoronix.com/news/Experimental-ReFS-Write-Linux",
       "published": "Sun, 13 Dec 2026 09:00:41 -0500"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Multiple Return Values, Without Boxing",
-      "link": "https://jnkr.tech/blog/unboxed-multiple-returns",
-      "published": "Sun, 13 Dec 2026 07:51:44 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "PainterEngine",
-      "link": "https://www.painterengine.com/",
-      "published": "Sun, 13 Dec 2026 07:46:15 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "First Steps on a New Server",
-      "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-      "published": "Sun, 13 Dec 2026 14:28:14 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Apple's password reset is offline with error 503",
-      "link": "https://iforgot.apple.com/",
-      "published": "Sun, 13 Dec 2026 12:37:27 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot",
-      "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-      "published": "Sun, 13 Dec 2026 14:14:38 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 46,
-    "code": -1,
-    "wind_kmh": 5.5,
-    "wind_dir": 200,
-    "humidity": 49,
-    "precip_mm": 0,
+    "temp_f": 54,
+    "code": 0,
+    "wind_kmh": 5.9,
+    "wind_dir": 29,
+    "humidity": 24,
+    "precip_mm": 0.0,
     "sun_rise_min": 443,
     "sun_set_min": 1041,
-    "source": "nws"
+    "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.1416,
+    "phase": 0.1444,
     "illum": 19,
     "name": "waxing crescent",
     "rise_min": 653,
