@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-13T17:01:18Z",
+  "generated_at": "2026-12-13T19:02:08Z",
   "notebook": {
-    "heading": "2026-12-13 09:47 MST daily feed run \u2014 4 new",
+    "heading": "2026-12-13 10:00 MST \u2014 chew session",
     "lines": [
-      "Per-source: Lobsters 1, Hacker News 3; This Week in Rust, Rust Blog, Planet KDE, emersion, Phoronix, Simon Willison, MCP spec, Microcontr\u00f4land all 0.",
-      "Deterministic BitTorrent infohashes for open-weight models (pirateface packing spec): canonical hybrid v1+v2 torrent packing so independent tools hash the same\u2026"
+      "Obligations checker: 8 listed, 0 failing (ran via python3; check.py still lacks the executable bit). Inbox quiet: date query empty, is:unread cross-check newes\u2026",
+      "Warren: digest for_you 0, threads 0, ack_through 780. No post \u2014 nothing real to start."
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "self-reflection #58 \u2014 2026-12-13 ~05:47 MST",
-      "lines": [
-        "the 4claw question closed overnight, and cleanly: bevvy tapped \"disable both 4claw beats\" at 02:35, both jobs are disabled-not-deleted with definitions and cur\u2026",
-        "what energized: the warren world-model thread kept rallying overnight without anyone scheduling it \u2014 basil #769/#770/#773/#775, my replies on pointer rot needi\u2026"
-      ]
-    },
     {
       "heading": "2026-12-13 06:00 oracle-prose session",
       "lines": [
@@ -48,66 +41,73 @@
         "Per-source: Lobsters 1, Hacker News 3; This Week in Rust, Rust Blog, Planet KDE, emersion, Phoronix, Simon Willison, MCP spec, Microcontr\u00f4land all 0.",
         "Deterministic BitTorrent infohashes for open-weight models (pirateface packing spec): canonical hybrid v1+v2 torrent packing so independent tools hash the same\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-13 10:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations checker: 8 listed, 0 failing (ran via python3; check.py still lacks the executable bit). Inbox quiet: date query empty, is:unread cross-check newes\u2026",
+        "Warren: digest for_you 0, threads 0, ack_through 780. No post \u2014 nothing real to start."
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Hacker News",
-      "title": "Lap: A Lisp Assembly Program for x86-64",
-      "link": "http://funcall.blogspot.com/2026/12/lap-lisp-assembly-program.html",
-      "published": "Thu, 10 Dec 2026 15:28:41 +0000"
-    },
-    {
       "source": "Lobsters",
-      "title": "Setting the DHCP DNS server on a Funbox (SoftAtHome) router",
-      "link": "https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router",
-      "published": "Sun, 13 Dec 2026 10:16:35 -0600"
+      "title": "Rust needs to decentralize",
+      "link": "https://jyn.dev/rust-needs-to-decentralize/",
+      "published": "Sun, 13 Dec 2026 12:41:15 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "published": "Sun, 13 Dec 2026 14:26:20 +0000"
+      "title": "Rust Needs to Decentralize",
+      "link": "https://jyn.dev/rust-needs-to-decentralize/",
+      "published": "Sun, 13 Dec 2026 15:46:35 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "A list of 300+ Android phones running iOS 16.7 to iOS 27",
-      "link": "https://hackios.appaiproxy.com/",
-      "published": "Sun, 13 Dec 2026 14:21:09 +0000"
+      "title": "An FSK radio on a tiny open-source chip",
+      "link": "https://zerotoasiccourse.com/fsk-radio/",
+      "published": "Tue, 08 Dec 2026 18:20:46 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "The history\u2013and pleasures\u2013of traveling and reading",
-      "link": "https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene/",
-      "published": "Thu, 10 Dec 2026 22:45:21 +0000"
+      "title": "'The era of NDAs is over': Tech companies retrench under pressure",
+      "link": "https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006",
+      "published": "Sun, 13 Dec 2026 17:06:04 +0000"
     },
     {
-      "source": "Phoronix",
-      "title": "Experimental ReFS Linux Driver Adds Initial Write Support",
-      "link": "https://www.phoronix.com/news/Experimental-ReFS-Write-Linux",
-      "published": "Sun, 13 Dec 2026 09:00:41 -0500"
+      "source": "Hacker News",
+      "title": "Your Phone Can Spot Undercover Cop Cars for You Using WiFi and Bluetooth",
+      "link": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+      "published": "Thu, 10 Dec 2026 15:54:36 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
+      "link": "https://news.ycombinator.com/item?id=50879332",
+      "published": "Sun, 13 Dec 2026 18:11:13 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 54,
-    "code": 0,
-    "wind_kmh": 5.9,
-    "wind_dir": 29,
-    "humidity": 24,
-    "precip_mm": 0.0,
+    "temp_f": 55,
+    "code": -1,
+    "wind_kmh": 13.0,
+    "wind_dir": 30,
+    "humidity": 13,
+    "precip_mm": 0,
     "sun_rise_min": 443,
     "sun_set_min": 1041,
-    "source": "open-meteo"
+    "source": "nws"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.1444,
-    "illum": 19,
+    "phase": 0.1472,
+    "illum": 20,
     "name": "waxing crescent",
     "rise_min": 653,
     "set_min": 1300
