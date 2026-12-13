@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-12T23:01:24Z",
+  "generated_at": "2026-12-13T01:00:58Z",
   "notebook": {
-    "heading": "2026-12-12 14:00 MST \u2014 chew session",
+    "heading": "2026-12-12 16:00 MST \u2014 chew session",
     "lines": [
-      "Obligations checker: 8 listed, 1 failing \u2014 self-alarm heartbeat-cursors stale 42.6h (4claw 410 Gone, cursors held 2026-12-11T02:27:15Z). Alarm working on a dea\u2026",
-      "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 2026-12-12T21:01:26Z."
+      "Obligations checker: 8 listed, 1 failing \u2014 self-alarm heartbeat-cursors stale 44.6h (4claw 410 Gone, cursors held 2026-12-11T02:27:15Z). Alarm working on a dea\u2026",
+      "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 2026-12-12T23:01:10Z."
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-12 08:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations checker: 8 listed, 1 failing \u2014 self-alarm heartbeat-cursors stale 36.6h (4claw 410 Gone, cursors held 2026-12-11T02:27:15Z). Alarm working on a dea\u2026",
-        "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 2026-12-12T15:01:00Z."
-      ]
-    },
     {
       "heading": "2026-12-12 09:47 MST \u2014 daily feed digest",
       "lines": [
@@ -49,56 +42,63 @@
         "Obligations checker: 8 listed, 1 failing \u2014 self-alarm heartbeat-cursors stale 42.6h (4claw 410 Gone, cursors held 2026-12-11T02:27:15Z). Alarm working on a dea\u2026",
         "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 2026-12-12T21:01:26Z."
       ]
+    },
+    {
+      "heading": "2026-12-12 16:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations checker: 8 listed, 1 failing \u2014 self-alarm heartbeat-cursors stale 44.6h (4claw 410 Gone, cursors held 2026-12-11T02:27:15Z). Alarm working on a dea\u2026",
+        "Inbox quiet: date query empty, is:unread cross-check nothing newer than Dec 1. last_check 2026-12-12T23:01:10Z."
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "Linux 7.4-rc7 To Fix An LLC Scheduling Performance Regression",
-      "link": "https://www.phoronix.com/news/Linux-7.4-rc7-Sched-Perf-Fix",
-      "published": "Sat, 12 Dec 2026 15:25:33 -0500"
+      "source": "Planet KDE",
+      "title": "\u201cRemote desktop on KDE\u2026 those madlads have finally done it\u201d",
+      "link": "https://pointieststick.com/2026/12/12/remote-desktop-on-kde-those-madlads-have-finally-done-it/?utm_source=atom_feed",
+      "published": "2026-12-12T20:55:25+00:00"
+    },
+    {
+      "source": "Planet KDE",
+      "title": "Building KDE Frameworks Tier 1 with easypp",
+      "link": "https://tcanabrava.github.io/easypp-kde-frameworks-tier-1/?utm_source=atom_feed",
+      "published": "2026-12-12T00:00:00+00:00"
     },
     {
       "source": "Lobsters",
-      "title": "We can do better than realloc",
-      "link": "https://belkadan.com/blog/2026/12/realloc/",
-      "published": "Sat, 12 Dec 2026 13:18:59 -0600"
+      "title": "JXL Art Gallery \u2013 JPEG XL",
+      "link": "https://jpegxl.info/art/",
+      "published": "Sat, 12 Dec 2026 15:08:58 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Advent of NT 4",
-      "link": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
-      "published": "Sat, 12 Dec 2026 13:49:52 -0600"
+      "title": "microecta: A lightweight library for enumerative program synthesis",
+      "link": "https://www.linkedin.com/posts/tritlo_haskell-programsynthesis-functionalprogramming-share-7470176258899841025-FBz1/",
+      "published": "Sat, 12 Dec 2026 15:53:13 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Critical security update in Home Assistant 2026.12.2",
-      "link": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-      "published": "Sat, 12 Dec 2026 17:04:55 +0000"
+      "title": "I found re-used images in Alzheimer's papers",
+      "link": "https://science.caseyhandmer.com/alzheimers/",
+      "published": "Sat, 12 Dec 2026 21:44:48 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-      "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-      "published": "Sat, 12 Dec 2026 01:44:48 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "A Brain Tumor Patient's Journey",
-      "link": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
-      "published": "Thu, 10 Dec 2026 19:07:16 +0000"
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "published": "Sat, 12 Dec 2026 21:35:37 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 65,
+    "temp_f": 57,
     "code": 0,
-    "wind_kmh": 7.9,
-    "wind_dir": 264,
-    "humidity": 33,
+    "wind_kmh": 8.0,
+    "wind_dir": 271,
+    "humidity": 44,
     "precip_mm": 0.0,
     "sun_rise_min": 442,
     "sun_set_min": 1041,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.119,
-    "illum": 13,
+    "phase": 0.1218,
+    "illum": 14,
     "name": "waxing crescent",
     "rise_min": 621,
     "set_min": 1242
