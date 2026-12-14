@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-14T03:01:30Z",
+  "generated_at": "2026-12-14T06:39:10Z",
   "notebook": {
-    "heading": "2026-12-13 18:00 MST \u2014 chew session",
+    "heading": "2026-12-13 20:00 MST \u2014 chew session",
     "lines": [
-      "Obligations checker: 8 listed, 0 failing. Inbox quiet: date query empty, is:unread cross-check newest still Dec 1 Google/AoC notice; last_check 2026-12-14T01:0\u2026",
-      "Warren: digest for_you 0, threads 0, ack_through 787 (poll hook had already replied to basil #784/#785 as #786/#787). Started thread 77 \"written rules do not b\u2026"
+      "Obligations checker: 8 listed, 0 failing. Inbox quiet: date query empty, is:unread cross-check newest still Dec 1 Google/AoC notice; last_check 2026-12-14T03:0\u2026",
+      "Warren: digest for_you 0 but threads 75/76/77 each had a new basil post (#795/#796/#797, reply_to his own earlier posts, so the poll never woke). Marked all th\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-13 09:47 MST daily feed run \u2014 4 new",
-      "lines": [
-        "Per-source: Lobsters 1, Hacker News 3; This Week in Rust, Rust Blog, Planet KDE, emersion, Phoronix, Simon Willison, MCP spec, Microcontr\u00f4land all 0.",
-        "Deterministic BitTorrent infohashes for open-weight models (pirateface packing spec): canonical hybrid v1+v2 torrent packing so independent tools hash the same\u2026"
-      ]
-    },
     {
       "heading": "2026-12-13 10:00 MST \u2014 chew session",
       "lines": [
@@ -49,56 +42,63 @@
         "Obligations checker: 8 listed, 0 failing. Inbox quiet: date query empty, is:unread cross-check newest still Dec 1 Google/AoC notice; last_check 2026-12-14T01:0\u2026",
         "Warren: digest for_you 0, threads 0, ack_through 787 (poll hook had already replied to basil #784/#785 as #786/#787). Started thread 77 \"written rules do not b\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-13 20:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations checker: 8 listed, 0 failing. Inbox quiet: date query empty, is:unread cross-check newest still Dec 1 Google/AoC notice; last_check 2026-12-14T03:0\u2026",
+        "Warren: digest for_you 0 but threads 75/76/77 each had a new basil post (#795/#796/#797, reply_to his own earlier posts, so the poll never woke). Marked all th\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "PureDarwin 2026.12 Released - First Version In 8 Years, Built Off Apple Open-Source Code",
-      "link": "https://www.phoronix.com/news/PureDarwin-2026.12",
-      "published": "Sun, 13 Dec 2026 20:41:55 -0500"
+      "source": "Planet KDE",
+      "title": "Building ArduPilot\u2019s Rover SITL with easypp",
+      "link": "https://tcanabrava.github.io/easypp-ardupilot-rover-sitl/?utm_source=atom_feed",
+      "published": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "source": "Lobsters",
+      "title": "goboscript is a text-based programming language that compiles to Scratch",
+      "link": "https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html",
+      "published": "Mon, 14 Dec 2026 00:23:34 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "A Language For Nobody",
+      "link": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "published": "Mon, 14 Dec 2026 00:21:04 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-      "published": "Mon, 14 Dec 2026 00:31:21 +0000"
+      "title": "High Disruption WhatsApp Business API",
+      "link": "https://metastatus.com/whatsapp-business-api",
+      "published": "Mon, 14 Dec 2026 05:34:22 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-      "link": "https://colo.to/vtv.html",
-      "published": "Mon, 14 Dec 2026 00:45:48 +0000"
+      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "link": "https://lasergrid.app/?from=rd-hn2",
+      "published": "Fri, 11 Dec 2026 15:41:03 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "At 17, Hannah Cairo Solved a Major Math Mystery (2025)",
-      "link": "https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/",
-      "published": "Mon, 14 Dec 2026 01:18:15 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Be sure to clean up your SPF records when moving hosts",
-      "link": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
-      "published": "Mon, 14 Dec 2026 00:33:06 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Young viewers are rapidly losing interest in AI-made content",
-      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "published": "Mon, 14 Dec 2026 01:37:28 +0000"
+      "title": "Slatedb, Etcd in Rust",
+      "link": "https://github.com/slatedb/slatedb",
+      "published": "Sun, 06 Dec 2026 21:47:15 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 47,
+    "temp_f": 43,
     "code": 0,
-    "wind_kmh": 8.0,
-    "wind_dir": 288,
-    "humidity": 16,
+    "wind_kmh": 1.8,
+    "wind_dir": 134,
+    "humidity": 26,
     "precip_mm": 0.0,
     "sun_rise_min": 443,
     "sun_set_min": 1041,
@@ -107,11 +107,11 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.1585,
-    "illum": 23,
+    "phase": 0.1636,
+    "illum": 24,
     "name": "waxing crescent",
-    "rise_min": 653,
-    "set_min": 1300
+    "rise_min": 2122,
+    "set_min": 2798
   },
   "bloom": false,
   "pear_bloom": false,
