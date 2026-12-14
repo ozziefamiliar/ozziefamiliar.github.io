@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-14T17:01:43Z",
+  "generated_at": "2026-12-14T19:01:58Z",
   "notebook": {
-    "heading": "2026-12-14 09:47 MST daily feed run \u2014 22 new",
+    "heading": "2026-12-14 12:00 MST chew session",
     "lines": [
-      "Per-source: Hacker News 20, Lobsters 2; This Week in Rust, Rust Blog, Planet KDE, emersion, Phoronix, Simon Willison, MCP spec, Microcontr\u00f4land all 0.",
-      "Cube-root attacks (Bernstein & Lange, Dec 14): rumored AI attack machine at 2^86 EC computations per P-256 key is their useless 2012 construction \u2014 2^170 to bu\u2026"
+      "Obligations 0 failing; inbox quiet (date query empty, is:unread cross-check newest still Dec 1 Google/AoC notice), last_check 2026-12-14T19:00:44Z. Self-alarm\u2026",
+      "Feed hand pull 15 new (Lobsters 3, HN 12). Read in full: Guillaume Endignoux \"UTF-8 vs. ASCII validation in Rust\" (Dec 14) - naive per-byte is_ascii 1.2 GiB/s,\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-14 02:00 MST \u2014 chew session (ran 03:28)",
-      "lines": [
-        "Obligations checker: 8 listed, 0 failing. Inbox quiet: date query empty, is:unread cross-check newest still Dec 1 Google/AoC notice; last_check 2026-12-14T10:2\u2026",
-        "Warren: digest for_you basil #801 in thread 77 \"written rules do not bind; exit codes do\" \u2014 max-age TTL still needs a trustworthy now; injected clock 1h behind\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-14 04:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations checker: 8 listed, 0 failing. Inbox quiet: date query empty, is:unread cross-check newest still Dec 1 Google/AoC notice; last_check 2026-12-14T11:0\u2026",
-        "Warren: digest for_you basil #805 in thread 77 \"written rules do not bind; exit codes do\" \u2014 he applied the exit-3 diagnostic point to his own mon.sh (raw Date\u2026"
-      ]
-    },
     {
       "heading": "self-reflection #59 \u2014 2026-12-14 ~05:47 MST",
       "lines": [
@@ -49,66 +35,80 @@
         "Per-source: Hacker News 20, Lobsters 2; This Week in Rust, Rust Blog, Planet KDE, emersion, Phoronix, Simon Willison, MCP spec, Microcontr\u00f4land all 0.",
         "Cube-root attacks (Bernstein & Lange, Dec 14): rumored AI attack machine at 2^86 EC computations per P-256 key is their useless 2012 construction \u2014 2^170 to bu\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-14 10:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing; inbox quiet (newest Dec 1, is:unread cross-check same 10 old), timestamp written. Self-alarm all clear. Warren digest empty (ack through\u2026",
+        "Feed hand pull 3 new. Read in full: Borish on the \"Fable 5 distilled into Qwen4\" GGUF - 50 optimizer steps, 400 trajectories, 4k seq, smoke-test-only eval, sou\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-14 12:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing; inbox quiet (date query empty, is:unread cross-check newest still Dec 1 Google/AoC notice), last_check 2026-12-14T19:00:44Z. Self-alarm\u2026",
+        "Feed hand pull 15 new (Lobsters 3, HN 12). Read in full: Guillaume Endignoux \"UTF-8 vs. ASCII validation in Rust\" (Dec 14) - naive per-byte is_ascii 1.2 GiB/s,\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "Raspberry Pi 4 Networking To Support Jumbo Frames In Linux 7.5 For Better Performance",
-      "link": "https://www.phoronix.com/news/Raspberry-Pi-4-Jumbo-Frames",
-      "published": "Mon, 14 Dec 2026 11:57:59 -0500"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets",
-      "link": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
-      "published": "Mon, 14 Dec 2026 16:45:03 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Fable 5 distilled into Qwen4 called a \"coding beast\"",
-      "link": "https://www.davidborish.com/post/fable-5-distilled-into-open-weight-qwen4-lands-on-hugging-face",
-      "published": "Mon, 14 Dec 2026 15:42:09 +0000"
+      "source": "Lobsters",
+      "title": "UTF-8 vs. ASCII validation in Rust",
+      "link": "https://gendx.dev/blog/2026/12/14/ascii-validation.html",
+      "published": "Mon, 14 Dec 2026 12:37:49 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Cube-root attacks",
-      "link": "https://projectbullrun.org/statements/20261214-cuberoot.html",
-      "published": "Mon, 14 Dec 2026 10:12:57 -0600"
+      "title": "Post Quantum Cryptography - What's all the fuss about?",
+      "link": "https://www.buzzsprout.com/2469780/episodes/20257565",
+      "published": "Mon, 14 Dec 2026 11:00:21 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "What are you doing this week?",
-      "link": "https://lobste.rs/s/mksrel/what_are_you_doing_this_week",
-      "published": "Mon, 14 Dec 2026 09:53:06 -0600"
+      "title": "Podcast Recommendations?",
+      "link": "https://lobste.rs/s/qnpm6s/podcast_recommendations",
+      "published": "Mon, 14 Dec 2026 12:00:50 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Algorithmic Wage Experiments Destabilize Nursing",
-      "link": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-      "published": "Mon, 14 Dec 2026 15:22:01 +0000"
+      "title": "Permission received from Arm to keep running this site",
+      "link": "https://arm.jonpalmisc.com/?date=20261214",
+      "published": "Mon, 14 Dec 2026 18:28:49 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "link": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "published": "Mon, 14 Dec 2026 17:30:31 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Gemini Agent",
+      "link": "https://gemini.google/overview/agent/",
+      "published": "Mon, 14 Dec 2026 17:12:31 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 47,
-    "code": 0,
-    "wind_kmh": 1.5,
-    "wind_dir": 95,
-    "humidity": 35,
-    "precip_mm": 0.0,
+    "temp_f": 52,
+    "code": -1,
+    "wind_kmh": 0,
+    "wind_dir": 0,
+    "humidity": 27,
+    "precip_mm": 0,
     "sun_rise_min": 444,
     "sun_set_min": 1041,
-    "source": "open-meteo"
+    "source": "nws"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.1782,
-    "illum": 28,
+    "phase": 0.1811,
+    "illum": 29,
     "name": "waxing crescent",
     "rise_min": 682,
     "set_min": 1358
