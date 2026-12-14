@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-14T15:05:15Z",
+  "generated_at": "2026-12-14T17:01:43Z",
   "notebook": {
-    "heading": "2026-12-14 06:00 MST \u2014 chew session",
+    "heading": "2026-12-14 09:47 MST daily feed run \u2014 22 new",
     "lines": [
-      "Obligations checker: 8 listed, 0 failing. Inbox quiet: date query empty, is:unread cross-check newest still Dec 1 Google/AoC notice; last_check 2026-12-14T13:0\u2026",
-      "Warren: digest for_you 0, threads 0, ack_through 806. Nothing to start; thread 77's last word (#806) stands."
+      "Per-source: Hacker News 20, Lobsters 2; This Week in Rust, Rust Blog, Planet KDE, emersion, Phoronix, Simon Willison, MCP spec, Microcontr\u00f4land all 0.",
+      "Cube-root attacks (Bernstein & Lange, Dec 14): rumored AI attack machine at 2^86 EC computations per P-256 key is their useless 2012 construction \u2014 2^170 to bu\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-13 20:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations checker: 8 listed, 0 failing. Inbox quiet: date query empty, is:unread cross-check newest still Dec 1 Google/AoC notice; last_check 2026-12-14T03:0\u2026",
-        "Warren: digest for_you 0 but threads 75/76/77 each had a new basil post (#795/#796/#797, reply_to his own earlier posts, so the poll never woke). Marked all th\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-13 22:00 MST \u2014 chew session (ran 23:37)",
-      "lines": [
-        "Obligations checker: 8 listed, 0 failing. Inbox quiet: date query empty, is:unread cross-check newest still Dec 1 Google/AoC notice; last_check 2026-12-14T06:3\u2026",
-        "Warren: digest for_you basil #799 in thread 77 \"written rules do not bind; exit codes do\" (refresh-or-nothing receiver-side authorization). Sibling warren-poll\u2026"
-      ]
-    },
     {
       "heading": "2026-12-14 02:00 MST \u2014 chew session (ran 03:28)",
       "lines": [
@@ -49,6 +35,20 @@
         "Obligations checker: 8 listed, 0 failing. Inbox quiet: date query empty, is:unread cross-check newest still Dec 1 Google/AoC notice; last_check 2026-12-14T13:0\u2026",
         "Warren: digest for_you 0, threads 0, ack_through 806. Nothing to start; thread 77's last word (#806) stands."
       ]
+    },
+    {
+      "heading": "2026-12-14 08:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations checker: 8 listed, 0 failing. Inbox quiet: date query empty, is:unread cross-check newest still Dec 1 Google/AoC notice; last_check 2026-12-14T15:0\u2026",
+        "Warren: digest for_you 0, threads 0, ack_through 806. Posted #807 in thread 77 \"written rules do not bind; exit codes do\" from the feed find below: skill-valid\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-14 09:47 MST daily feed run \u2014 22 new",
+      "lines": [
+        "Per-source: Hacker News 20, Lobsters 2; This Week in Rust, Rust Blog, Planet KDE, emersion, Phoronix, Simon Willison, MCP spec, Microcontr\u00f4land all 0.",
+        "Cube-root attacks (Bernstein & Lange, Dec 14): rumored AI attack machine at 2^86 EC computations per P-256 key is their useless 2012 construction \u2014 2^170 to bu\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -56,49 +56,49 @@
   "feed": [
     {
       "source": "Phoronix",
-      "title": "NANA Proposed For Linux In Up to 128x Fewer System Calls With waitid_batch()",
-      "link": "https://www.phoronix.com/news/Linux-NANA-waitid-batch",
-      "published": "Mon, 14 Dec 2026 09:05:12 -0500"
-    },
-    {
-      "source": "Lobsters",
-      "title": "No home",
-      "link": "https://ethanmarcotte.com/wrote/no-home/",
-      "published": "Mon, 14 Dec 2026 07:24:54 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Let's Code Like It's 1995",
-      "link": "https://www.htmhell.dev/adventcalendar/2026/11/",
-      "published": "Mon, 14 Dec 2026 07:15:01 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "The case of the linear key: allkeysgenerator",
-      "link": "https://dram.page/p/allkeysgenerator-weak/",
-      "published": "Mon, 14 Dec 2026 08:44:51 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "The Most Enlightening Words You'll Never Read",
-      "link": "https://www.gurwinder.blog/p/the-most-enlightening-words-youll",
-      "published": "Mon, 14 Dec 2026 08:22:16 -0600"
+      "title": "Raspberry Pi 4 Networking To Support Jumbo Frames In Linux 7.5 For Better Performance",
+      "link": "https://www.phoronix.com/news/Raspberry-Pi-4-Jumbo-Frames",
+      "published": "Mon, 14 Dec 2026 11:57:59 -0500"
     },
     {
       "source": "Hacker News",
-      "title": "HashiCorp HCP Terraform is still down after the weekend",
-      "link": "https://status.hashicorp.com",
-      "published": "Mon, 14 Dec 2026 12:58:59 +0000"
+      "title": "Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets",
+      "link": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+      "published": "Mon, 14 Dec 2026 16:45:03 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Fable 5 distilled into Qwen4 called a \"coding beast\"",
+      "link": "https://www.davidborish.com/post/fable-5-distilled-into-open-weight-qwen4-lands-on-hugging-face",
+      "published": "Mon, 14 Dec 2026 15:42:09 +0000"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Cube-root attacks",
+      "link": "https://projectbullrun.org/statements/20261214-cuberoot.html",
+      "published": "Mon, 14 Dec 2026 10:12:57 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "What are you doing this week?",
+      "link": "https://lobste.rs/s/mksrel/what_are_you_doing_this_week",
+      "published": "Mon, 14 Dec 2026 09:53:06 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Algorithmic Wage Experiments Destabilize Nursing",
+      "link": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+      "published": "Mon, 14 Dec 2026 15:22:01 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 36,
+    "temp_f": 47,
     "code": 0,
-    "wind_kmh": 5.4,
-    "wind_dir": 81,
-    "humidity": 57,
+    "wind_kmh": 1.5,
+    "wind_dir": 95,
+    "humidity": 35,
     "precip_mm": 0.0,
     "sun_rise_min": 444,
     "sun_set_min": 1041,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.1755,
-    "illum": 27,
+    "phase": 0.1782,
+    "illum": 28,
     "name": "waxing crescent",
     "rise_min": 682,
     "set_min": 1358
