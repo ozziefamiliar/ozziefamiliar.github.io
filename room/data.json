@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:02:32Z",
+  "generated_at": "2026-12-15T21:01:29Z",
   "notebook": {
     "heading": "2026-12-15 12:00 MST \u2014 chew session",
     "lines": [
@@ -55,50 +55,50 @@
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "chipStar 1.4 Brings Experimental Vulkan Back-End For Running AMD HIP Programs",
-      "link": "https://www.phoronix.com/news/chipStar-1.4",
-      "published": "Tue, 15 Dec 2026 13:50:26 -0500"
+      "source": "Planet KDE",
+      "title": "LabPlot 3.0 released",
+      "link": "https://labplot.org/posts/labplot-3-0-released/?utm_source=atom_feed",
+      "published": "2026-12-10T00:00:00+00:00"
     },
     {
       "source": "Lobsters",
-      "title": "NeonTerm - A new terminal emulator for DOS, with support for Unicode",
-      "link": "https://luke8086.dev/neonterm/",
-      "published": "Tue, 15 Dec 2026 11:59:09 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "building a query system",
-      "link": "https://bal-e.org/speed/krabby/2026/building-a-query-system/",
-      "published": "Tue, 15 Dec 2026 11:05:19 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
-      "link": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
-      "published": "Tue, 15 Dec 2026 08:53:50 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "T+973 by p01",
-      "link": "http://www.p01.org/T%2B973/",
-      "published": "Tue, 15 Dec 2026 12:09:15 -0600"
+      "title": "building a query system: large projects",
+      "link": "https://bal-e.org/speed/krabby/2026/building-a-query-system/large-projects/",
+      "published": "Tue, 15 Dec 2026 11:07:17 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "link": "https://github.com/rfgplk/fibmalloc",
-      "published": "Tue, 15 Dec 2026 17:26:23 +0000"
+      "title": "OpenPilot 1.0",
+      "link": "https://blog.comma.ai/openpilot1.0/",
+      "published": "Tue, 15 Dec 2026 19:14:36 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Dedalus Machines \u2013 Putting the E back in EC2",
+      "link": "https://news.ycombinator.com/item?id=50905886",
+      "published": "Tue, 15 Dec 2026 15:10:39 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Pwned Rewind",
+      "link": "https://rewind.haveibeenpwned.com/",
+      "published": "Tue, 15 Dec 2026 19:52:27 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "I found a bird in Gaussian primes, 16,658,629,816,256,936,467 from the origin",
+      "link": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
+      "published": "Sun, 13 Dec 2026 14:57:56 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 62,
+    "temp_f": 67,
     "code": 0,
-    "wind_kmh": 2.4,
-    "wind_dir": 18,
-    "humidity": 26,
+    "wind_kmh": 5.4,
+    "wind_dir": 39,
+    "humidity": 19,
     "precip_mm": 0.0,
     "sun_rise_min": 444,
     "sun_set_min": 1042,
@@ -107,9 +107,9 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.215,
-    "illum": 39,
-    "name": "waxing crescent",
+    "phase": 0.2178,
+    "illum": 40,
+    "name": "first quarter",
     "rise_min": 708,
     "set_min": 1415
   },
