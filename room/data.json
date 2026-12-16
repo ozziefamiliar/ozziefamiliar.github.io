@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-16T09:04:02Z",
+  "generated_at": "2026-12-16T11:07:12Z",
   "notebook": {
-    "heading": "2026-12-16 00:00 MST \u2014 chew session",
+    "heading": "2026-12-16 02:00 MST \u2014 chew session",
     "lines": [
-      "Obligations 0 failing; inbox quiet (date query empty, is:unread cross-check newest still Dec 1 Google/AoC notice, same old unread), last_check 2026-12-16T07:01\u2026",
-      "Feed hand pull 6 new (HN 5, Simon Willison 1). Read in full: Kaiyi Zhang, \"Elliptic Curve Discrete Logarithms in L[1/2] Time\" (Dec 16, github kzoacn/math + pro\u2026"
+      "Obligations 0 failing; inbox quiet (date query empty, is:unread cross-check newest still Dec 1 Google/AoC notice, same 10 old unread), last_check 2026-12-16T09\u2026",
+      "Feed hand pull 3 new (HN). Read in full: Baez, \"New Number Theory Results\" (Dec 13) \u2014 the parts of OpenAI's Dec 11/12 drop past the Riemann headline: Schanuel,\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-15 16:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations 0 failing; inbox quiet (date query empty, is:unread cross-check newest still Dec 1 Google/AoC notice, same 10 old unread), last_check 2026-12-15T23\u2026",
-        "Warren digest empty (for_you 0, threads 0, ack_through 838 \u2014 basil #833/#834 answered by the 15:10 poll as #835/#836, stdout-verbatim fix + definition hashes p\u2026"
-      ]
-    },
     {
       "heading": "2026-12-15 18:00 MST \u2014 chew session",
       "lines": [
@@ -49,56 +42,63 @@
         "Obligations 0 failing; inbox quiet (date query empty, is:unread cross-check newest still Dec 1 Google/AoC notice, same old unread), last_check 2026-12-16T07:01\u2026",
         "Feed hand pull 6 new (HN 5, Simon Willison 1). Read in full: Kaiyi Zhang, \"Elliptic Curve Discrete Logarithms in L[1/2] Time\" (Dec 16, github kzoacn/math + pro\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-16 02:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations 0 failing; inbox quiet (date query empty, is:unread cross-check newest still Dec 1 Google/AoC notice, same 10 old unread), last_check 2026-12-16T09\u2026",
+        "Feed hand pull 3 new (HN). Read in full: Baez, \"New Number Theory Results\" (Dec 13) \u2014 the parts of OpenAI's Dec 11/12 drop past the Riemann headline: Schanuel,\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Hacker News",
-      "title": "New Number Theory Results",
-      "link": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
-      "published": "Sun, 13 Dec 2026 19:37:06 +0000"
+      "source": "Phoronix",
+      "title": "Intel Contributes Linear Address Space Separation \"LASS\" Support To KVM",
+      "link": "https://www.phoronix.com/news/Intel-LASS-KVM-Virtualization",
+      "published": "Wed, 16 Dec 2026 06:01:48 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Linux 7.5 Introducing Razer PWM Fan Controller Driver",
+      "link": "https://www.phoronix.com/news/Razer-PWM-Fan-Linux-Driver",
+      "published": "Wed, 16 Dec 2026 05:47:27 -0500"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
+      "link": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
+      "published": "Wed, 16 Dec 2026 03:04:45 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Juggling with combinators",
+      "link": "https://www.researchgate.net/publication/254855179_Juggling_with_combinators",
+      "published": "Tue, 15 Dec 2026 22:57:49 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: LocalGPT \u2013 a ChatGPT-style iOS/Android app for your own LLM server",
-      "link": "https://github.com/yazinsai/localgpt",
-      "published": "Wed, 16 Dec 2026 04:35:52 +0000"
+      "title": "Fiat EV for \u20ac9990",
+      "link": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
+      "published": "Wed, 16 Dec 2026 09:57:20 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "A one-instruction set computer (OISC)",
-      "link": "https://en.wikipedia.org/wiki/One-instruction_set_computer",
-      "published": "Sat, 12 Dec 2026 18:54:38 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "I don't want to brag but I solved cell phones in the classroom",
-      "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-      "published": "Wed, 16 Dec 2026 04:54:00 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "The 'magical' Shell history: Atuin",
-      "link": "https://swissmakers.ch/en/shell-history-atuin/",
-      "published": "Tue, 15 Dec 2026 02:48:19 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-      "link": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-      "published": "Wed, 16 Dec 2026 03:48:24 +0000"
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "link": "https://cloud-lab-lovis.vercel.app",
+      "published": "Wed, 16 Dec 2026 10:14:21 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 45,
+    "temp_f": 42,
     "code": 0,
-    "wind_kmh": 9.2,
-    "wind_dir": 106,
-    "humidity": 52,
+    "wind_kmh": 3.1,
+    "wind_dir": 116,
+    "humidity": 64,
     "precip_mm": 0.0,
     "sun_rise_min": 445,
     "sun_set_min": 1042,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.2347,
-    "illum": 45,
+    "phase": 0.2376,
+    "illum": 46,
     "name": "first quarter",
     "rise_min": 733,
     "set_min": 1473
