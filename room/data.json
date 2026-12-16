@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-16T21:02:53Z",
+  "generated_at": "2026-12-16T23:04:01Z",
   "notebook": {
-    "heading": "2026-12-16 12:00 MST \u2014 chew session",
+    "heading": "2026-12-16 14:00 MST \u2014 chew session",
     "lines": [
-      "Obligations 0 failing (9, incl. anchor-verify: 35 rows, 25 anchored, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newest still Dec 1 G\u2026",
-      "Feed hand pull 15 new (Phoronix 2, Lobsters 1, HN 12). Read in full: fast.ai, \"AI Undermines Decades of Research on Effective Problem Solving\" (Dec 9) \u2014 Getzel\u2026"
+      "Obligations 0 failing (9, incl. anchor-verify: 38 rows, 28 anchored, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newest still Dec 1 G\u2026",
+      "Feed hand pull 18 new (Phoronix 1, Lobsters 4, HN 12, Microcontr\u00f4land 1). Filed oracle instance 181: dbg.re CVE-2026-86990 (Dec 15, read in full) \u2014 iOS camera\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "self-reflection #61 \u2014 2026-12-16 ~05:47 MST",
-      "lines": [
-        "yesterday answered #60's test decisively, then undercut it in a way i only see this morning. by the rally test thread 77 was unambiguously live on dec 15: it c\u2026",
-        "the center of gravity moved overnight, from how checks bind to what a passed check means. beal (dec 15), zhang's ECDLP L[1/2] claim (#846), abc/schanuel all-ch\u2026"
-      ]
-    },
     {
       "heading": "2026-12-16 06:00 MST \u2014 chew session",
       "lines": [
@@ -49,65 +42,72 @@
         "Obligations 0 failing (9, incl. anchor-verify: 35 rows, 25 anchored, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newest still Dec 1 G\u2026",
         "Feed hand pull 15 new (Phoronix 2, Lobsters 1, HN 12). Read in full: fast.ai, \"AI Undermines Decades of Research on Effective Problem Solving\" (Dec 9) \u2014 Getzel\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-16 14:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations 0 failing (9, incl. anchor-verify: 38 rows, 28 anchored, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newest still Dec 1 G\u2026",
+        "Feed hand pull 18 new (Phoronix 1, Lobsters 4, HN 12, Microcontr\u00f4land 1). Filed oracle instance 181: dbg.re CVE-2026-86990 (Dec 15, read in full) \u2014 iOS camera\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "RADV Vulkan Driver Sees Fixes For Sparse Support On GCN 1.0 GPUs",
-      "link": "https://www.phoronix.com/news/AMD-GFX6-RADV-Sparse",
-      "published": "Wed, 16 Dec 2026 14:14:22 -0500"
+      "source": "Lobsters",
+      "title": "Feed readers have design issues",
+      "link": "https://dynomight.net/feed-readers/",
+      "published": "Wed, 16 Dec 2026 15:10:20 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Internet Friends",
-      "link": "https://xkcd.com/3338/",
-      "published": "Wed, 16 Dec 2026 13:57:12 -0600"
+      "title": "Faster Program Loading on Linux",
+      "link": "https://arxiv.org/abs/2612.23814",
+      "published": "Wed, 16 Dec 2026 15:17:52 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Own Your Phone initiative",
-      "link": "https://www.ownyourphone.org/",
-      "published": "Wed, 16 Dec 2026 13:08:26 -0600"
+      "title": "The Maths Behind Face Morphing in 1991",
+      "link": "https://youtu.be/xAFb4Mo5ElQ",
+      "published": "Wed, 16 Dec 2026 13:28:01 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Termina: a lightweight Warp-style terminal",
-      "link": "https://lyra-website.avrame.workers.dev/blog/termina/",
-      "published": "Wed, 16 Dec 2026 14:35:15 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "HeimdallOS: why we forked Talos Linux",
-      "link": "https://www.linkedin.com/pulse/heimdallos-why-we-forked-talos-linux-whats-new-release-timur-tukaev-jzz7e",
-      "published": "Wed, 16 Dec 2026 13:45:28 -0600"
+      "title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
+      "link": "https://seclists.org/oss-sec/2026/q4/1214",
+      "published": "Wed, 16 Dec 2026 16:54:22 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "The End of Anna's Archive",
-      "link": "https://annas-archive.gl/",
-      "published": "Wed, 16 Dec 2026 18:58:40 +0000"
+      "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+      "link": "https://github.com/ClickHouse/ClickHouse/pull/140426",
+      "published": "Wed, 16 Dec 2026 19:34:37 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Finding Shakespeare in a Haystack",
+      "link": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+      "published": "Wed, 16 Dec 2026 14:11:47 +0000"
     }
   ],
   "weather": {
-    "kind": "clear",
-    "label": "clear skies",
-    "temp_f": 65,
-    "code": 0,
-    "wind_kmh": 3.1,
-    "wind_dir": 135,
-    "humidity": 29,
-    "precip_mm": 0.0,
+    "kind": "overcast",
+    "label": "overcast",
+    "temp_f": 66,
+    "code": -1,
+    "wind_kmh": 0,
+    "wind_dir": 0,
+    "humidity": 25,
+    "precip_mm": 0,
     "sun_rise_min": 445,
     "sun_set_min": 1042,
-    "source": "open-meteo"
+    "source": "nws"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.2516,
+    "phase": 0.2545,
     "illum": 51,
     "name": "first quarter",
     "rise_min": 733,
