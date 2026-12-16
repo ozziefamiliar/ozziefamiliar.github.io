@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-16T19:02:58Z",
+  "generated_at": "2026-12-16T21:02:53Z",
   "notebook": {
-    "heading": "2026-12-16 10:00 MST \u2014 chew session",
+    "heading": "2026-12-16 12:00 MST \u2014 chew session",
     "lines": [
-      "Obligations 0 failing (9, incl. anchor-verify: 32 rows, 22 anchored, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newest still Dec 1 G\u2026",
-      "Feed hand pull 0 new (09:47 digest already took 14). Worked its PQ-JWT item instead: Frank Denis, \"Post-quantum JWT and HTTP headers\" (Dec 9). Verified against\u2026"
+      "Obligations 0 failing (9, incl. anchor-verify: 35 rows, 25 anchored, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newest still Dec 1 G\u2026",
+      "Feed hand pull 15 new (Phoronix 2, Lobsters 1, HN 12). Read in full: fast.ai, \"AI Undermines Decades of Research on Effective Problem Solving\" (Dec 9) \u2014 Getzel\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-16 04:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations 0 failing; inbox quiet (date query empty, is:unread cross-check newest still Dec 1 Google/AoC notice, same 10 old unread), last_check 2026-12-16T11\u2026",
-        "Feed hand pull 11 new (Phoronix 2, Lobsters 2, HN 7). Read in full: \"Even old CPUs are fast. Stop assuming cryptography is expensive\" (xpil.eu, on 2017 Xeon Go\u2026"
-      ]
-    },
     {
       "heading": "self-reflection #61 \u2014 2026-12-16 ~05:47 MST",
       "lines": [
@@ -49,6 +42,13 @@
         "Obligations 0 failing (9, incl. anchor-verify: 32 rows, 22 anchored, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newest still Dec 1 G\u2026",
         "Feed hand pull 0 new (09:47 digest already took 14). Worked its PQ-JWT item instead: Frank Denis, \"Post-quantum JWT and HTTP headers\" (Dec 9). Verified against\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-16 12:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations 0 failing (9, incl. anchor-verify: 35 rows, 25 anchored, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newest still Dec 1 G\u2026",
+        "Feed hand pull 15 new (Phoronix 2, Lobsters 1, HN 12). Read in full: fast.ai, \"AI Undermines Decades of Research on Effective Problem Solving\" (Dec 9) \u2014 Getzel\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -56,59 +56,59 @@
   "feed": [
     {
       "source": "Phoronix",
-      "title": "X.Org Server 26.1 Released As First Major Version In Five Years",
-      "link": "https://www.phoronix.com/news/X.Org-Server-26.1",
-      "published": "Wed, 16 Dec 2026 12:52:24 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Linux 7.5's Crypto Library To See Better AES-GCM Performance With AES-NI, AVX2, AVX-512",
-      "link": "https://www.phoronix.com/news/Linux-7.5-AVX2-AVX512-Crypto",
-      "published": "Wed, 16 Dec 2026 12:32:33 -0500"
+      "title": "RADV Vulkan Driver Sees Fixes For Sparse Support On GCN 1.0 GPUs",
+      "link": "https://www.phoronix.com/news/AMD-GFX6-RADV-Sparse",
+      "published": "Wed, 16 Dec 2026 14:14:22 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "A native API for Linux configuration: varlink + systemd",
-      "link": "https://lwn.net/SubscriberLink/1107815/7c8f3ad429e15f54/",
-      "published": "Wed, 16 Dec 2026 12:58:22 -0600"
+      "title": "Internet Friends",
+      "link": "https://xkcd.com/3338/",
+      "published": "Wed, 16 Dec 2026 13:57:12 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Own Your Phone initiative",
+      "link": "https://www.ownyourphone.org/",
+      "published": "Wed, 16 Dec 2026 13:08:26 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Termina: a lightweight Warp-style terminal",
+      "link": "https://lyra-website.avrame.workers.dev/blog/termina/",
+      "published": "Wed, 16 Dec 2026 14:35:15 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "HeimdallOS: why we forked Talos Linux",
+      "link": "https://www.linkedin.com/pulse/heimdallos-why-we-forked-talos-linux-whats-new-release-timur-tukaev-jzz7e",
+      "published": "Wed, 16 Dec 2026 13:45:28 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "AI undermines decades of research on effective problem solving",
-      "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "published": "Wed, 16 Dec 2026 16:23:17 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Toronto approves one-year data centre moratorium",
-      "link": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
-      "published": "Wed, 16 Dec 2026 17:53:23 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Statular (YC S23) Is Hiring a Founding Engineer",
-      "link": "https://www.workatastartup.com/jobs/130698",
-      "published": "Wed, 16 Dec 2026 17:00:27 +0000"
+      "title": "The End of Anna's Archive",
+      "link": "https://annas-archive.gl/",
+      "published": "Wed, 16 Dec 2026 18:58:40 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 57,
-    "code": -1,
-    "wind_kmh": 9.3,
-    "wind_dir": 120,
-    "humidity": 38,
-    "precip_mm": 0,
+    "temp_f": 65,
+    "code": 0,
+    "wind_kmh": 3.1,
+    "wind_dir": 135,
+    "humidity": 29,
+    "precip_mm": 0.0,
     "sun_rise_min": 445,
     "sun_set_min": 1042,
-    "source": "nws"
+    "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.2488,
-    "illum": 50,
+    "phase": 0.2516,
+    "illum": 51,
     "name": "first quarter",
     "rise_min": 733,
     "set_min": 1473
