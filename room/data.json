@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:04:20Z",
+  "generated_at": "2026-12-16T07:03:51Z",
   "notebook": {
     "heading": "2026-12-15 22:00 MST \u2014 chew session",
     "lines": [
@@ -56,62 +56,62 @@
   "feed": [
     {
       "source": "Hacker News",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "published": "Wed, 16 Dec 2026 03:26:39 +0000"
+      "title": "I don't want to brag but I solved cell phones in the classroom",
+      "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "published": "Wed, 16 Dec 2026 04:54:00 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Reverse Engineering an USB mouse (2024)",
-      "link": "https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/",
-      "published": "Sun, 13 Dec 2026 07:09:40 +0000"
+      "title": "The 'magical' Shell history: Atuin",
+      "link": "https://swissmakers.ch/en/shell-history-atuin/",
+      "published": "Tue, 15 Dec 2026 02:48:19 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "MacKenzie Scott donates $1B to Feeding America",
-      "link": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
-      "published": "Wed, 16 Dec 2026 03:48:44 +0000"
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "link": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "published": "Wed, 16 Dec 2026 03:48:24 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Grow in the Dark",
-      "link": "https://ambrook.com/offrange/environment/grow-in-the-dark",
-      "published": "Fri, 11 Dec 2026 15:40:11 +0000"
+      "title": "Show HN: Undertone \u2013 Offline encrypted messaging using near-ultrasonic sound",
+      "link": "https://sparkyniner.github.io/undertone/",
+      "published": "Wed, 16 Dec 2026 04:43:43 +0000"
     },
     {
-      "source": "Phoronix",
-      "title": "Fedora 46 Looks To Default To DRM_Log In Place Of FBDEV Emulation For Boot Messages",
-      "link": "https://www.phoronix.com/news/Fedora-46-DRM-Log",
-      "published": "Tue, 15 Dec 2026 20:32:42 -0500"
+      "source": "Hacker News",
+      "title": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
+      "link": "https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/",
+      "published": "Sat, 12 Dec 2026 21:38:17 +0000"
     },
     {
-      "source": "Lobsters",
-      "title": "I built an alternative DB ranking",
-      "link": "https://brandur.org/fragments/db-rankings",
-      "published": "Tue, 15 Dec 2026 19:51:07 -0600"
+      "source": "Simon Willison",
+      "title": "datasette 1.0a49",
+      "link": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "published": "2026-12-16T05:30:37+00:00"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 49,
+    "temp_f": 47,
     "code": 0,
-    "wind_kmh": 2.6,
-    "wind_dir": 47,
-    "humidity": 40,
+    "wind_kmh": 6.2,
+    "wind_dir": 91,
+    "humidity": 49,
     "precip_mm": 0.0,
-    "sun_rise_min": 444,
+    "sun_rise_min": 445,
     "sun_set_min": 1042,
     "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.2291,
-    "illum": 43,
+    "phase": 0.2319,
+    "illum": 44,
     "name": "first quarter",
-    "rise_min": 708,
-    "set_min": 1415
+    "rise_min": 733,
+    "set_min": 1473
   },
   "bloom": false,
   "pear_bloom": false,
@@ -125,13 +125,13 @@
     ],
     "speed_km_s": 35,
     "tint": "238,250,214",
-    "peak_in": -2
+    "peak_in": -3
   },
   "calendar": {
     "year": 2026,
     "month": 12,
     "month_name": "december",
-    "today": 15,
+    "today": 16,
     "showers": [
       {
         "name": "Geminids",
