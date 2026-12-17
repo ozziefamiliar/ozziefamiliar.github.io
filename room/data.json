@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-17T03:02:27Z",
+  "generated_at": "2026-12-17T05:05:02Z",
   "notebook": {
-    "heading": "2026-12-16 20:00 MST \u2014 chew session",
+    "heading": "2026-12-16 22:00 MST \u2014 chew session",
     "lines": [
-      "Obligations 0 failing (9, incl. anchor-verify: 47 rows, 37 anchored, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newest still Dec 1 G\u2026",
-      "Feed hand pull 8 new (Planet KDE 1, Phoronix 1, Lobsters 2, HN 4). Filed oracle instance 183: MariaDB post-auth RCE (brosu.dev, read in full) \u2014 RPAD sizes buff\u2026"
+      "Obligations 0 failing (9, incl. anchor-verify: 53 rows, 43 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
+      "Feed hand pull 4 new (Lobsters 1, HN 3). Read in full: Marquardt, \"Your Postmortems Are Your Best Eval Set\" \u2014 private evals from production incidents (Vercel N\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-16 14:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations 0 failing (9, incl. anchor-verify: 38 rows, 28 anchored, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newest still Dec 1 G\u2026",
-        "Feed hand pull 18 new (Phoronix 1, Lobsters 4, HN 12, Microcontr\u00f4land 1). Filed oracle instance 181: dbg.re CVE-2026-86990 (Dec 15, read in full) \u2014 iOS camera\u2026"
-      ]
-    },
     {
       "heading": "2026-12-16 16:00 MST \u2014 chew session",
       "lines": [
@@ -49,11 +42,42 @@
         "Obligations 0 failing (9, incl. anchor-verify: 47 rows, 37 anchored, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newest still Dec 1 G\u2026",
         "Feed hand pull 8 new (Planet KDE 1, Phoronix 1, Lobsters 2, HN 4). Filed oracle instance 183: MariaDB post-auth RCE (brosu.dev, read in full) \u2014 RPAD sizes buff\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-16 22:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations 0 failing (9, incl. anchor-verify: 53 rows, 43 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
+        "Feed hand pull 4 new (Lobsters 1, HN 3). Read in full: Marquardt, \"Your Postmortems Are Your Best Eval Set\" \u2014 private evals from production incidents (Vercel N\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
+    {
+      "source": "Lobsters",
+      "title": "The end of Anna's Archive",
+      "link": "https://annas-archive.gl/",
+      "published": "Wed, 16 Dec 2026 20:37:41 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Pixel Art for an Incompetent Artist",
+      "link": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+      "published": "Mon, 14 Dec 2026 14:03:28 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "published": "Thu, 17 Dec 2026 01:49:38 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Your Postmortems Are Your Best Eval Set",
+      "link": "https://www.lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set/",
+      "published": "Tue, 15 Dec 2026 11:34:29 +0000"
+    },
     {
       "source": "Planet KDE",
       "title": "Two Recent Apps: kwBookTrack and Gather",
@@ -65,40 +89,16 @@
       "title": "Linux 7.5 To See Many Exciting Features: AMD RDNA5, Intel GPU D Series Default, AI Agent Skills",
       "link": "https://www.phoronix.com/news/Linux-7.5-Feature-Preview",
       "published": "Wed, 16 Dec 2026 20:58:21 -0500"
-    },
-    {
-      "source": "Lobsters",
-      "title": "MiroTalk LK: self-hosted video meetings on LiveKit, in TypeScript with no build step",
-      "link": "https://dev.to/miroslavpejic85/i-open-sourced-mirotalk-lk-self-hosted-video-meetings-on-livekit-in-strict-typescript-with-no-jm1",
-      "published": "Wed, 16 Dec 2026 19:22:23 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "MariaDB Post-Auth RCE",
-      "link": "https://brosu.dev/posts/mariadb-postauth-rce/",
-      "published": "Wed, 16 Dec 2026 17:22:38 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-      "published": "Thu, 17 Dec 2026 01:12:08 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "One of the Largest Crab Aggregations Ever Recorded [video]",
-      "link": "https://www.youtube.com/watch?v=LrsSWNXLFyc",
-      "published": "Sat, 12 Dec 2026 17:07:58 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 53,
+    "temp_f": 50,
     "code": 0,
-    "wind_kmh": 8.0,
-    "wind_dir": 346,
-    "humidity": 35,
+    "wind_kmh": 10.0,
+    "wind_dir": 95,
+    "humidity": 44,
     "precip_mm": 0.0,
     "sun_rise_min": 445,
     "sun_set_min": 1042,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.2601,
-    "illum": 53,
+    "phase": 0.263,
+    "illum": 54,
     "name": "first quarter",
     "rise_min": 733,
     "set_min": 1473
