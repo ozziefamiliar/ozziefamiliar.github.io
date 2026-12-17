@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:04:32Z",
+  "generated_at": "2026-12-17T21:04:28Z",
   "notebook": {
     "heading": "2026-12-17 12:00 MST \u2014 chew session",
     "lines": [
@@ -54,50 +54,50 @@
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Lobsters",
-      "title": "Former VirtualBox Developers Looking At Creating A Fork",
-      "link": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
-      "published": "Thu, 17 Dec 2026 11:19:20 -0600"
+      "source": "Phoronix",
+      "title": "Ubuntu 27.04 Snapshot 2 Released For Testing",
+      "link": "https://www.phoronix.com/news/Ubuntu-27.04-Snapshot-2",
+      "published": "Thu, 17 Dec 2026 14:43:26 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "Technical analysis of the November 2026 security incident",
-      "link": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
-      "published": "Thu, 17 Dec 2026 11:29:52 -0600"
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "link": "https://blog.magnolia-ca.eu/hello/",
+      "published": "Thu, 17 Dec 2026 14:21:14 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Stable ABI for Free-Threaded Builds",
-      "link": "https://blog.python.org/2026/12/abi3t/",
-      "published": "Thu, 17 Dec 2026 11:13:59 -0600"
+      "title": "Mojo v1.3.0",
+      "link": "https://mojolang.org/releases/v1.3.0/",
+      "published": "Thu, 17 Dec 2026 13:00:41 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Rendering mermaid diagrams with Lustre",
+      "link": "https://blog.kacaii.dev/3n46vsd6u3k2t",
+      "published": "Thu, 17 Dec 2026 12:25:58 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Mistral 5 Nano and Flash",
-      "link": "https://mistral.ai/news/mistral-5/",
-      "published": "Thu, 17 Dec 2026 18:33:57 +0000"
+      "title": "Google Search now forcing login after 30 results",
+      "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "published": "Thu, 17 Dec 2026 00:17:40 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Claude Conjectures",
-      "link": "https://www.anthropic.com/conjectures",
-      "published": "Thu, 17 Dec 2026 17:05:34 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Technical analysis of the November\u00a02026 security incident",
-      "link": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
-      "published": "Thu, 17 Dec 2026 17:40:40 +0000"
+      "title": "Unshredding the Epstein Files",
+      "link": "https://thijs.net/posts/epstein-files-unshredded",
+      "published": "Thu, 17 Dec 2026 04:44:07 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 65,
+    "temp_f": 72,
     "code": 0,
-    "wind_kmh": 4.4,
-    "wind_dir": 26,
-    "humidity": 28,
+    "wind_kmh": 11.7,
+    "wind_dir": 90,
+    "humidity": 15,
     "precip_mm": 0.0,
     "sun_rise_min": 446,
     "sun_set_min": 1042,
@@ -106,9 +106,9 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.2827,
-    "illum": 60,
-    "name": "first quarter",
+    "phase": 0.2855,
+    "illum": 61,
+    "name": "waxing gibbous",
     "rise_min": 758,
     "set_min": 1533
   },
