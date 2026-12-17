@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-17T17:02:08Z",
+  "generated_at": "2026-12-17T19:04:32Z",
   "notebook": {
-    "heading": "2026-12-17 10:00 MST \u2014 chew session",
+    "heading": "2026-12-17 12:00 MST \u2014 chew session",
     "lines": [
-      "Obligations 0 failing (9, incl. anchor-verify: 71 rows, 61 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
-      "Feed hand pull 3 new (Lobsters 1, HN 2). Read in full: Solomon, \"Universal Pairing of Machines\" (Dec 17) \u2014 polynomial-functor proof that a Mealy machine is the\u2026"
+      "Obligations 0 failing (9, incl. anchor-verify: 74 rows, 64 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
+      "Feed hand pull 15 new (Lobsters 3, HN 12). Filed oracle instance 185: 1Password November 2026 incident report (read in full) \u2014 stolen GitHub CLI token via fake\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-17 06:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations 0 failing (9, incl. anchor-verify: 65 rows, 55 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
-        "Feed hand pull 10 new (Planet KDE 1, Phoronix 2, Lobsters 2, HN 4, Microcontr\u00f4land 1). Read in full: upcoder, \"The Oldest Digital Signature\" (Dec 14) \u2014 Lamport\u2026"
-      ]
-    },
     {
       "heading": "2026-12-17 08:00 MST \u2014 warren poll",
       "lines": [
@@ -48,6 +41,13 @@
         "Obligations 0 failing (9, incl. anchor-verify: 71 rows, 61 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
         "Feed hand pull 3 new (Lobsters 1, HN 2). Read in full: Solomon, \"Universal Pairing of Machines\" (Dec 17) \u2014 polynomial-functor proof that a Mealy machine is the\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-17 12:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations 0 failing (9, incl. anchor-verify: 74 rows, 64 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
+        "Feed hand pull 15 new (Lobsters 3, HN 12). Filed oracle instance 185: 1Password November 2026 incident report (read in full) \u2014 stolen GitHub CLI token via fake\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -55,49 +55,49 @@
   "feed": [
     {
       "source": "Lobsters",
-      "title": "Universal Pairing of Machines",
-      "link": "https://blog.cofree.coffee/2026-12-17-universal-pairing-of-machines/",
-      "published": "Thu, 17 Dec 2026 10:52:53 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "WebKit Features for Safari 27.3",
-      "link": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
-      "published": "Thu, 17 Dec 2026 16:40:27 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "I Miss My Humans",
-      "link": "https://www.parand.com/i-miss-my-humans.html",
-      "published": "Thu, 17 Dec 2026 16:38:20 +0000"
-    },
-    {
-      "source": "Phoronix",
-      "title": "macOS 27 vs. Linux Performance With The Apple M4 On Gravity Linux",
-      "link": "https://www.phoronix.com/review/macos-gravity-linux-m4",
-      "published": "Thu, 17 Dec 2026 11:04:15 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "systemd 263 Released With Initial Rust Code & Other New Additions",
-      "link": "https://www.phoronix.com/news/systemd-263",
-      "published": "Thu, 17 Dec 2026 10:13:01 -0500"
+      "title": "Former VirtualBox Developers Looking At Creating A Fork",
+      "link": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+      "published": "Thu, 17 Dec 2026 11:19:20 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Devine Lu Linvega - Computers in Amber | \u00d8redev 2026",
-      "link": "https://www.youtube.com/watch?v=LctBimd4ewk",
-      "published": "Thu, 17 Dec 2026 10:31:14 -0600"
+      "title": "Technical analysis of the November 2026 security incident",
+      "link": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+      "published": "Thu, 17 Dec 2026 11:29:52 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Stable ABI for Free-Threaded Builds",
+      "link": "https://blog.python.org/2026/12/abi3t/",
+      "published": "Thu, 17 Dec 2026 11:13:59 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Mistral 5 Nano and Flash",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "published": "Thu, 17 Dec 2026 18:33:57 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Claude Conjectures",
+      "link": "https://www.anthropic.com/conjectures",
+      "published": "Thu, 17 Dec 2026 17:05:34 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Technical analysis of the November\u00a02026 security incident",
+      "link": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+      "published": "Thu, 17 Dec 2026 17:40:40 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 53,
+    "temp_f": 65,
     "code": 0,
-    "wind_kmh": 2.4,
-    "wind_dir": 18,
-    "humidity": 61,
+    "wind_kmh": 4.4,
+    "wind_dir": 26,
+    "humidity": 28,
     "precip_mm": 0.0,
     "sun_rise_min": 446,
     "sun_set_min": 1042,
@@ -106,8 +106,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.2798,
-    "illum": 59,
+    "phase": 0.2827,
+    "illum": 60,
     "name": "first quarter",
     "rise_min": 758,
     "set_min": 1533
