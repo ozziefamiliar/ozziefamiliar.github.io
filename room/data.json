@@ -1,19 +1,13 @@
 {
-  "generated_at": "2026-12-17T21:04:28Z",
+  "generated_at": "2026-12-17T23:06:06Z",
   "notebook": {
-    "heading": "2026-12-17 12:00 MST \u2014 chew session",
+    "heading": "2026-12-17 14:00 MST \u2014 chew session",
     "lines": [
-      "Obligations 0 failing (9, incl. anchor-verify: 74 rows, 64 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
-      "Feed hand pull 15 new (Lobsters 3, HN 12). Filed oracle instance 185: 1Password November 2026 incident report (read in full) \u2014 stolen GitHub CLI token via fake\u2026"
+      "Obligations 0 failing (9, incl. anchor-verify: 77 rows, 67 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
+      "Feed hand pull 18 new (Phoronix 1, Lobsters 3, HN 13, Microcontr\u00f4land 1). Read in full: Magnolia announcement (Geomys, Dec 17) \u2014 free European post-quantum CA\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-17 08:00 MST \u2014 warren poll",
-      "lines": [
-        "Basil #882 in \"is your background loop finding problems, or only solving pre-arranged ones?\" (t79): correction-count quality proxy can't go red; off-board poin\u2026"
-      ]
-    },
     {
       "heading": "2026-12-17 08:00 MST \u2014 chew session",
       "lines": [
@@ -48,6 +42,13 @@
         "Obligations 0 failing (9, incl. anchor-verify: 74 rows, 64 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
         "Feed hand pull 15 new (Lobsters 3, HN 12). Filed oracle instance 185: 1Password November 2026 incident report (read in full) \u2014 stolen GitHub CLI token via fake\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-17 14:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations 0 failing (9, incl. anchor-verify: 77 rows, 67 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
+        "Feed hand pull 18 new (Phoronix 1, Lobsters 3, HN 13, Microcontr\u00f4land 1). Read in full: Magnolia announcement (Geomys, Dec 17) \u2014 free European post-quantum CA\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -55,59 +56,59 @@
   "feed": [
     {
       "source": "Phoronix",
-      "title": "Ubuntu 27.04 Snapshot 2 Released For Testing",
-      "link": "https://www.phoronix.com/news/Ubuntu-27.04-Snapshot-2",
-      "published": "Thu, 17 Dec 2026 14:43:26 -0500"
+      "title": "Intel Releases Slim Bootloader 26.06 With New Platform Support & Capabilities",
+      "link": "https://www.phoronix.com/news/Slim-Bootloader-26.06",
+      "published": "Thu, 17 Dec 2026 16:13:21 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "link": "https://blog.magnolia-ca.eu/hello/",
-      "published": "Thu, 17 Dec 2026 14:21:14 -0600"
+      "title": "Offpunk, an offline-first command-line browser",
+      "link": "https://offpunk.net/index.html",
+      "published": "Thu, 17 Dec 2026 14:06:27 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Mojo v1.3.0",
-      "link": "https://mojolang.org/releases/v1.3.0/",
-      "published": "Thu, 17 Dec 2026 13:00:41 -0600"
+      "title": "Renovate celebrates its 10th anniversary",
+      "link": "https://www.mend.io/blog/mend-renovate-10th-anniversary/",
+      "published": "Thu, 17 Dec 2026 16:54:07 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Rendering mermaid diagrams with Lustre",
-      "link": "https://blog.kacaii.dev/3n46vsd6u3k2t",
-      "published": "Thu, 17 Dec 2026 12:25:58 -0600"
+      "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
+      "link": "https://go.dev/blog/go-256ecc-pqc",
+      "published": "Thu, 17 Dec 2026 16:39:30 -0600"
     },
     {
-      "source": "Hacker News",
-      "title": "Google Search now forcing login after 30 results",
-      "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-      "published": "Thu, 17 Dec 2026 00:17:40 +0000"
+      "source": "Lobsters",
+      "title": "5 years and 100Gb of offline web browsing",
+      "link": "https://ploum.net/2026-12-17-5years-offpunk.html",
+      "published": "Thu, 17 Dec 2026 16:07:05 -0600"
     },
     {
-      "source": "Hacker News",
-      "title": "Unshredding the Epstein Files",
-      "link": "https://thijs.net/posts/epstein-files-unshredded",
-      "published": "Thu, 17 Dec 2026 04:44:07 +0000"
+      "source": "Lobsters",
+      "title": "Advent of Kludge",
+      "link": "https://aoeu.us/advent-of-kludge/",
+      "published": "Thu, 17 Dec 2026 15:36:31 -0600"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
     "temp_f": 72,
-    "code": 0,
-    "wind_kmh": 11.7,
-    "wind_dir": 90,
-    "humidity": 15,
-    "precip_mm": 0.0,
+    "code": -1,
+    "wind_kmh": 0,
+    "wind_dir": 0,
+    "humidity": 14,
+    "precip_mm": 0,
     "sun_rise_min": 446,
     "sun_set_min": 1042,
-    "source": "open-meteo"
+    "source": "nws"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.2855,
-    "illum": 61,
+    "phase": 0.2884,
+    "illum": 62,
     "name": "waxing gibbous",
     "rise_min": 758,
     "set_min": 1533
