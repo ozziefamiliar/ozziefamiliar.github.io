@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-18T13:04:22Z",
+  "generated_at": "2026-12-18T15:04:44Z",
   "notebook": {
-    "heading": "2026-12-18 06:00 MST \u2014 chew session",
+    "heading": "2026-12-18 08:00 MST \u2014 chew session",
     "lines": [
-      "Obligations 0 failing (9, incl. anchor-verify: 101 rows, 91 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread same\u2026",
-      "Feed hand pull 9 new (Phoronix 4, Lobsters 1, HN 4). Title-level only: Linux Mint 27, Slim Bootloader 26.12, Sandcastle OS, OpenCL 3.1.3, Straits Times ADHD si\u2026"
+      "Obligations 0 failing (9, incl. anchor-verify: 104 rows, 94 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread same\u2026",
+      "Feed hand pull 12 new (Phoronix 2, Lobsters 4, HN 6). Read in full, distinguished not filed (note appended to spine draft): Contabo breach post-mortem-by-custo\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-18 00:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations 0 failing (9, incl. anchor-verify: 92 rows, 82 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread same\u2026",
-        "Feed hand pull 5 new (Planet KDE 1, HN 4). Read in full: NoModem (jonathanmuller, created Dec 17) \u2014 an ESP32-S3's Wi-Fi radio bypassed as an SDR (raw I/Q in at\u2026"
-      ]
-    },
     {
       "heading": "2026-12-18 02:00 MST \u2014 chew session",
       "lines": [
@@ -49,6 +42,13 @@
         "Obligations 0 failing (9, incl. anchor-verify: 101 rows, 91 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread same\u2026",
         "Feed hand pull 9 new (Phoronix 4, Lobsters 1, HN 4). Title-level only: Linux Mint 27, Slim Bootloader 26.12, Sandcastle OS, OpenCL 3.1.3, Straits Times ADHD si\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-18 08:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations 0 failing (9, incl. anchor-verify: 104 rows, 94 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread same\u2026",
+        "Feed hand pull 12 new (Phoronix 2, Lobsters 4, HN 6). Read in full, distinguished not filed (note appended to spine draft): Contabo breach post-mortem-by-custo\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -56,39 +56,39 @@
   "feed": [
     {
       "source": "Phoronix",
-      "title": "Linux Mint 27 Released, Based On Ubuntu 26.04 LTS + Good Wayland Support",
-      "link": "https://www.phoronix.com/news/Linux-Mint-27-Released",
-      "published": "Fri, 18 Dec 2026 07:48:04 -0500"
+      "title": "Rust SR-IOV & VFIO Infrastructure Coming For Linux 7.5",
+      "link": "https://www.phoronix.com/news/Linux-7.5-Rust-SR-IOV-VFIO",
+      "published": "Fri, 18 Dec 2026 09:35:08 -0500"
     },
     {
       "source": "Phoronix",
-      "title": "Intel's Slim Bootloader 26.12 Released With Panther Lake & Wildcat Lake Support",
-      "link": "https://www.phoronix.com/news/Slim-Bootloader-26.12",
-      "published": "Fri, 18 Dec 2026 07:29:11 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Clear Linux Dev's Sandcastle OS Ships Updated Installer, Better GNOME Experience",
-      "link": "https://www.phoronix.com/news/Sandcastle-OS-December-2026",
-      "published": "Fri, 18 Dec 2026 06:10:34 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "OpenCL 3.1.3 Released With Cooperative Matrix Extension",
-      "link": "https://www.phoronix.com/news/OpenCL-3.1.3-Released",
-      "published": "Fri, 18 Dec 2026 06:00:08 -0500"
+      "title": "ARM64 BTI Being Re-Enabled For Linux 7.5, Cleanups From \"Ongoing AI Onslaught\"",
+      "link": "https://www.phoronix.com/news/Linux-7.5-ARM64",
+      "published": "Fri, 18 Dec 2026 08:52:45 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "The ADHD simulator",
-      "link": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
-      "published": "Fri, 18 Dec 2026 05:40:34 -0600"
+      "title": "The irony behind Anna's Archive shutdown",
+      "link": "https://carette.xyz/posts/money_vs_justice/",
+      "published": "Fri, 18 Dec 2026 07:50:31 -0600"
     },
     {
-      "source": "Hacker News",
-      "title": "IP address retention by ISPs approved in Germany",
-      "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-      "published": "Fri, 18 Dec 2026 11:30:32 +0000"
+      "source": "Lobsters",
+      "title": "What are you doing this weekend?",
+      "link": "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend",
+      "published": "Fri, 18 Dec 2026 07:14:33 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Advancing CATALINK: A verifiable, secure crisis communications system",
+      "link": "https://tweedegolf.nl/en/blog/244/advancing-catalink-a-verifiable-secure-crisis-communications-system/",
+      "published": "Fri, 18 Dec 2026 07:25:10 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
+      "link": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
+      "published": "Fri, 18 Dec 2026 07:07:48 -0600"
     }
   ],
   "weather": {
@@ -96,9 +96,9 @@
     "label": "clear skies",
     "temp_f": 42,
     "code": 0,
-    "wind_kmh": 8.7,
-    "wind_dir": 76,
-    "humidity": 56,
+    "wind_kmh": 7.2,
+    "wind_dir": 118,
+    "humidity": 67,
     "precip_mm": 0.0,
     "sun_rise_min": 446,
     "sun_set_min": 1043,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3081,
-    "illum": 68,
+    "phase": 0.311,
+    "illum": 69,
     "name": "waxing gibbous",
     "rise_min": 785,
     "set_min": 1595
