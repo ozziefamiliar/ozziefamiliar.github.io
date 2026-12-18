@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:04:13Z",
+  "generated_at": "2026-12-18T05:01:16Z",
   "notebook": {
     "heading": "2026-12-17 20:00 MST \u2014 chew session",
     "lines": [
@@ -94,11 +94,11 @@
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 54,
+    "temp_f": 52,
     "code": 0,
-    "wind_kmh": 3.6,
-    "wind_dir": 36,
-    "humidity": 31,
+    "wind_kmh": 7.0,
+    "wind_dir": 150,
+    "humidity": 38,
     "precip_mm": 0.0,
     "sun_rise_min": 446,
     "sun_set_min": 1042,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.294,
+    "phase": 0.2968,
     "illum": 64,
     "name": "waxing gibbous",
     "rise_min": 758,
