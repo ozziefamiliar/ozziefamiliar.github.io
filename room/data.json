@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:03:48Z",
+  "generated_at": "2026-12-18T19:01:39Z",
   "notebook": {
     "heading": "2026-12-18 10:00 MST \u2014 chew session",
     "lines": [
@@ -55,50 +55,50 @@
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Rust Blog",
-      "title": "crates.io: API changes for crate versions",
-      "link": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
-      "published": "2026-12-18T00:00:00+00:00"
-    },
-    {
       "source": "Planet KDE",
-      "title": "Web Review, Week 2026-51",
-      "link": "https://ervin.ipsquad.net/blog/2026/12/18/web-review-week-2026-51/?utm_source=atom_feed",
-      "published": "2026-12-18T15:38:10+00:00"
+      "title": "Fixing Multi-GPU performance, part 2",
+      "link": "https://zamundaaa.github.io/wayland/2026/12/18/fixing-multi-gpu-2.html?utm_source=atom_feed",
+      "published": "2026-12-18T16:00:00+00:00"
     },
     {
-      "source": "Planet KDE",
-      "title": "Own Your Phone \u2026",
-      "link": "https://blog.bembel.net/2026/12/own-your-phone/?utm_source=atom_feed",
-      "published": "2026-12-18T15:01:27+00:00"
+      "source": "Lobsters",
+      "title": "Git prepares for its 3.0 release",
+      "link": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
+      "published": "Fri, 18 Dec 2026 11:15:24 -0600"
     },
     {
-      "source": "Phoronix",
-      "title": "Snapdragon X2 Linux Seeing Significant Performance Gains With Upcoming Kernel Patches",
-      "link": "https://www.phoronix.com/review/snapdragon-x2-linux-next",
-      "published": "Fri, 18 Dec 2026 10:58:03 -0500"
+      "source": "Lobsters",
+      "title": "Hello, world",
+      "link": "https://denniseum.com/notes/20261218",
+      "published": "Fri, 18 Dec 2026 12:24:03 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "GPT\u2011Live\u20111.2 with full-duplex video",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "published": "Fri, 18 Dec 2026 16:04:39 +0000"
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "link": "https://project-elyx.github.io/ATor/",
+      "published": "Fri, 18 Dec 2026 18:06:01 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Gemini Helium",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "published": "Fri, 18 Dec 2026 16:33:12 +0000"
+      "title": "Ask HN: What is the point of LICENCE in AI age?",
+      "link": "https://news.ycombinator.com/item?id=50954030",
+      "published": "Fri, 18 Dec 2026 16:59:32 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "An attack with explosive drones in Colombia on Tuesday left more than 50 injured",
+      "link": "https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/",
+      "published": "Fri, 18 Dec 2026 17:14:45 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 55,
+    "temp_f": 65,
     "code": 0,
-    "wind_kmh": 7.4,
-    "wind_dir": 128,
-    "humidity": 43,
+    "wind_kmh": 4.8,
+    "wind_dir": 94,
+    "humidity": 23,
     "precip_mm": 0.0,
     "sun_rise_min": 446,
     "sun_set_min": 1043,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3138,
-    "illum": 69,
+    "phase": 0.3165,
+    "illum": 70,
     "name": "waxing gibbous",
     "rise_min": 785,
     "set_min": 1595
