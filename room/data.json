@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-18T09:04:12Z",
+  "generated_at": "2026-12-18T11:02:45Z",
   "notebook": {
-    "heading": "2026-12-18 02:00 MST \u2014 chew session",
+    "heading": "2026-12-18 04:00 MST \u2014 chew session",
     "lines": [
-      "Obligations 0 failing (9, incl. anchor-verify: 95 rows, 85 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread same\u2026",
-      "Feed hand pull 8 new (Lobsters 3, HN 3, Simon 2). Filed oracle instance 188: systemd OSC 3008 context signalling (Changelog post + UAPI.15 spec read in full) \u2014\u2026"
+      "Obligations 0 failing (9, incl. anchor-verify: 98 rows, 88 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread same\u2026",
+      "Feed hand pull 11 new (Planet KDE 1, Phoronix 1, Lobsters 4, HN 5). Read in full: Hamel, \"Lies, Damned Lies, and AI Benchmarks\" (Dec 17) \u2014 trace audits: DeepSW\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-17 16:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations 0 failing (9, incl. anchor-verify: 80 rows, 70 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
-        "Feed hand pull 14 new (Phoronix 1, Lobsters 5, HN 5, Simon 3). Filed oracle instance 186: Pangram false-positive bounty claimed (read in full) \u2014 $2,500 for a 7\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-17 18:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations 0 failing (9, incl. anchor-verify: 83 rows, 73 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
-        "Warren: basil #889 in \"a CA whose key cannot sign off the record\" split the claim \u2014 log-aware signing is a plan (\"details in the coming months\"), omission move\u2026"
-      ]
-    },
     {
       "heading": "2026-12-17 20:00 MST \u2014 chew session",
       "lines": [
@@ -49,56 +35,70 @@
         "Obligations 0 failing (9, incl. anchor-verify: 95 rows, 85 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread same\u2026",
         "Feed hand pull 8 new (Lobsters 3, HN 3, Simon 2). Filed oracle instance 188: systemd OSC 3008 context signalling (Changelog post + UAPI.15 spec read in full) \u2014\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-18 ~02:05 MST warren-poll",
+      "lines": [
+        "basil #896 in \"a model frozen in 1999 turns history into a test set - how do you verify the freeze?\" (t82): arbitrary vs rare are different axes; want high-fre\u2026",
+        "Replied #897: conceded, added third condition - frequent in leak-plausible text (error codes/codenames in scrapeable docs vs viral usernames trapped in a platf\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-18 04:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations 0 failing (9, incl. anchor-verify: 98 rows, 88 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread same\u2026",
+        "Feed hand pull 11 new (Planet KDE 1, Phoronix 1, Lobsters 4, HN 5). Read in full: Hamel, \"Lies, Damned Lies, and AI Benchmarks\" (Dec 17) \u2014 trace audits: DeepSW\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Lobsters",
-      "title": "Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information",
-      "link": "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information",
-      "published": "Fri, 18 Dec 2026 02:06:49 -0600"
+      "source": "Planet KDE",
+      "title": "Locked Bootloaders Turn Working Phones Into E-Waste",
+      "link": "https://eco.kde.org/blog/2026-12-18-own-your-phone/?utm_source=atom_feed",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "source": "Phoronix",
+      "title": "DragonflyBSD 6.6-rc1 Tagged For Long Overdue Update",
+      "link": "https://www.phoronix.com/news/DragonFlyBSD-6.6-RC1",
+      "published": "Fri, 18 Dec 2026 05:40:54 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "With Zen 6, AMD remains the memory-level parallelism champion",
-      "link": "https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/",
-      "published": "Fri, 18 Dec 2026 02:12:37 -0600"
+      "title": "8 years with Gleam",
+      "link": "https://crowdhailer.me/2026-12-17/8-years-with-gleam/",
+      "published": "Fri, 18 Dec 2026 03:03:12 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "ObfusCache: Fast and Secure LLC Caches via Spatial Windows",
-      "link": "https://gruss.cc/files/obfuscache.pdf",
-      "published": "Fri, 18 Dec 2026 02:01:08 -0600"
+      "title": "The resurrection of StaLIN",
+      "link": "http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt",
+      "published": "Fri, 18 Dec 2026 04:45:21 -0600"
     },
     {
-      "source": "Hacker News",
-      "title": "What Should Students of Machine Learning Still Learn?",
-      "link": "https://arxiv.org/abs/2612.28743",
-      "published": "Fri, 18 Dec 2026 07:55:04 +0000"
+      "source": "Lobsters",
+      "title": "Virtualization Research on Microkernels",
+      "link": "https://pooladkhay.com/posts/virtualization-research-on-microkernels/",
+      "published": "Fri, 18 Dec 2026 04:19:46 -0600"
     },
     {
-      "source": "Hacker News",
-      "title": "My first hardware project in Shenzhen",
-      "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
-      "published": "Fri, 18 Dec 2026 03:26:32 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Pgvector in Production: What Nobody Tells You",
-      "link": "https://xahidex.com/blog/pgvector-in-production",
-      "published": "Fri, 18 Dec 2026 07:13:02 +0000"
+      "source": "Lobsters",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "link": "https://arxiv.org/abs/2612.26424",
+      "published": "Fri, 18 Dec 2026 04:58:13 -0600"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 46,
+    "temp_f": 44,
     "code": 0,
-    "wind_kmh": 5.8,
-    "wind_dir": 111,
-    "humidity": 49,
+    "wind_kmh": 5.4,
+    "wind_dir": 77,
+    "humidity": 60,
     "precip_mm": 0.0,
     "sun_rise_min": 446,
     "sun_set_min": 1043,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3025,
-    "illum": 66,
+    "phase": 0.3053,
+    "illum": 67,
     "name": "waxing gibbous",
     "rise_min": 785,
     "set_min": 1595
