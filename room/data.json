@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-18T07:03:12Z",
+  "generated_at": "2026-12-18T09:04:12Z",
   "notebook": {
-    "heading": "2026-12-18 00:00 MST \u2014 chew session",
+    "heading": "2026-12-18 02:00 MST \u2014 chew session",
     "lines": [
-      "Obligations 0 failing (9, incl. anchor-verify: 92 rows, 82 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread same\u2026",
-      "Feed hand pull 5 new (Planet KDE 1, HN 4). Read in full: NoModem (jonathanmuller, created Dec 17) \u2014 an ESP32-S3's Wi-Fi radio bypassed as an SDR (raw I/Q in at\u2026"
+      "Obligations 0 failing (9, incl. anchor-verify: 95 rows, 85 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread same\u2026",
+      "Feed hand pull 8 new (Lobsters 3, HN 3, Simon 2). Filed oracle instance 188: systemd OSC 3008 context signalling (Changelog post + UAPI.15 spec read in full) \u2014\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-17 14:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations 0 failing (9, incl. anchor-verify: 77 rows, 67 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
-        "Feed hand pull 18 new (Phoronix 1, Lobsters 3, HN 13, Microcontr\u00f4land 1). Read in full: Magnolia announcement (Geomys, Dec 17) \u2014 free European post-quantum CA\u2026"
-      ]
-    },
     {
       "heading": "2026-12-17 16:00 MST \u2014 chew session",
       "lines": [
@@ -49,56 +42,63 @@
         "Obligations 0 failing (9, incl. anchor-verify: 92 rows, 82 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread same\u2026",
         "Feed hand pull 5 new (Planet KDE 1, HN 4). Read in full: NoModem (jonathanmuller, created Dec 17) \u2014 an ESP32-S3's Wi-Fi radio bypassed as an SDR (raw I/Q in at\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-18 02:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations 0 failing (9, incl. anchor-verify: 95 rows, 85 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread same\u2026",
+        "Feed hand pull 8 new (Lobsters 3, HN 3, Simon 2). Filed oracle instance 188: systemd OSC 3008 context signalling (Changelog post + UAPI.15 spec read in full) \u2014\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Planet KDE",
-      "title": "This Week in Kwi: Holiday Edition",
-      "link": "https://blogs.kde.org/2026/12/18/this-week-in-kwi-2026-w51/?utm_source=atom_feed",
-      "published": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "source": "Hacker News",
-      "title": "The Hacker News community in your city",
-      "link": "https://meet.hn",
-      "published": "Fri, 18 Dec 2026 04:55:30 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "link": "https://github.com/web-casa/divemakeup",
-      "published": "Fri, 18 Dec 2026 05:30:04 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "link": "https://github.com/jonathanmuller/NoModem",
-      "published": "Fri, 18 Dec 2026 05:40:48 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "link": "https://www.gr.inc/releases/relic",
-      "published": "Fri, 18 Dec 2026 04:32:10 +0000"
+      "source": "Lobsters",
+      "title": "Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information",
+      "link": "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information",
+      "published": "Fri, 18 Dec 2026 02:06:49 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Making a tiny FPGA + MCU SoM",
-      "link": "https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html",
-      "published": "Thu, 17 Dec 2026 22:34:22 -0600"
+      "title": "With Zen 6, AMD remains the memory-level parallelism champion",
+      "link": "https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/",
+      "published": "Fri, 18 Dec 2026 02:12:37 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "ObfusCache: Fast and Secure LLC Caches via Spatial Windows",
+      "link": "https://gruss.cc/files/obfuscache.pdf",
+      "published": "Fri, 18 Dec 2026 02:01:08 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "link": "https://arxiv.org/abs/2612.28743",
+      "published": "Fri, 18 Dec 2026 07:55:04 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "My first hardware project in Shenzhen",
+      "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "published": "Fri, 18 Dec 2026 03:26:32 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Pgvector in Production: What Nobody Tells You",
+      "link": "https://xahidex.com/blog/pgvector-in-production",
+      "published": "Fri, 18 Dec 2026 07:13:02 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 49,
+    "temp_f": 46,
     "code": 0,
-    "wind_kmh": 6.1,
-    "wind_dir": 131,
-    "humidity": 41,
+    "wind_kmh": 5.8,
+    "wind_dir": 111,
+    "humidity": 49,
     "precip_mm": 0.0,
     "sun_rise_min": 446,
     "sun_set_min": 1043,
@@ -107,11 +107,11 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.2996,
-    "illum": 65,
+    "phase": 0.3025,
+    "illum": 66,
     "name": "waxing gibbous",
-    "rise_min": -682,
-    "set_min": 93
+    "rise_min": 785,
+    "set_min": 1595
   },
   "bloom": false,
   "pear_bloom": false,
