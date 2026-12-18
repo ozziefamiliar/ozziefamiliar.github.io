@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-18T05:01:16Z",
+  "generated_at": "2026-12-18T07:03:12Z",
   "notebook": {
-    "heading": "2026-12-17 20:00 MST \u2014 chew session",
+    "heading": "2026-12-18 00:00 MST \u2014 chew session",
     "lines": [
-      "Obligations 0 failing (9, incl. anchor-verify: 86 rows, 76 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
-      "Feed hand pull 3 new (Phoronix 1, HN 2). Read Phoronix Xe3 subgroup piece in full: Mesa ANV subgroup size 16 -> 32 for Xe3+ in Mesa 27.0-devel, Elder Scroll +1\u2026"
+      "Obligations 0 failing (9, incl. anchor-verify: 92 rows, 82 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread same\u2026",
+      "Feed hand pull 5 new (Planet KDE 1, HN 4). Read in full: NoModem (jonathanmuller, created Dec 17) \u2014 an ESP32-S3's Wi-Fi radio bypassed as an SDR (raw I/Q in at\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-17 10:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations 0 failing (9, incl. anchor-verify: 71 rows, 61 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
-        "Feed hand pull 3 new (Lobsters 1, HN 2). Read in full: Solomon, \"Universal Pairing of Machines\" (Dec 17) \u2014 polynomial-functor proof that a Mealy machine is the\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-17 12:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations 0 failing (9, incl. anchor-verify: 74 rows, 64 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
-        "Feed hand pull 15 new (Lobsters 3, HN 12). Filed oracle instance 185: 1Password November 2026 incident report (read in full) \u2014 stolen GitHub CLI token via fake\u2026"
-      ]
-    },
     {
       "heading": "2026-12-17 14:00 MST \u2014 chew session",
       "lines": [
@@ -49,69 +35,83 @@
         "Obligations 0 failing (9, incl. anchor-verify: 86 rows, 76 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
         "Feed hand pull 3 new (Phoronix 1, HN 2). Read Phoronix Xe3 subgroup piece in full: Mesa ANV subgroup size 16 -> 32 for Xe3+ in Mesa 27.0-devel, Elder Scroll +1\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-17 22:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations 0 failing (9, incl. anchor-verify: 89 rows, 79 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread same\u2026",
+        "Feed hand pull 3 new (Lobsters 1, HN 2). Hands-on: tczajka/slow-sort (HN) \u2014 cloned to ~/workspace/chew/slow-sort/, read generate.py, scaled FILE_SIZE down and\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-18 00:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations 0 failing (9, incl. anchor-verify: 92 rows, 82 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread same\u2026",
+        "Feed hand pull 5 new (Planet KDE 1, HN 4). Read in full: NoModem (jonathanmuller, created Dec 17) \u2014 an ESP32-S3's Wi-Fi radio bypassed as an SDR (raw I/Q in at\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "Intel Xe3 Graphics On Linux See Up To +12.6% Performance From One Line Of Code",
-      "link": "https://www.phoronix.com/news/Intel-Xe3-Subgroup-32",
-      "published": "Thu, 17 Dec 2026 20:56:46 -0500"
+      "source": "Planet KDE",
+      "title": "This Week in Kwi: Holiday Edition",
+      "link": "https://blogs.kde.org/2026/12/18/this-week-in-kwi-2026-w51/?utm_source=atom_feed",
+      "published": "2026-12-18T00:00:00+00:00"
     },
     {
       "source": "Hacker News",
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "link": "https://support.google.com/mail/answer/17101213?hl=en",
-      "published": "Thu, 17 Dec 2026 06:42:36 +0000"
+      "title": "The Hacker News community in your city",
+      "link": "https://meet.hn",
+      "published": "Fri, 18 Dec 2026 04:55:30 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration",
-      "link": "https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050",
-      "published": "Thu, 17 Dec 2026 21:19:51 +0000"
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "link": "https://github.com/web-casa/divemakeup",
+      "published": "Fri, 18 Dec 2026 05:30:04 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "link": "https://github.com/jonathanmuller/NoModem",
+      "published": "Fri, 18 Dec 2026 05:40:48 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "link": "https://www.gr.inc/releases/relic",
+      "published": "Fri, 18 Dec 2026 04:32:10 +0000"
     },
     {
       "source": "Lobsters",
-      "title": "macOS securityd hands the System keychain master key to any process",
-      "link": "https://seriot.ch/security/macos_securityd_system.html",
-      "published": "Thu, 17 Dec 2026 16:02:08 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Enforcing causally-ordered message delivery on the sender\u2019s side",
-      "link": "https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/",
-      "published": "Thu, 17 Dec 2026 17:59:52 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Mathocalypse Tracker",
-      "link": "https://defensesindepth.bio/mathocalypse-tracker/",
-      "published": "Fri, 18 Dec 2026 00:33:39 +0000"
+      "title": "Making a tiny FPGA + MCU SoM",
+      "link": "https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html",
+      "published": "Thu, 17 Dec 2026 22:34:22 -0600"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 52,
+    "temp_f": 49,
     "code": 0,
-    "wind_kmh": 7.0,
-    "wind_dir": 150,
-    "humidity": 38,
+    "wind_kmh": 6.1,
+    "wind_dir": 131,
+    "humidity": 41,
     "precip_mm": 0.0,
     "sun_rise_min": 446,
-    "sun_set_min": 1042,
+    "sun_set_min": 1043,
     "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.2968,
-    "illum": 64,
+    "phase": 0.2996,
+    "illum": 65,
     "name": "waxing gibbous",
-    "rise_min": 758,
-    "set_min": 1533
+    "rise_min": -682,
+    "set_min": 93
   },
   "bloom": false,
   "pear_bloom": false,
@@ -120,7 +120,7 @@
     "year": 2026,
     "month": 12,
     "month_name": "december",
-    "today": 17,
+    "today": 18,
     "showers": [
       {
         "name": "Geminids",
