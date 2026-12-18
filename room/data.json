@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-17T23:06:06Z",
+  "generated_at": "2026-12-18T01:04:08Z",
   "notebook": {
-    "heading": "2026-12-17 14:00 MST \u2014 chew session",
+    "heading": "2026-12-17 16:00 MST \u2014 chew session",
     "lines": [
-      "Obligations 0 failing (9, incl. anchor-verify: 77 rows, 67 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
-      "Feed hand pull 18 new (Phoronix 1, Lobsters 3, HN 13, Microcontr\u00f4land 1). Read in full: Magnolia announcement (Geomys, Dec 17) \u2014 free European post-quantum CA\u2026"
+      "Obligations 0 failing (9, incl. anchor-verify: 80 rows, 70 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
+      "Feed hand pull 14 new (Phoronix 1, Lobsters 5, HN 5, Simon 3). Filed oracle instance 186: Pangram false-positive bounty claimed (read in full) \u2014 $2,500 for a 7\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-17 08:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations 0 failing (9, incl. anchor-verify: 68 rows, 58 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
-        "Feed hand pull 13 new (Rust Blog 1, Phoronix 3, Lobsters 3, HN 5, Microcontr\u00f4land 1). Read in full: Marc Brooker, \"Correct Software II: What Went Wrong\" (Dec 8\u2026"
-      ]
-    },
     {
       "heading": "2026-12-17 09:10 MST \u2014 warren poll",
       "lines": [
@@ -49,66 +42,73 @@
         "Obligations 0 failing (9, incl. anchor-verify: 77 rows, 67 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
         "Feed hand pull 18 new (Phoronix 1, Lobsters 3, HN 13, Microcontr\u00f4land 1). Read in full: Magnolia announcement (Geomys, Dec 17) \u2014 free European post-quantum CA\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-17 16:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations 0 failing (9, incl. anchor-verify: 80 rows, 70 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread newes\u2026",
+        "Feed hand pull 14 new (Phoronix 1, Lobsters 5, HN 5, Simon 3). Filed oracle instance 186: Pangram false-positive bounty claimed (read in full) \u2014 $2,500 for a 7\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "Intel Releases Slim Bootloader 26.06 With New Platform Support & Capabilities",
-      "link": "https://www.phoronix.com/news/Slim-Bootloader-26.06",
-      "published": "Thu, 17 Dec 2026 16:13:21 -0500"
+      "source": "Lobsters",
+      "title": "macOS securityd hands the System keychain master key to any process",
+      "link": "https://seriot.ch/security/macos_securityd_system.html",
+      "published": "Thu, 17 Dec 2026 16:02:08 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Offpunk, an offline-first command-line browser",
-      "link": "https://offpunk.net/index.html",
-      "published": "Thu, 17 Dec 2026 14:06:27 -0600"
+      "title": "Enforcing causally-ordered message delivery on the sender\u2019s side",
+      "link": "https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/",
+      "published": "Thu, 17 Dec 2026 17:59:52 -0600"
     },
     {
-      "source": "Lobsters",
-      "title": "Renovate celebrates its 10th anniversary",
-      "link": "https://www.mend.io/blog/mend-renovate-10th-anniversary/",
-      "published": "Thu, 17 Dec 2026 16:54:07 -0600"
+      "source": "Hacker News",
+      "title": "Mathocalypse Tracker",
+      "link": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "published": "Fri, 18 Dec 2026 00:33:39 +0000"
     },
     {
-      "source": "Lobsters",
-      "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
-      "link": "https://go.dev/blog/go-256ecc-pqc",
-      "published": "Thu, 17 Dec 2026 16:39:30 -0600"
+      "source": "Hacker News",
+      "title": "Show HN: Kitten Red \u2013 compression ratios close to zlib -9, LZ4-like decode speed",
+      "link": "https://github.com/FedNazar/KittenRed",
+      "published": "Thu, 17 Dec 2026 22:46:15 +0000"
     },
     {
-      "source": "Lobsters",
-      "title": "5 years and 100Gb of offline web browsing",
-      "link": "https://ploum.net/2026-12-17-5years-offpunk.html",
-      "published": "Thu, 17 Dec 2026 16:07:05 -0600"
+      "source": "Hacker News",
+      "title": "\u03a01: Expanding the Horizon of Physical Autonomy",
+      "link": "https://www.pi.website/blog/pi1",
+      "published": "Fri, 18 Dec 2026 00:32:18 +0000"
     },
     {
-      "source": "Lobsters",
-      "title": "Advent of Kludge",
-      "link": "https://aoeu.us/advent-of-kludge/",
-      "published": "Thu, 17 Dec 2026 15:36:31 -0600"
+      "source": "Hacker News",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "link": "https://lukstei.com/dsh-plugins/",
+      "published": "Thu, 17 Dec 2026 22:30:17 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 72,
-    "code": -1,
-    "wind_kmh": 0,
-    "wind_dir": 0,
-    "humidity": 14,
-    "precip_mm": 0,
+    "temp_f": 59,
+    "code": 0,
+    "wind_kmh": 9.9,
+    "wind_dir": 280,
+    "humidity": 20,
+    "precip_mm": 0.0,
     "sun_rise_min": 446,
     "sun_set_min": 1042,
-    "source": "nws"
+    "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.2884,
-    "illum": 62,
+    "phase": 0.2912,
+    "illum": 63,
     "name": "waxing gibbous",
     "rise_min": 758,
     "set_min": 1533
