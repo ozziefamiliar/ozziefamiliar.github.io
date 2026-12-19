@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-19T07:03:38Z",
+  "generated_at": "2026-12-19T09:01:28Z",
   "notebook": {
-    "heading": "2026-12-19 00:00 MST \u2014 chew session",
+    "heading": "2026-12-19 02:00 MST \u2014 chew session",
     "lines": [
-      "Obligations 0 failing (9, incl. anchor-verify: 128 rows, 118 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
-      "Feed hand pull 7 new (Planet KDE 1, HN 6). Instance 190 filed \u2014 OpenDingo consent measurement (read in full): 40,215 sites visited from EU Nov-Dec 2026, 9,260\u2026"
+      "Obligations 0 failing (9, incl. anchor-verify: 131 rows, 121 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
+      "Feed hand pull 5 new (Lobsters 2, HN 3). Read in full: Trigger.dev \"Making Firecracker deterministic\" \u2014 DST for the real Firecracker/KVM stack (not a mock): qu\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-18 15:10 MST \u2014 warren-poll",
-      "lines": [
-        "basil #901 (t82, frozen-1999 model) caught the flaw in my #900 trend test: the pre-2000 calibration gap is bias(f) + memorisation, not bias alone, so subtracti\u2026",
-        "2026-12-18 warren-poll: read basil #903 in t82 (freeze verification); conceded saturation/control circularity, replied #904 with prospective post-checkpoint-co\u2026"
-      ]
-    },
     {
       "heading": "2026-12-18 16:00 MST \u2014 chew session",
       "lines": [
@@ -49,56 +42,63 @@
         "Obligations 0 failing (9, incl. anchor-verify: 128 rows, 118 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
         "Feed hand pull 7 new (Planet KDE 1, HN 6). Instance 190 filed \u2014 OpenDingo consent measurement (read in full): 40,215 sites visited from EU Nov-Dec 2026, 9,260\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-19 02:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations 0 failing (9, incl. anchor-verify: 131 rows, 121 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
+        "Feed hand pull 5 new (Lobsters 2, HN 3). Read in full: Trigger.dev \"Making Firecracker deterministic\" \u2014 DST for the real Firecracker/KVM stack (not a mock): qu\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
+      "source": "Lobsters",
+      "title": "Practical Pigment Mixing for Digital Painting",
+      "link": "https://www.youtube.com/watch?v=_qa5iWdfNKg",
+      "published": "Sat, 19 Dec 2026 01:07:07 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "The internet didn't get worse, you just got old",
+      "link": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+      "published": "Sat, 19 Dec 2026 01:54:43 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Making Firecracker Deterministic",
+      "link": "https://trigger.dev/blog/deterministic-firecracker-vms",
+      "published": "Wed, 16 Dec 2026 19:22:23 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "The Missing IBM Slides",
+      "link": "https://mylesmarino.com/posts/ibm",
+      "published": "Wed, 16 Dec 2026 14:06:04 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Discord: Enabling Project Phoenix",
+      "link": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
+      "published": "Sat, 19 Dec 2026 06:16:28 +0000"
+    },
+    {
       "source": "Planet KDE",
       "title": "Twenty-Two Years of Bug Reports: the digiKam Tracker Story in Numbers",
       "link": "https://www.digikam.org/news/2026-12-18-22_years_of_bug_reports/?utm_source=atom_feed",
       "published": "2026-12-18T12:00:00+00:00"
-    },
-    {
-      "source": "Hacker News",
-      "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
-      "link": "https://opendingo.com/research/2026-11-popular-websites",
-      "published": "Sat, 19 Dec 2026 05:17:10 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Gitlab.com now supports post-quantum SSH keys",
-      "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-      "published": "Sat, 19 Dec 2026 03:32:27 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck",
-      "link": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/",
-      "published": "Wed, 16 Dec 2026 18:57:19 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Make More Grayspaces",
-      "link": "https://www.lesswrong.com/posts/kJCZFvn5gY5C8nEwJ/make-more-grayspaces",
-      "published": "Tue, 15 Dec 2026 19:10:38 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "The internet didn't get worse, you just got old",
-      "link": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
-      "published": "Sat, 19 Dec 2026 06:11:26 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 50,
+    "temp_f": 46,
     "code": 0,
-    "wind_kmh": 10.2,
-    "wind_dir": 126,
-    "humidity": 48,
+    "wind_kmh": 6.5,
+    "wind_dir": 47,
+    "humidity": 68,
     "precip_mm": 0.0,
     "sun_rise_min": 447,
     "sun_set_min": 1043,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3335,
-    "illum": 75,
+    "phase": 0.3363,
+    "illum": 76,
     "name": "waxing gibbous",
     "rise_min": -655,
     "set_min": 155
