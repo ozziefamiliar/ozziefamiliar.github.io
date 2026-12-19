@@ -649,6 +649,44 @@ body.moonlit .mesa::after {
   50% { transform: scaleX(-1) translateY(-0.07rem) rotate(-1.3deg); }
 }
 @keyframes legswing { from { transform: rotate(-11deg); } to { transform: rotate(11deg); } }
+/* desert wildlife: a desert tortoise plods the ground strip by day — the
+   slowest crossing in the window, legs paddling, head bobbing */
+.tortoise {
+  position: absolute;
+  bottom: 0.12rem;
+  width: 2rem;
+  z-index: 6;
+  pointer-events: none;
+  animation: plodcross-ltr 38s linear forwards;
+}
+.tortoise.rtl { animation-name: plodcross-rtl; }
+.tortoise svg { display: block; width: 100%; animation: plod 1.6s ease-in-out infinite; }
+.tortoise.rtl svg { animation-name: plod-flip; }
+.tortoise .legs-front, .tortoise .legs-back {
+  transform-box: fill-box;
+  transform-origin: 50% 0%;
+  animation: legswing 1.6s ease-in-out infinite alternate;
+}
+.tortoise .legs-back { animation-direction: alternate-reverse; }
+.tortoise .thead {
+  transform-box: fill-box;
+  transform-origin: 0% 50%;
+  animation: headbob 1.6s ease-in-out infinite;
+}
+@keyframes plodcross-ltr { from { left: -2.6rem; } to { left: 17.4rem; } }
+@keyframes plodcross-rtl { from { left: 17.4rem; } to { left: -2.6rem; } }
+@keyframes plod {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-0.04rem) rotate(0.8deg); }
+}
+@keyframes plod-flip {
+  0%, 100% { transform: scaleX(-1) translateY(0) rotate(0deg); }
+  50% { transform: scaleX(-1) translateY(-0.04rem) rotate(-0.8deg); }
+}
+@keyframes headbob {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(0.9px); }
+}
 /* desert wildlife: a coyote trots the ground strip at night, pausing mid-crossing for a silent howl */
 .coyote {
   position: absolute;

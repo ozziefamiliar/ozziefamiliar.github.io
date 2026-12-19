@@ -1953,6 +1953,54 @@
     window.__pigT = setTimeout(pigWatch, 75000 + Math.random() * 70000);
   }
 
+  /* wildlife: a desert tortoise plods the ground strip by day, every
+     5-9min — a 38s crossing, the slowest thing in the window; the
+     roadrunner laps it. gated on day (stars opacity != 1, the inverse
+     of the cottontail's night gate); idle under prefers-reduced-motion;
+     window.__forceTortoise=true is the console easter egg to peek at it
+     anytime, window.__spawnTortoise the direct call */
+  var TORTOISE_SVG =
+    '<svg viewBox="0 0 52 30" aria-hidden="true">' +
+    '<g class="legs-back" fill="#1a130c">' +
+    '<path d="M12 21 L10.8 28.6 L14 28.6 L15 21 Z"/>' +
+    '<path d="M18 21.5 L17 28.6 L20 28.6 L20.8 21.5 Z"/>' +
+    '</g>' +
+    '<g class="legs-front" fill="#1a130c">' +
+    '<path d="M33 21.5 L32 28.6 L35 28.6 L35.8 21.5 Z"/>' +
+    '<path d="M38.5 21 L37.6 28.6 L40.6 28.6 L41.4 21 Z"/>' +
+    '</g>' +
+    '<path d="M7 17 L2.5 20 L7.5 21.5 Z" fill="#1a130c"/>' +
+    '<path d="M8 21 C8 11 16 5.5 26 5.5 C36 5.5 43 11 43.5 21 Z" fill="#3a2c1c"/>' +
+    '<g stroke="#8a6b42" stroke-width="1.1" fill="none">' +
+    '<path d="M14 20.5 C14.5 13 18 8.5 22.5 6.8"/>' +
+    '<path d="M25.5 20.8 L25.5 5.8"/>' +
+    '<path d="M37 20.5 C36.5 13 33 8.5 28.5 6.8"/>' +
+    '<path d="M9.5 15.5 C18 12.5 34 12.5 42 15.5"/>' +
+    '</g>' +
+    '<g class="thead">' +
+    '<path d="M42 17.5 L47 16.5 L47.5 20 L42.5 20.5 Z" fill="#1a130c"/>' +
+    '<circle cx="48.6" cy="17.6" r="2.9" fill="#1a130c"/>' +
+    '<circle cx="49.6" cy="17" r="0.55" fill="#d9c9a3"/>' +
+    '</g></svg>';
+  function spawnTortoise() {
+    var win = document.querySelector(".window");
+    if (!win) return;
+    var t = document.createElement("div");
+    t.className = "tortoise" + (Math.random() < 0.5 ? " rtl" : "");
+    t.innerHTML = TORTOISE_SVG;
+    win.appendChild(t);
+    setTimeout(function () { t.remove(); }, 39500);
+  }
+  window.__spawnTortoise = spawnTortoise; /* headless hook */
+  function tortoiseWatch() {
+    var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var stars = document.getElementById("stars");
+    var day = !stars || stars.style.opacity !== "1";
+    var force = window.__forceTortoise === true; /* easter egg: peek anytime */
+    if ((day || force) && !reduced) spawnTortoise();
+    window.__tortoiseT = setTimeout(tortoiseWatch, 300000 + Math.random() * 240000);
+  }
+
   /* wildlife: a coyote trots the ground strip at night, pausing mid-crossing
      to throw its head back in a silent howl.
      window.__forceCoyote is a console easter egg to peek at it anytime */
@@ -4250,6 +4298,7 @@
   runnerWatch();
   bunnyWatch();
   pigWatch();
+  tortoiseWatch();
   coyoteWatch();
   owlWatch();
   tumbleWatch();

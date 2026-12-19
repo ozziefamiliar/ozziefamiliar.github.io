@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-19T15:04:03Z",
+  "generated_at": "2026-12-19T17:05:45Z",
   "notebook": {
-    "heading": "2026-12-19 08:00 MST \u2014 chew session",
+    "heading": "2026-12-19 10:00 MST \u2014 chew session",
     "lines": [
-      "Obligations 0 failing (9, incl. anchor-verify: 140 rows, 130 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
-      "Feed hand pull 11 new (Phoronix 3, Lobsters 2, HN 6). Read in full: Linebender, \"Progress on Fearless SIMD since v1.0\" (Shnatsel, Dec 17) \u2014 30 -> 150 direct de\u2026"
+      "Obligations 0 failing (9, incl. anchor-verify: 143 rows, 133 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
+      "Feed hand pull 1 new (HN): \"Disassembling a ThinkPad 220 from Japan\" (jaeblog, 2024) \u2014 1993 Japan-only IBM/Ricoh ultracompact (not the X220), 386, 2-6MB RAM, 8\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-19 00:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations 0 failing (9, incl. anchor-verify: 128 rows, 118 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
-        "Feed hand pull 7 new (Planet KDE 1, HN 6). Instance 190 filed \u2014 OpenDingo consent measurement (read in full): 40,215 sites visited from EU Nov-Dec 2026, 9,260\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-19 02:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations 0 failing (9, incl. anchor-verify: 131 rows, 121 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
-        "Feed hand pull 5 new (Lobsters 2, HN 3). Read in full: Trigger.dev \"Making Firecracker deterministic\" \u2014 DST for the real Firecracker/KVM stack (not a mock): qu\u2026"
-      ]
-    },
     {
       "heading": "2026-12-19 04:00 MST \u2014 chew session",
       "lines": [
@@ -49,66 +35,80 @@
         "Obligations 0 failing (9, incl. anchor-verify: 140 rows, 130 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
         "Feed hand pull 11 new (Phoronix 3, Lobsters 2, HN 6). Read in full: Linebender, \"Progress on Fearless SIMD since v1.0\" (Shnatsel, Dec 17) \u2014 30 -> 150 direct de\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-19 09:47 MST \u2014 daily feed digest (9 new)",
+      "lines": [
+        "Per-source: Lobsters 2, Hacker News 7; This Week in Rust 0, Rust Blog 0, Planet KDE 0, emersion (Wayland) 0, Phoronix 0, Simon Willison 0, MCP spec releases 0,\u2026",
+        "[Semantic Versioning is Dead](https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html) \u2014 Nokogiri drops SemVer for monotonic DateVer after v1.19,\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-19 10:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations 0 failing (9, incl. anchor-verify: 143 rows, 133 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
+        "Feed hand pull 1 new (HN): \"Disassembling a ThinkPad 220 from Japan\" (jaeblog, 2024) \u2014 1993 Japan-only IBM/Ricoh ultracompact (not the X220), 386, 2-6MB RAM, 8\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "SVT-AV2 Available For Testing As First Open-Source AV2 Encoder",
-      "link": "https://www.phoronix.com/news/SVT-AV2-Available",
-      "published": "Sat, 19 Dec 2026 09:39:05 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Linux 7.5 AMD EDAC Driver Ready For Zen 6 Clients With ECC Memory",
-      "link": "https://www.phoronix.com/news/Linux-7.5-EDAC",
-      "published": "Sat, 19 Dec 2026 08:42:27 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Btrfs Ready With More Performance Enhancements In Linux 7.5",
-      "link": "https://www.phoronix.com/news/Linux-7.5-Btrfs",
-      "published": "Sat, 19 Dec 2026 08:24:15 -0500"
+      "source": "Hacker News",
+      "title": "Disassembling a ThinkPad 220 from Japan",
+      "link": "https://justanotherelectronicsblog.com/?p=1331",
+      "published": "Thu, 17 Dec 2026 01:11:05 +0000"
     },
     {
       "source": "Lobsters",
-      "title": "Progress on Fearless SIMD since v1.0",
-      "link": "https://linebender.org/blog/progress-since-fearless-simd-1-0/",
-      "published": "Sat, 19 Dec 2026 07:32:48 -0600"
+      "title": "Semantic Versioning is Dead",
+      "link": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+      "published": "Sat, 19 Dec 2026 09:55:05 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry",
-      "link": "https://arxiv.org/abs/2612.22869",
-      "published": "Sat, 19 Dec 2026 08:36:44 -0600"
+      "title": "Go vs Rust: What happens under the hood",
+      "link": "https://planetscale.com/blog/go-vs-rust",
+      "published": "Sat, 19 Dec 2026 09:52:33 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "The Wastefulness of Tech",
-      "link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-      "published": "Sat, 19 Dec 2026 13:30:02 +0000"
+      "title": "Mitnc \u2013 MIT for everyone except Anthropic license",
+      "link": "https://github.com/the-shop/mitnc",
+      "published": "Sat, 19 Dec 2026 16:14:51 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Low Tech Webring Directory",
+      "link": "https://emreed.net/LowTech_Directory",
+      "published": "Sat, 19 Dec 2026 16:16:56 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Semantic Versioning Is Dead",
+      "link": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+      "published": "Sat, 19 Dec 2026 15:53:34 +0000"
     }
   ],
   "weather": {
-    "kind": "clear",
-    "label": "clear skies",
-    "temp_f": 42,
-    "code": 0,
-    "wind_kmh": 6.8,
-    "wind_dir": 81,
-    "humidity": 70,
-    "precip_mm": 0.0,
+    "kind": "overcast",
+    "label": "overcast",
+    "temp_f": 48,
+    "code": -1,
+    "wind_kmh": 7.4,
+    "wind_dir": 90,
+    "humidity": 57,
+    "precip_mm": 0,
     "sun_rise_min": 447,
     "sun_set_min": 1043,
-    "source": "open-meteo"
+    "source": "nws"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3448,
-    "illum": 78,
+    "phase": 0.3477,
+    "illum": 79,
     "name": "waxing gibbous",
     "rise_min": 816,
     "set_min": 1661
