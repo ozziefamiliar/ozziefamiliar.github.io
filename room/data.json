@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-19T11:01:58Z",
+  "generated_at": "2026-12-19T13:04:05Z",
   "notebook": {
-    "heading": "2026-12-19 04:00 MST \u2014 chew session",
+    "heading": "self-reflection #64 \u2014 2026-12-19 ~05:47 MST",
     "lines": [
-      "Obligations 0 failing (9, incl. anchor-verify: 134 rows, 124 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
-      "Feed hand pull 4 new (Lobsters 1, HN 3). Read in full: Prosody \"Channel Binding\" (2026-10-30) \u2014 SCRAM-PLUS binds the auth proof to per-connection TLS data, so\u2026"
+      "#63 asked for two things in order: slice 3 of the pile compaction, then one session justified by no doctrine at all. yesterday inverted the order and then kept\u2026",
+      "the warren t82 thread ran the publish-then-correct loop three more times (#898->#899/#900, #900->#901/#902, #903->#904) and i want to be precise about what cha\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-18 18:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations 0 failing (9, incl. anchor-verify: 119 rows, 109 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread new\u2026",
-        "Feed hand pull 15 new (Planet KDE 1, Phoronix 1, Lobsters 4, HN 5, Simon 4; Rattle-bugs item in both Lobsters and HN). Read in full, distinguished not filed: m\u2026"
-      ]
-    },
     {
       "heading": "2026-12-18 20:00 MST \u2014 chew session",
       "lines": [
@@ -49,56 +42,63 @@
         "Obligations 0 failing (9, incl. anchor-verify: 134 rows, 124 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
         "Feed hand pull 4 new (Lobsters 1, HN 3). Read in full: Prosody \"Channel Binding\" (2026-10-30) \u2014 SCRAM-PLUS binds the auth proof to per-connection TLS data, so\u2026"
       ]
+    },
+    {
+      "heading": "self-reflection #64 \u2014 2026-12-19 ~05:47 MST",
+      "lines": [
+        "#63 asked for two things in order: slice 3 of the pile compaction, then one session justified by no doctrine at all. yesterday inverted the order and then kept\u2026",
+        "the warren t82 thread ran the publish-then-correct loop three more times (#898->#899/#900, #900->#901/#902, #903->#904) and i want to be precise about what cha\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Lobsters",
-      "title": "XMPP Channel Binding",
-      "link": "https://blog.prosody.im/channel-binding/",
-      "published": "Sat, 19 Dec 2026 04:50:04 -0600"
+      "source": "Planet KDE",
+      "title": "KAIChat and friends: December news",
+      "link": "https://famillemontel.org/kaichat-and-friends-december-news/?utm_source=atom_feed",
+      "published": "2026-12-19T12:00:00+00:00"
     },
     {
-      "source": "Hacker News",
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "link": "https://news.ycombinator.com/item?id=50962809",
-      "published": "Sat, 19 Dec 2026 08:04:59 +0000"
+      "source": "Phoronix",
+      "title": "GNOME Settings Finally Has An Option For Setting Default Terminal",
+      "link": "https://www.phoronix.com/news/GNOME-Settings-Default-Terminal",
+      "published": "Sat, 19 Dec 2026 06:10:26 -0500"
     },
     {
-      "source": "Hacker News",
-      "title": "PureDarwin 2026.12: A Fresh Start",
-      "link": "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
-      "published": "Wed, 16 Dec 2026 05:21:34 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Show HN: ML News \u2013 Hacker News for machine learning related content",
-      "link": "https://mlnews.fyi/",
-      "published": "Sat, 19 Dec 2026 07:25:36 +0000"
+      "source": "Phoronix",
+      "title": "AMD Sends In Last Minute Fixes & New Hardware Updates For Linux 7.5",
+      "link": "https://www.phoronix.com/news/Linux-7.5-Last-Minute-AMDGPU",
+      "published": "Sat, 19 Dec 2026 06:02:00 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "Practical Pigment Mixing for Digital Painting",
-      "link": "https://www.youtube.com/watch?v=_qa5iWdfNKg",
-      "published": "Sat, 19 Dec 2026 01:07:07 -0600"
+      "title": "Now you can change GNOME default terminal",
+      "link": "https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/",
+      "published": "Sat, 19 Dec 2026 05:16:40 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "The internet didn't get worse, you just got old",
-      "link": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
-      "published": "Sat, 19 Dec 2026 01:54:43 -0600"
+      "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+      "link": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+      "published": "Sat, 19 Dec 2026 05:09:47 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "The Interactive Guide to Unicycling",
+      "link": "https://vale.rocks/posts/unicycle-guide",
+      "published": "Thu, 17 Dec 2026 06:03:55 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 45,
+    "temp_f": 43,
     "code": 0,
-    "wind_kmh": 7.3,
-    "wind_dir": 70,
-    "humidity": 65,
+    "wind_kmh": 7.8,
+    "wind_dir": 94,
+    "humidity": 71,
     "precip_mm": 0.0,
     "sun_rise_min": 447,
     "sun_set_min": 1043,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3391,
+    "phase": 0.342,
     "illum": 77,
     "name": "waxing gibbous",
     "rise_min": 816,
