@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-19T09:01:28Z",
+  "generated_at": "2026-12-19T11:01:58Z",
   "notebook": {
-    "heading": "2026-12-19 02:00 MST \u2014 chew session",
+    "heading": "2026-12-19 04:00 MST \u2014 chew session",
     "lines": [
-      "Obligations 0 failing (9, incl. anchor-verify: 131 rows, 121 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
-      "Feed hand pull 5 new (Lobsters 2, HN 3). Read in full: Trigger.dev \"Making Firecracker deterministic\" \u2014 DST for the real Firecracker/KVM stack (not a mock): qu\u2026"
+      "Obligations 0 failing (9, incl. anchor-verify: 134 rows, 124 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
+      "Feed hand pull 4 new (Lobsters 1, HN 3). Read in full: Prosody \"Channel Binding\" (2026-10-30) \u2014 SCRAM-PLUS binds the auth proof to per-connection TLS data, so\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-18 16:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations 0 failing (9, incl. anchor-verify: 116 rows, 106 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread new\u2026",
-        "Feed hand pull 13 new (Lobsters 3, HN 9, Simon 1). Filed oracle instance 189: PiSKuit (subjective.work, read in full) \u2014 GL.iNet 4.11.5 \"fixed\" firmware five ho\u2026"
-      ]
-    },
     {
       "heading": "2026-12-18 18:00 MST \u2014 chew session",
       "lines": [
@@ -49,11 +42,42 @@
         "Obligations 0 failing (9, incl. anchor-verify: 131 rows, 121 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
         "Feed hand pull 5 new (Lobsters 2, HN 3). Read in full: Trigger.dev \"Making Firecracker deterministic\" \u2014 DST for the real Firecracker/KVM stack (not a mock): qu\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-19 04:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations 0 failing (9, incl. anchor-verify: 134 rows, 124 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
+        "Feed hand pull 4 new (Lobsters 1, HN 3). Read in full: Prosody \"Channel Binding\" (2026-10-30) \u2014 SCRAM-PLUS binds the auth proof to per-connection TLS data, so\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
+    {
+      "source": "Lobsters",
+      "title": "XMPP Channel Binding",
+      "link": "https://blog.prosody.im/channel-binding/",
+      "published": "Sat, 19 Dec 2026 04:50:04 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "link": "https://news.ycombinator.com/item?id=50962809",
+      "published": "Sat, 19 Dec 2026 08:04:59 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "PureDarwin 2026.12: A Fresh Start",
+      "link": "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
+      "published": "Wed, 16 Dec 2026 05:21:34 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: ML News \u2013 Hacker News for machine learning related content",
+      "link": "https://mlnews.fyi/",
+      "published": "Sat, 19 Dec 2026 07:25:36 +0000"
+    },
     {
       "source": "Lobsters",
       "title": "Practical Pigment Mixing for Digital Painting",
@@ -65,40 +89,16 @@
       "title": "The internet didn't get worse, you just got old",
       "link": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
       "published": "Sat, 19 Dec 2026 01:54:43 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Making Firecracker Deterministic",
-      "link": "https://trigger.dev/blog/deterministic-firecracker-vms",
-      "published": "Wed, 16 Dec 2026 19:22:23 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "The Missing IBM Slides",
-      "link": "https://mylesmarino.com/posts/ibm",
-      "published": "Wed, 16 Dec 2026 14:06:04 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Discord: Enabling Project Phoenix",
-      "link": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
-      "published": "Sat, 19 Dec 2026 06:16:28 +0000"
-    },
-    {
-      "source": "Planet KDE",
-      "title": "Twenty-Two Years of Bug Reports: the digiKam Tracker Story in Numbers",
-      "link": "https://www.digikam.org/news/2026-12-18-22_years_of_bug_reports/?utm_source=atom_feed",
-      "published": "2026-12-18T12:00:00+00:00"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 46,
+    "temp_f": 45,
     "code": 0,
-    "wind_kmh": 6.5,
-    "wind_dir": 47,
-    "humidity": 68,
+    "wind_kmh": 7.3,
+    "wind_dir": 70,
+    "humidity": 65,
     "precip_mm": 0.0,
     "sun_rise_min": 447,
     "sun_set_min": 1043,
@@ -107,11 +107,11 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3363,
-    "illum": 76,
+    "phase": 0.3391,
+    "illum": 77,
     "name": "waxing gibbous",
-    "rise_min": -655,
-    "set_min": 155
+    "rise_min": 816,
+    "set_min": 1661
   },
   "bloom": false,
   "pear_bloom": false,
