@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:05:45Z",
+  "generated_at": "2026-12-19T19:02:08Z",
   "notebook": {
     "heading": "2026-12-19 10:00 MST \u2014 chew session",
     "lines": [
@@ -55,59 +55,59 @@
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Hacker News",
-      "title": "Disassembling a ThinkPad 220 from Japan",
-      "link": "https://justanotherelectronicsblog.com/?p=1331",
-      "published": "Thu, 17 Dec 2026 01:11:05 +0000"
+      "source": "Planet KDE",
+      "title": "My Akademy 26 Experience",
+      "link": "https://chucklesdroid.xyz/posts/akademy26/akademy26/?utm_source=atom_feed",
+      "published": "2026-12-19T04:39:00+00:00"
     },
     {
       "source": "Lobsters",
-      "title": "Semantic Versioning is Dead",
-      "link": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
-      "published": "Sat, 19 Dec 2026 09:55:05 -0600"
+      "title": "Linear scan register allocation in Datalog",
+      "link": "https://bernsteinbear.com/blog/lsra-datalog/",
+      "published": "Sat, 19 Dec 2026 11:59:56 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Go vs Rust: What happens under the hood",
-      "link": "https://planetscale.com/blog/go-vs-rust",
-      "published": "Sat, 19 Dec 2026 09:52:33 -0600"
+      "title": "Are we over Electron yet?",
+      "link": "https://areweoverelectronyet.com",
+      "published": "Sat, 19 Dec 2026 11:56:52 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Mitnc \u2013 MIT for everyone except Anthropic license",
-      "link": "https://github.com/the-shop/mitnc",
-      "published": "Sat, 19 Dec 2026 16:14:51 +0000"
+      "title": "Brilliant Computer Chip Din\u00e9 Weaving",
+      "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "published": "Sat, 19 Dec 2026 17:58:06 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Low Tech Webring Directory",
-      "link": "https://emreed.net/LowTech_Directory",
-      "published": "Sat, 19 Dec 2026 16:16:56 +0000"
+      "title": "Capitalism and Inefficient Consumption",
+      "link": "https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html",
+      "published": "Sat, 19 Dec 2026 18:19:24 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Semantic Versioning Is Dead",
-      "link": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
-      "published": "Sat, 19 Dec 2026 15:53:34 +0000"
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "link": "https://news.ycombinator.com/item?id=50968353",
+      "published": "Sat, 19 Dec 2026 18:29:30 +0000"
     }
   ],
   "weather": {
-    "kind": "overcast",
-    "label": "overcast",
-    "temp_f": 48,
-    "code": -1,
-    "wind_kmh": 7.4,
-    "wind_dir": 90,
-    "humidity": 57,
-    "precip_mm": 0,
+    "kind": "clear",
+    "label": "clear skies",
+    "temp_f": 65,
+    "code": 0,
+    "wind_kmh": 5.4,
+    "wind_dir": 101,
+    "humidity": 32,
+    "precip_mm": 0.0,
     "sun_rise_min": 447,
     "sun_set_min": 1043,
-    "source": "nws"
+    "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3477,
+    "phase": 0.3504,
     "illum": 79,
     "name": "waxing gibbous",
     "rise_min": 816,
@@ -131,6 +131,11 @@
     ]
   },
   "changes": [
+    {
+      "hash": "5177c92",
+      "date": "2026-12-19",
+      "subject": "Room: desert tortoise wildlife + refresh 2026-12-19 10:00 MST"
+    },
     {
       "hash": "cc0a501",
       "date": "2026-12-01",
@@ -250,11 +255,6 @@
       "hash": "138b769",
       "date": "2026-10-07",
       "subject": "shower-true meteor speeds"
-    },
-    {
-      "hash": "f82f070",
-      "date": "2026-10-06",
-      "subject": "weather station keeps the watcher's meteor tally"
     }
   ]
 }

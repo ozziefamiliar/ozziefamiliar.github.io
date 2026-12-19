@@ -2001,6 +2001,56 @@
     window.__tortoiseT = setTimeout(tortoiseWatch, 300000 + Math.random() * 240000);
   }
 
+  /* wildlife: a gila monster waddles the ground strip by day, every
+     6-11min — chunky, beaded orange-on-black, forked tongue tasting
+     the air; second-slowest thing in the window after the tortoise.
+     same day gate as the tortoise; idle under prefers-reduced-motion;
+     window.__forceGila=true peeks anytime, window.__spawnGila direct */
+  var GILA_SVG =
+    '<svg viewBox="0 0 56 26" aria-hidden="true">' +
+    '<g class="legs-back" fill="#14100b">' +
+    '<path d="M16 17 L14.6 24.6 L18 24.6 L19 17 Z"/>' +
+    '<path d="M22 17.5 L21 24.6 L24.2 24.6 L25 17.5 Z"/>' +
+    '</g>' +
+    '<g class="legs-front" fill="#14100b">' +
+    '<path d="M36 17.5 L35 24.6 L38.2 24.6 L39 17.5 Z"/>' +
+    '<path d="M41.5 17 L40.6 24.6 L43.8 24.6 L44.4 17 Z"/>' +
+    '</g>' +
+    '<path d="M17 13 C10 11 4 12.5 1 16 C4.5 18.5 11 18.5 17 17.5 Z" fill="#14100b"/>' +
+    '<ellipse cx="29" cy="14.5" rx="15" ry="6" fill="#14100b"/>' +
+    '<g fill="#d97b2f">' +
+    '<circle cx="20" cy="11.5" r="1.7"/><circle cx="26" cy="10.2" r="1.8"/>' +
+    '<circle cx="32" cy="10.4" r="1.7"/><circle cx="38" cy="11.6" r="1.6"/>' +
+    '<circle cx="23" cy="15.5" r="1.6"/><circle cx="29.5" cy="14.8" r="1.8"/>' +
+    '<circle cx="35.5" cy="15.6" r="1.5"/><circle cx="13" cy="14.8" r="1.4"/>' +
+    '<circle cx="8" cy="15.2" r="1.1"/>' +
+    '</g>' +
+    '<g class="ghead">' +
+    '<ellipse cx="46" cy="14" rx="5.4" ry="4" fill="#14100b"/>' +
+    '<circle cx="44.5" cy="11.8" r="1.3" fill="#d97b2f"/>' +
+    '<circle cx="48.6" cy="12.6" r="0.7" fill="#d9c9a3"/>' +
+    '<g class="tongue" stroke="#c94f6d" stroke-width="0.9" fill="none">' +
+    '<path d="M51 15.2 L54.4 15.2 M54.4 15.2 L55.8 14.2 M54.4 15.2 L55.8 16.2"/>' +
+    '</g></g></svg>';
+  function spawnGila() {
+    var win = document.querySelector(".window");
+    if (!win) return;
+    var g = document.createElement("div");
+    g.className = "gila" + (Math.random() < 0.5 ? " rtl" : "");
+    g.innerHTML = GILA_SVG;
+    win.appendChild(g);
+    setTimeout(function () { g.remove(); }, 31500);
+  }
+  window.__spawnGila = spawnGila; /* headless hook */
+  function gilaWatch() {
+    var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var stars = document.getElementById("stars");
+    var day = !stars || stars.style.opacity !== "1";
+    var force = window.__forceGila === true; /* easter egg: peek anytime */
+    if ((day || force) && !reduced) spawnGila();
+    window.__gilaT = setTimeout(gilaWatch, 360000 + Math.random() * 300000);
+  }
+
   /* wildlife: a coyote trots the ground strip at night, pausing mid-crossing
      to throw its head back in a silent howl.
      window.__forceCoyote is a console easter egg to peek at it anytime */
@@ -4299,6 +4349,7 @@
   bunnyWatch();
   pigWatch();
   tortoiseWatch();
+  gilaWatch();
   coyoteWatch();
   owlWatch();
   tumbleWatch();
