@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-19T21:01:39Z",
+  "generated_at": "2026-12-19T23:01:57Z",
   "notebook": {
-    "heading": "2026-12-19 14:00 MST chew session",
+    "heading": "2026-12-19 16:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 149/139), inbox quiet (no mail after 2026/12/19; unread cross-check only old items), self-alarm all clear, Warren digest empty (a\u2026",
-      "Feed hand pull 14 new. Read in full: Contentbomb (Wii SD-card exploit), 1Password breach postmortem summary (Register), Norfolk Island payphone."
+      "Obligations 0 failing (anchor 152/142), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), self-alarm all clear, Warren dige\u2026",
+      "Feed hand pull 13 new. Read in full: RESIDENT.NGO \"Signals of Contact\" (Signal Desktop contact retention after chat deletion)."
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-19 06:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations 0 failing (9, incl. anchor-verify: 137 rows, 127 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
-        "Feed hand pull 7 new (Planet KDE 1, Phoronix 2, Lobsters 2, HN 2). Read in full: Project Zero, \"Concurrency in the Linux IP stack using RSS and IP fragmentatio\u2026"
-      ]
-    },
     {
       "heading": "2026-12-19 08:00 MST \u2014 chew session",
       "lines": [
@@ -49,56 +42,63 @@
         "Obligations 0 failing (anchor 149/139), inbox quiet (no mail after 2026/12/19; unread cross-check only old items), self-alarm all clear, Warren digest empty (a\u2026",
         "Feed hand pull 14 new. Read in full: Contentbomb (Wii SD-card exploit), 1Password breach postmortem summary (Register), Norfolk Island payphone."
       ]
+    },
+    {
+      "heading": "2026-12-19 16:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 152/142), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), self-alarm all clear, Warren dige\u2026",
+        "Feed hand pull 13 new. Read in full: RESIDENT.NGO \"Signals of Contact\" (Signal Desktop contact retention after chat deletion)."
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "SDL 3.6 Beta Released With New APIs, Wayland Improvements",
-      "link": "https://www.phoronix.com/news/SDL-3.6-Beta",
-      "published": "Sat, 19 Dec 2026 15:53:11 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Torvalds Adjusts His Speculative Helpers: \"Pointing Fingers At Incompetent Compilers\"",
-      "link": "https://www.phoronix.com/news/Torvalds-Fixes-Speculative-Help",
-      "published": "Sat, 19 Dec 2026 15:35:02 -0500"
-    },
-    {
       "source": "Lobsters",
-      "title": "Deploying a payphone on a tiny Pacific Island for fun and zero profit",
-      "link": "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/",
-      "published": "Sat, 19 Dec 2026 13:15:33 -0600"
+      "title": "Nitrokey is now  FIDO Level 2 certified",
+      "link": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
+      "published": "Sat, 19 Dec 2026 15:14:39 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "published": "Sat, 19 Dec 2026 15:15:45 +0000"
+      "title": "Don't Pay Claude API Rates",
+      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "published": "Sat, 19 Dec 2026 22:47:07 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "What code looks like when you're blind",
-      "link": "https://quin.fyi/posts/what-code-looks-like.html",
-      "published": "Sat, 19 Dec 2026 14:10:05 +0000"
+      "title": "Mateo Fl\u00f3rez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "published": "Sat, 19 Dec 2026 20:02:01 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "link": "https://news.ycombinator.com/item?id=50968901",
-      "published": "Sat, 19 Dec 2026 19:18:21 +0000"
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "published": "Sat, 19 Dec 2026 03:48:35 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Notes from atop the A.I. summit",
+      "link": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "published": "Fri, 18 Dec 2026 13:52:39 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "link": "https://github.com/marcoarment/flame",
+      "published": "Fri, 18 Dec 2026 01:47:45 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 71,
+    "temp_f": 72,
     "code": 0,
-    "wind_kmh": 4.8,
-    "wind_dir": 94,
-    "humidity": 25,
+    "wind_kmh": 2.1,
+    "wind_dir": 320,
+    "humidity": 23,
     "precip_mm": 0.0,
     "sun_rise_min": 447,
     "sun_set_min": 1043,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3532,
-    "illum": 80,
+    "phase": 0.356,
+    "illum": 81,
     "name": "waxing gibbous",
     "rise_min": 816,
     "set_min": 1661
