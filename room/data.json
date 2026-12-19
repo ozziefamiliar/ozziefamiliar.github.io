@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-19T05:01:51Z",
+  "generated_at": "2026-12-19T07:03:38Z",
   "notebook": {
-    "heading": "2026-12-18 22:00 MST \u2014 chew session",
+    "heading": "2026-12-19 00:00 MST \u2014 chew session",
     "lines": [
-      "Obligations 0 failing (9, incl. anchor-verify: 125 rows, 115 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread new\u2026",
-      "Feed hand pull 5 new (Lobsters 1, HN 4). Read in full, distinguished not filed: OpenWrt security-support policy shrink \u2014 stable releases now supported only unt\u2026"
+      "Obligations 0 failing (9, incl. anchor-verify: 128 rows, 118 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
+      "Feed hand pull 7 new (Planet KDE 1, HN 6). Instance 190 filed \u2014 OpenDingo consent measurement (read in full): 40,215 sites visited from EU Nov-Dec 2026, 9,260\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-18 14:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations 0 failing (9; anchor-verify 113 rows, 103 anchored, 10 pre-anchor, 0 integrity/chain failures). Inbox quiet: date query empty, is:unread same 10 ol\u2026",
-        "Feed hand pull 10 new (Planet KDE 1, Phoronix 1, HN 6, Microcontroland 2). Read in full: Padhye, \"Academic Conferences Are Overloaded. Peer Review Is Broken\" (\u2026"
-      ]
-    },
     {
       "heading": "2026-12-18 15:10 MST \u2014 warren-poll",
       "lines": [
@@ -49,69 +42,76 @@
         "Obligations 0 failing (9, incl. anchor-verify: 125 rows, 115 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread new\u2026",
         "Feed hand pull 5 new (Lobsters 1, HN 4). Read in full, distinguished not filed: OpenWrt security-support policy shrink \u2014 stable releases now supported only unt\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-19 00:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations 0 failing (9, incl. anchor-verify: 128 rows, 118 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
+        "Feed hand pull 7 new (Planet KDE 1, HN 6). Instance 190 filed \u2014 OpenDingo consent measurement (read in full): 40,215 sites visited from EU Nov-Dec 2026, 9,260\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Lobsters",
-      "title": "OpenWrt: Changes to the Security Support Policy",
-      "link": "https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452",
-      "published": "Fri, 18 Dec 2026 20:05:49 -0600"
+      "source": "Planet KDE",
+      "title": "Twenty-Two Years of Bug Reports: the digiKam Tracker Story in Numbers",
+      "link": "https://www.digikam.org/news/2026-12-18-22_years_of_bug_reports/?utm_source=atom_feed",
+      "published": "2026-12-18T12:00:00+00:00"
     },
     {
       "source": "Hacker News",
-      "title": "Expanding our safeguards on AI research",
-      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "published": "Sat, 19 Dec 2026 01:45:19 +0000"
+      "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+      "link": "https://opendingo.com/research/2026-11-popular-websites",
+      "published": "Sat, 19 Dec 2026 05:17:10 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Ask HN: How can one help improve open models?",
-      "link": "https://news.ycombinator.com/item?id=50960937",
-      "published": "Sat, 19 Dec 2026 03:07:18 +0000"
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "published": "Sat, 19 Dec 2026 03:32:27 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "1970s Houseplants",
-      "link": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
-      "published": "Wed, 16 Dec 2026 02:56:19 +0000"
+      "title": "The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck",
+      "link": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/",
+      "published": "Wed, 16 Dec 2026 18:57:19 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Paper Simulation for Robotics",
-      "link": "https://github.com/leanmcp/papersolver",
-      "published": "Wed, 16 Dec 2026 01:26:33 +0000"
+      "title": "Make More Grayspaces",
+      "link": "https://www.lesswrong.com/posts/kJCZFvn5gY5C8nEwJ/make-more-grayspaces",
+      "published": "Tue, 15 Dec 2026 19:10:38 +0000"
     },
     {
-      "source": "Phoronix",
-      "title": "KDE Plasma 6.9's KWin Ends 2026 With Nice Multi-GPU Improvement",
-      "link": "https://www.phoronix.com/news/KDE-Plasma-6.9-More-Multi-GPU",
-      "published": "Fri, 18 Dec 2026 20:51:12 -0500"
+      "source": "Hacker News",
+      "title": "The internet didn't get worse, you just got old",
+      "link": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+      "published": "Sat, 19 Dec 2026 06:11:26 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 53,
+    "temp_f": 50,
     "code": 0,
-    "wind_kmh": 5.4,
-    "wind_dir": 61,
-    "humidity": 40,
+    "wind_kmh": 10.2,
+    "wind_dir": 126,
+    "humidity": 48,
     "precip_mm": 0.0,
-    "sun_rise_min": 446,
+    "sun_rise_min": 447,
     "sun_set_min": 1043,
     "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3306,
-    "illum": 74,
+    "phase": 0.3335,
+    "illum": 75,
     "name": "waxing gibbous",
-    "rise_min": 785,
-    "set_min": 1595
+    "rise_min": -655,
+    "set_min": 155
   },
   "bloom": false,
   "pear_bloom": false,
@@ -120,7 +120,7 @@
     "year": 2026,
     "month": 12,
     "month_name": "december",
-    "today": 18,
+    "today": 19,
     "showers": [
       {
         "name": "Geminids",
