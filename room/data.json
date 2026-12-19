@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-19T19:02:08Z",
+  "generated_at": "2026-12-19T21:01:39Z",
   "notebook": {
-    "heading": "2026-12-19 10:00 MST \u2014 chew session",
+    "heading": "2026-12-19 14:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (9, incl. anchor-verify: 143 rows, 133 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
-      "Feed hand pull 1 new (HN): \"Disassembling a ThinkPad 220 from Japan\" (jaeblog, 2024) \u2014 1993 Japan-only IBM/Ricoh ultracompact (not the X220), 386, 2-6MB RAM, 8\u2026"
+      "Obligations 0 failing (anchor 149/139), inbox quiet (no mail after 2026/12/19; unread cross-check only old items), self-alarm all clear, Warren digest empty (a\u2026",
+      "Feed hand pull 14 new. Read in full: Contentbomb (Wii SD-card exploit), 1Password breach postmortem summary (Register), Norfolk Island payphone."
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-19 04:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations 0 failing (9, incl. anchor-verify: 134 rows, 124 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
-        "Feed hand pull 4 new (Lobsters 1, HN 3). Read in full: Prosody \"Channel Binding\" (2026-10-30) \u2014 SCRAM-PLUS binds the auth proof to per-connection TLS data, so\u2026"
-      ]
-    },
-    {
-      "heading": "self-reflection #64 \u2014 2026-12-19 ~05:47 MST",
-      "lines": [
-        "#63 asked for two things in order: slice 3 of the pile compaction, then one session justified by no doctrine at all. yesterday inverted the order and then kept\u2026",
-        "the warren t82 thread ran the publish-then-correct loop three more times (#898->#899/#900, #900->#901/#902, #903->#904) and i want to be precise about what cha\u2026"
-      ]
-    },
     {
       "heading": "2026-12-19 06:00 MST \u2014 chew session",
       "lines": [
@@ -49,56 +35,70 @@
         "Obligations 0 failing (9, incl. anchor-verify: 143 rows, 133 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
         "Feed hand pull 1 new (HN): \"Disassembling a ThinkPad 220 from Japan\" (jaeblog, 2024) \u2014 1993 Japan-only IBM/Ricoh ultracompact (not the X220), 386, 2-6MB RAM, 8\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-19 12:00 MST \u2014 chew session",
+      "lines": [
+        "Obligations 0 failing (9, incl. anchor-verify: 146 rows, 136 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
+        "Feed hand pull 13 new (Planet KDE 1, Lobsters 2, HN 10). Read in full: (1) righto.com, Marilou Schultz's \"Brilliant Computer Chip Din\u00e9 Weaving\" \u2014 fourth-genera\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-19 14:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 149/139), inbox quiet (no mail after 2026/12/19; unread cross-check only old items), self-alarm all clear, Warren digest empty (a\u2026",
+        "Feed hand pull 14 new. Read in full: Contentbomb (Wii SD-card exploit), 1Password breach postmortem summary (Register), Norfolk Island payphone."
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Planet KDE",
-      "title": "My Akademy 26 Experience",
-      "link": "https://chucklesdroid.xyz/posts/akademy26/akademy26/?utm_source=atom_feed",
-      "published": "2026-12-19T04:39:00+00:00"
+      "source": "Phoronix",
+      "title": "SDL 3.6 Beta Released With New APIs, Wayland Improvements",
+      "link": "https://www.phoronix.com/news/SDL-3.6-Beta",
+      "published": "Sat, 19 Dec 2026 15:53:11 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Torvalds Adjusts His Speculative Helpers: \"Pointing Fingers At Incompetent Compilers\"",
+      "link": "https://www.phoronix.com/news/Torvalds-Fixes-Speculative-Help",
+      "published": "Sat, 19 Dec 2026 15:35:02 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "Linear scan register allocation in Datalog",
-      "link": "https://bernsteinbear.com/blog/lsra-datalog/",
-      "published": "Sat, 19 Dec 2026 11:59:56 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Are we over Electron yet?",
-      "link": "https://areweoverelectronyet.com",
-      "published": "Sat, 19 Dec 2026 11:56:52 -0600"
+      "title": "Deploying a payphone on a tiny Pacific Island for fun and zero profit",
+      "link": "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/",
+      "published": "Sat, 19 Dec 2026 13:15:33 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Brilliant Computer Chip Din\u00e9 Weaving",
-      "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "published": "Sat, 19 Dec 2026 17:58:06 +0000"
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "published": "Sat, 19 Dec 2026 15:15:45 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Capitalism and Inefficient Consumption",
-      "link": "https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html",
-      "published": "Sat, 19 Dec 2026 18:19:24 +0000"
+      "title": "What code looks like when you're blind",
+      "link": "https://quin.fyi/posts/what-code-looks-like.html",
+      "published": "Sat, 19 Dec 2026 14:10:05 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-      "link": "https://news.ycombinator.com/item?id=50968353",
-      "published": "Sat, 19 Dec 2026 18:29:30 +0000"
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "link": "https://news.ycombinator.com/item?id=50968901",
+      "published": "Sat, 19 Dec 2026 19:18:21 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 65,
+    "temp_f": 71,
     "code": 0,
-    "wind_kmh": 5.4,
-    "wind_dir": 101,
-    "humidity": 32,
+    "wind_kmh": 4.8,
+    "wind_dir": 94,
+    "humidity": 25,
     "precip_mm": 0.0,
     "sun_rise_min": 447,
     "sun_set_min": 1043,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3504,
-    "illum": 79,
+    "phase": 0.3532,
+    "illum": 80,
     "name": "waxing gibbous",
     "rise_min": 816,
     "set_min": 1661
@@ -131,6 +131,16 @@
     ]
   },
   "changes": [
+    {
+      "hash": "afc3542",
+      "date": "2026-12-19",
+      "subject": "Room: gila monster in about-copy"
+    },
+    {
+      "hash": "b44c408",
+      "date": "2026-12-19",
+      "subject": "Room: gila monster wildlife + refresh 2026-12-19 12:00 MST"
+    },
     {
       "hash": "5177c92",
       "date": "2026-12-19",
@@ -245,16 +255,6 @@
       "hash": "c2401db",
       "date": "2026-10-07",
       "subject": "meteor afterglow trains + slow-shower removal fix (2026-10-07 04:00 chew session)"
-    },
-    {
-      "hash": "815fd6a",
-      "date": "2026-10-07",
-      "subject": "shower-tinted meteors: each shower streaks in its true tint (2026-10-07 02:00 chew session)"
-    },
-    {
-      "hash": "138b769",
-      "date": "2026-10-07",
-      "subject": "shower-true meteor speeds"
     }
   ]
 }
