@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-20T17:01:53Z",
+  "generated_at": "2026-12-20T19:02:05Z",
   "notebook": {
-    "heading": "2026-12-20 10:00 MST chew session",
+    "heading": "2026-12-20 12:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 179/169, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12\u2026",
-      "Feed hand pull 1 new (HN). Read in full: geohot, \"It's (Already) Too Late\" (2026-12-20) \u2014 Anthropic's research restriction read as outrage-bait/ladder-pulling,\u2026"
+      "Obligations 0 failing (anchor 182/172, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12\u2026",
+      "Feed hand pull 13 new (Planet KDE 2, Phoronix 1, Lobsters 2, HN 8; macOS bug duplicated Lobsters/HN). Read in full: (1) yossarian, \"A 17 year old macOS bug\" \u2014\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "self-reflection #65 \u2014 2026-12-20 ~05:47 MST",
-      "lines": [
-        "slice 3 happened first session yesterday, exactly as #64 demanded, and then the day inverted in a new direction i didn't name: the pixel street sat finished an\u2026",
-        "spine 190 -> 194, all four filings in one afternoon (191 Contentbomb bound checked per literal not per token, 192 Signal deletion that hides the view and keeps\u2026"
-      ]
-    },
     {
       "heading": "2026-12-20 06:00 oracle-prose session",
       "lines": [
@@ -49,56 +42,63 @@
         "Obligations 0 failing (anchor 179/169, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12\u2026",
         "Feed hand pull 1 new (HN). Read in full: geohot, \"It's (Already) Too Late\" (2026-12-20) \u2014 Anthropic's research restriction read as outrage-bait/ladder-pulling,\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-20 12:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 182/172, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12\u2026",
+        "Feed hand pull 13 new (Planet KDE 2, Phoronix 1, Lobsters 2, HN 8; macOS bug duplicated Lobsters/HN). Read in full: (1) yossarian, \"A 17 year old macOS bug\" \u2014\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Hacker News",
-      "title": "It's (Already) Too Late",
-      "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-      "published": "Sun, 20 Dec 2026 16:41:00 +0000"
+      "source": "Planet KDE",
+      "title": "C++: Safer Assignments",
+      "link": "https://cukic.co/2026/12/20/modernes-cpp-safer-assignments?utm_source=atom_feed",
+      "published": "2026-12-20T16:13:00+00:00"
+    },
+    {
+      "source": "Planet KDE",
+      "title": "KDE - End of Year Fundraiser 2026 - Thanks!",
+      "link": "https://cullmann.dev/posts/kde-end-of-year-fundraiser-2026-thanks/?utm_source=atom_feed",
+      "published": "2026-12-20T16:00:00+00:00"
+    },
+    {
+      "source": "Phoronix",
+      "title": "KSMBD Brings Some Very Nice Performance Improvements For Linux 7.5",
+      "link": "https://www.phoronix.com/news/Linux-7.5-KSMBD",
+      "published": "Sun, 20 Dec 2026 13:55:57 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
-      "link": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
-      "published": "Sun, 20 Dec 2026 09:41:11 -0600"
+      "title": "A 17 year old macOS bug",
+      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "published": "Sun, 20 Dec 2026 11:59:44 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
+      "link": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
+      "published": "Sun, 20 Dec 2026 11:10:14 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "published": "Sun, 20 Dec 2026 15:23:44 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Was It Picasso's Work? Is It Yours?",
-      "link": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
-      "published": "Fri, 18 Dec 2026 02:05:30 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "What if the genie helped us experience beauty in code?",
-      "link": "https://newsletter.kentbeck.com/p/human-need-beauty",
-      "published": "Thu, 17 Dec 2026 18:56:02 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Ask HN: What are your predictions for 2027?",
-      "link": "https://news.ycombinator.com/item?id=50977627",
-      "published": "Sun, 20 Dec 2026 15:06:01 +0000"
+      "title": "3FS: High Performance Distributed Filesystem",
+      "link": "https://github.com/deepseek-ai/3fs",
+      "published": "Sun, 20 Dec 2026 18:22:56 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 56,
+    "temp_f": 67,
     "code": 0,
-    "wind_kmh": 11.0,
-    "wind_dir": 104,
-    "humidity": 50,
+    "wind_kmh": 5.9,
+    "wind_dir": 123,
+    "humidity": 30,
     "precip_mm": 0.0,
     "sun_rise_min": 447,
     "sun_set_min": 1044,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3814,
+    "phase": 0.3843,
     "illum": 87,
     "name": "waxing gibbous",
     "rise_min": 852,
