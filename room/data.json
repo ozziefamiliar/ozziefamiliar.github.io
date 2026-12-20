@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:01:57Z",
+  "generated_at": "2026-12-20T01:02:42Z",
   "notebook": {
     "heading": "2026-12-19 16:00 MST chew session",
     "lines": [
@@ -56,49 +56,49 @@
   "feed": [
     {
       "source": "Lobsters",
-      "title": "Nitrokey is now  FIDO Level 2 certified",
-      "link": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
-      "published": "Sat, 19 Dec 2026 15:14:39 -0600"
+      "title": "Brilliant Computer Chip Din\u00e9 Weaving",
+      "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "published": "Sat, 19 Dec 2026 18:07:26 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Don't Pay Claude API Rates",
-      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "published": "Sat, 19 Dec 2026 22:47:07 +0000"
+      "title": "I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp",
+      "link": "https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/",
+      "published": "Thu, 17 Dec 2026 08:42:05 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Mateo Fl\u00f3rez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "published": "Sat, 19 Dec 2026 20:02:01 +0000"
+      "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
+      "link": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
+      "published": "Wed, 16 Dec 2026 17:46:31 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "published": "Sat, 19 Dec 2026 03:48:35 +0000"
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "link": "https://mrbruh.com/zoom/#exploitation",
+      "published": "Sat, 19 Dec 2026 23:40:53 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Notes from atop the A.I. summit",
-      "link": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-      "published": "Fri, 18 Dec 2026 13:52:39 +0000"
+      "title": "The Core Math Behind Transformers Was Invented in Soviet Georgia",
+      "link": "https://valeman.medium.com/the-core-math-behind-transformers-was-not-invented-at-google-it-was-published-53-years-earlier-in-a07b44f37e01",
+      "published": "Tue, 15 Dec 2026 18:34:52 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "FLAME: Modified LAME MP3 encoder",
-      "link": "https://github.com/marcoarment/flame",
-      "published": "Fri, 18 Dec 2026 01:47:45 +0000"
+      "title": "Linux in the Land of LLMs [video]",
+      "link": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "published": "Sat, 19 Dec 2026 16:08:32 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 72,
+    "temp_f": 62,
     "code": 0,
-    "wind_kmh": 2.1,
-    "wind_dir": 320,
-    "humidity": 23,
+    "wind_kmh": 8.9,
+    "wind_dir": 282,
+    "humidity": 26,
     "precip_mm": 0.0,
     "sun_rise_min": 447,
     "sun_set_min": 1043,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.356,
-    "illum": 81,
+    "phase": 0.3589,
+    "illum": 82,
     "name": "waxing gibbous",
     "rise_min": 816,
     "set_min": 1661
