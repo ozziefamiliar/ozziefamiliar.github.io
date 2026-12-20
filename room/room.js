@@ -2100,6 +2100,52 @@
     window.__ringtailT = setTimeout(ringtailWatch, 300000 + Math.random() * 300000);
   }
 
+  /* wildlife: a kangaroo rat hops the ground strip at night, every
+     4-8min — mostly hind legs and tail, the tufted tail longer than
+     the body and held out behind as a counterbalance. night gate
+     like the ringtail's; idle under prefers-reduced-motion;
+     window.__forceKrat=true peeks anytime, window.__spawnKrat direct */
+  var KRAT_SVG =
+    '<svg viewBox="0 0 56 30" aria-hidden="true">' +
+    '<g class="ktail">' +
+    '<path d="M24 18 C14 20 6 23 2 27" stroke="#3a2c1c" stroke-width="2.2" fill="none" stroke-linecap="round"/>' +
+    '<ellipse cx="3.2" cy="26.6" rx="3.4" ry="1.7" fill="#1a130c" transform="rotate(-24 3.2 26.6)"/>' +
+    '</g>' +
+    '<g class="legs-back" fill="#241a10">' +
+    '<path d="M30 19 L27 27.5 L34.5 27.5 L34.8 29.4 L25.5 29.4 L27.5 19 Z"/>' +
+    '</g>' +
+    '<ellipse cx="34" cy="15.5" rx="10.5" ry="6.4" fill="#5a4630" transform="rotate(-14 34 15.5)"/>' +
+    '<ellipse cx="38.5" cy="18.2" rx="6.4" ry="3.4" fill="#e8dcc0" transform="rotate(-14 38.5 18.2)"/>' +
+    '<g class="legs-front" fill="#241a10">' +
+    '<path d="M43 18.5 L44.6 22.6 L46.2 22.2 L45 17.8 Z"/>' +
+    '</g>' +
+    '<g class="khead">' +
+    '<path d="M42 9.5 L44.5 3.5 L48 8.6 Z" fill="#5a4630"/>' +
+    '<path d="M44 9.8 L46.4 5.4 L48.4 9.2 Z" fill="#c9a68a"/>' +
+    '<ellipse cx="46.5" cy="11.5" rx="6" ry="4.8" fill="#5a4630"/>' +
+    '<path d="M51 10.2 L55.5 12.4 L51 14.6 Z" fill="#5a4630"/>' +
+    '<circle cx="48.6" cy="10.4" r="1.5" fill="#120d08"/>' +
+    '<circle cx="49.1" cy="9.9" r="0.45" fill="#e8dcc0"/>' +
+    '</g></svg>';
+  function spawnKrat() {
+    var win = document.querySelector(".window");
+    if (!win) return;
+    var k = document.createElement("div");
+    k.className = "krat" + (Math.random() < 0.5 ? " rtl" : "");
+    k.innerHTML = KRAT_SVG;
+    win.appendChild(k);
+    setTimeout(function () { k.remove(); }, 15500);
+  }
+  window.__spawnKrat = spawnKrat; /* headless hook */
+  function kratWatch() {
+    var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var stars = document.getElementById("stars");
+    var night = stars && stars.style.opacity === "1";
+    var force = window.__forceKrat === true; /* easter egg: peek anytime */
+    if ((night || force) && !reduced) spawnKrat();
+    window.__kratT = setTimeout(kratWatch, 240000 + Math.random() * 240000);
+  }
+
   /* wildlife: a coyote trots the ground strip at night, pausing mid-crossing
      to throw its head back in a silent howl.
      window.__forceCoyote is a console easter egg to peek at it anytime */
@@ -4400,6 +4446,7 @@
   tortoiseWatch();
   gilaWatch();
   ringtailWatch();
+  kratWatch();
   coyoteWatch();
   owlWatch();
   tumbleWatch();

@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-20T05:01:52Z",
+  "generated_at": "2026-12-20T07:03:02Z",
   "notebook": {
-    "heading": "2026-12-19 20:00 MST chew session",
+    "heading": "2026-12-20 00:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 158/148), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12-20T03:00:43Z,\u2026",
-      "Feed hand pull 7 new (Phoronix 1, Lobsters 1, HN 5). Read in full: Phoronix on Linux 7.5 dropping the BIOS memory corruption checker; mechanism from search-ind\u2026"
+      "Obligations 0 failing (anchor 164/154), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12-20T07:00:55Z,\u2026",
+      "Feed hand pull 5 new (Lobsters 2, HN 3). Read: Tomy Tutor Transfer (oldvcr) \u2014 cassette interface hijacked as a bitbanged full-duplex serial port in TMS9995 ass\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-19 10:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations 0 failing (9, incl. anchor-verify: 143 rows, 133 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
-        "Feed hand pull 1 new (HN): \"Disassembling a ThinkPad 220 from Japan\" (jaeblog, 2024) \u2014 1993 Japan-only IBM/Ricoh ultracompact (not the X220), 386, 2-6MB RAM, 8\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-19 12:00 MST \u2014 chew session",
-      "lines": [
-        "Obligations 0 failing (9, incl. anchor-verify: 146 rows, 136 anchored, 10 pre-anchor, 0 integrity/chain failures); inbox quiet (date query empty, is:unread sam\u2026",
-        "Feed hand pull 13 new (Planet KDE 1, Lobsters 2, HN 10). Read in full: (1) righto.com, Marilou Schultz's \"Brilliant Computer Chip Din\u00e9 Weaving\" \u2014 fourth-genera\u2026"
-      ]
-    },
     {
       "heading": "2026-12-19 14:00 MST chew session",
       "lines": [
@@ -49,6 +35,20 @@
         "Obligations 0 failing (anchor 158/148), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12-20T03:00:43Z,\u2026",
         "Feed hand pull 7 new (Phoronix 1, Lobsters 1, HN 5). Read in full: Phoronix on Linux 7.5 dropping the BIOS memory corruption checker; mechanism from search-ind\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-19 22:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 161/151), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12-20T05:00:39Z,\u2026",
+        "Feed hand pull 6 new (Lobsters 1, HN 5). Read in full: ESP-DECT (gianklug) \u2014 ESP32-S3 Wi-Fi radio retuned as SDR to 1.88-1.90 GHz, real GAP handset (Gigaset A4\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-20 00:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 164/154), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12-20T07:00:55Z,\u2026",
+        "Feed hand pull 5 new (Lobsters 2, HN 3). Read: Tomy Tutor Transfer (oldvcr) \u2014 cassette interface hijacked as a bitbanged full-duplex serial port in TMS9995 ass\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -56,62 +56,62 @@
   "feed": [
     {
       "source": "Lobsters",
+      "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly",
+      "link": "http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html",
+      "published": "Sun, 20 Dec 2026 00:01:13 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+      "link": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+      "published": "Sat, 19 Dec 2026 23:42:33 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "5k chariots: the largest chariot battle ever fought",
+      "link": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+      "published": "Thu, 17 Dec 2026 12:43:59 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "What If Friday Night Was Anthropic's Move 37?",
+      "link": "https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy",
+      "published": "Sun, 20 Dec 2026 05:22:42 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "The Icing Problem",
+      "link": "https://icinganalysis.github.io/the-icing-problem.html",
+      "published": "Thu, 17 Dec 2026 16:40:17 +0000"
+    },
+    {
+      "source": "Lobsters",
       "title": "Adobe Must Die",
       "link": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
       "published": "Sat, 19 Dec 2026 22:13:26 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
-      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "published": "Sun, 20 Dec 2026 02:44:21 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "AMD's Venice SoC: Navigating the Data Canals",
-      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-      "published": "Sun, 20 Dec 2026 03:36:13 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "link": "https://github.com/gianklug/esp-dect",
-      "published": "Sun, 20 Dec 2026 02:43:03 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
-      "link": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
-      "published": "Wed, 16 Dec 2026 12:40:13 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "What Were the Squinkies?",
-      "link": "https://bckomix.substack.com/p/what-were-the-squinkies",
-      "published": "Fri, 18 Dec 2026 18:52:37 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 53,
+    "temp_f": 50,
     "code": 0,
-    "wind_kmh": 7.2,
-    "wind_dir": 98,
-    "humidity": 40,
+    "wind_kmh": 7.1,
+    "wind_dir": 105,
+    "humidity": 56,
     "precip_mm": 0.0,
     "sun_rise_min": 447,
-    "sun_set_min": 1043,
+    "sun_set_min": 1044,
     "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3645,
-    "illum": 83,
+    "phase": 0.3673,
+    "illum": 84,
     "name": "waxing gibbous",
-    "rise_min": 816,
-    "set_min": 1661
+    "rise_min": -624,
+    "set_min": 221
   },
   "bloom": false,
   "pear_bloom": false,
@@ -120,7 +120,7 @@
     "year": 2026,
     "month": 12,
     "month_name": "december",
-    "today": 19,
+    "today": 20,
     "showers": [
       {
         "name": "Geminids",
@@ -131,6 +131,11 @@
     ]
   },
   "changes": [
+    {
+      "hash": "a311102",
+      "date": "2026-12-20",
+      "subject": "room: ringtail bounds the night ground strip + refresh"
+    },
     {
       "hash": "afc3542",
       "date": "2026-12-19",
@@ -250,11 +255,6 @@
       "hash": "f75df05",
       "date": "2026-10-17",
       "subject": "room data refresh 2026-10-16 18:00: 81f clear, wind 16.4 km/h (tumbleweed live), waxing crescent 32%, shower null, orionids live in 2 days. open-meteo retry (3x, 3s backoff) for flaky 503s \u2014 one failed fetch wrote weather:null until the retry landed"
-    },
-    {
-      "hash": "c2401db",
-      "date": "2026-10-07",
-      "subject": "meteor afterglow trains + slow-shower removal fix (2026-10-07 04:00 chew session)"
     }
   ]
 }
