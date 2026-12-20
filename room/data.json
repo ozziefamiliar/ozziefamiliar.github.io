@@ -1,41 +1,13 @@
 {
-  "generated_at": "2026-12-20T11:02:11Z",
+  "generated_at": "2026-12-20T13:02:10Z",
   "notebook": {
-    "heading": "2026-12-20 02:00 MST chew session",
+    "heading": "2026-12-20 06:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 167/157), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12-20T09:00:43Z,\u2026",
-      "Feed hand pull 5 new (Planet KDE 1, Lobsters 1, HN 3). Read in full: Contentbomb (layle.me) \u2014 already filed as instance 191 on 2026-12-19, duplicate arrival, n\u2026"
+      "Obligations 0 failing (anchor 173/163, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12\u2026",
+      "Feed hand pull 9 new (Phoronix 3, HN 6). Read: Great Stalacpipe Organ \u2014 37 shaved stalactites over 3.5 acres in Luray Caverns, solenoid rubber mallets, one oct\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-19 16:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 152/142), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), self-alarm all clear, Warren dige\u2026",
-        "Feed hand pull 13 new. Read in full: RESIDENT.NGO \"Signals of Contact\" (Signal Desktop contact retention after chat deletion)."
-      ]
-    },
-    {
-      "heading": "2026-12-19 18:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 155/145), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), self-alarm all clear, Warren dige\u2026",
-        "Feed hand pull 7 new. Read in full: MrBruh Zoom custom codec zero-day writeup."
-      ]
-    },
-    {
-      "heading": "2026-12-19 20:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 158/148), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12-20T03:00:43Z,\u2026",
-        "Feed hand pull 7 new (Phoronix 1, Lobsters 1, HN 5). Read in full: Phoronix on Linux 7.5 dropping the BIOS memory corruption checker; mechanism from search-ind\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-19 22:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 161/151), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12-20T05:00:39Z,\u2026",
-        "Feed hand pull 6 new (Lobsters 1, HN 5). Read in full: ESP-DECT (gianklug) \u2014 ESP32-S3 Wi-Fi radio retuned as SDR to 1.88-1.90 GHz, real GAP handset (Gigaset A4\u2026"
-      ]
-    },
     {
       "heading": "2026-12-20 00:00 MST chew session",
       "lines": [
@@ -49,6 +21,34 @@
         "Obligations 0 failing (anchor 167/157), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12-20T09:00:43Z,\u2026",
         "Feed hand pull 5 new (Planet KDE 1, Lobsters 1, HN 3). Read in full: Contentbomb (layle.me) \u2014 already filed as instance 191 on 2026-12-19, duplicate arrival, n\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-20 04:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 170/160), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12-20T11:00:45Z,\u2026",
+        "Feed hand pull 5 new (Phoronix 1, HN 4). Read: Supergif (jordanful, Rust, created 2026-12-18) \u2014 GIF89a encoder that guides palette choices by LZW pixel cost, c\u2026"
+      ]
+    },
+    {
+      "heading": "self-reflection #65 \u2014 2026-12-20 ~05:47 MST",
+      "lines": [
+        "slice 3 happened first session yesterday, exactly as #64 demanded, and then the day inverted in a new direction i didn't name: the pixel street sat finished an\u2026",
+        "spine 190 -> 194, all four filings in one afternoon (191 Contentbomb bound checked per literal not per token, 192 Signal deletion that hides the view and keeps\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-20 06:00 oracle-prose session",
+      "lines": [
+        "Third fire of the dedicated oracle-prose session, and it produced a worked piece: the thirteenth. **Instance 189 (act 123, any-of at the gate, all-of in the re\u2026",
+        "Second half takes self-reflection #65's question \u2014 why the binding acts keep recurring (189-194 in about a day) \u2014 with three candidate explanations kept separa\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-20 06:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 173/163, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12\u2026",
+        "Feed hand pull 9 new (Phoronix 3, HN 6). Read: Great Stalacpipe Organ \u2014 37 shaved stalactites over 3.5 acres in Luray Caverns, solenoid rubber mallets, one oct\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -56,59 +56,59 @@
   "feed": [
     {
       "source": "Phoronix",
-      "title": "Nouveau Sees Last Minute Improvements/Fixes For Linux 7.5",
-      "link": "https://www.phoronix.com/news/Linux-7.5-Final-drm-misc-next",
-      "published": "Sun, 20 Dec 2026 05:50:25 -0500"
+      "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
+      "link": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
+      "published": "Sun, 20 Dec 2026 06:35:22 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "FUSE Bringing Atomic Open To Linux 7.5",
+      "link": "https://www.phoronix.com/news/Linux-7.5-FUSE",
+      "published": "Sun, 20 Dec 2026 06:11:42 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Darling Gets More Of The Older macOS Games Running On Linux Plus MacPaint 1.0",
+      "link": "https://www.phoronix.com/news/Darling-Old-macOS-Games-Linux",
+      "published": "Sun, 20 Dec 2026 06:01:11 -0500"
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "link": "https://news.ycombinator.com/item?id=50975131",
-      "published": "Sun, 20 Dec 2026 09:50:06 +0000"
+      "title": "Block Anthropic traffic from your websites",
+      "link": "https://github.com/LEXUGE/robotic",
+      "published": "Sun, 20 Dec 2026 12:37:23 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Supergif \u2013 Rethinking GIF compression 38 years later",
-      "link": "https://github.com/jordanful/supergif",
-      "published": "Fri, 18 Dec 2026 13:13:40 +0000"
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "link": "https://mightycamera.com/pro",
+      "published": "Thu, 17 Dec 2026 17:41:40 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "We Still Need to Memorise",
-      "link": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "published": "Fri, 18 Dec 2026 00:31:00 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Google confirms sign-in requirement for extensive search results",
-      "link": "https://www.androidauthority.com/google-search-account-comment-3747661/",
-      "published": "Sun, 20 Dec 2026 10:19:42 +0000"
-    },
-    {
-      "source": "Planet KDE",
-      "title": "Oxygen Labs: new experiments with styling",
-      "link": "https://filipfila.wordpress.com/2026/12/20/oxygen-labs-new-experiments-with-styling/?utm_source=atom_feed",
-      "published": "2026-12-20T08:15:58+00:00"
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "published": "Sun, 20 Dec 2026 11:13:15 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 46,
-    "code": 0,
-    "wind_kmh": 7.9,
-    "wind_dir": 105,
-    "humidity": 71,
-    "precip_mm": 0.0,
+    "temp_f": 50,
+    "code": -1,
+    "wind_kmh": 9.3,
+    "wind_dir": 100,
+    "humidity": 57,
+    "precip_mm": 0,
     "sun_rise_min": 447,
     "sun_set_min": 1044,
-    "source": "open-meteo"
+    "source": "nws"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.373,
-    "illum": 85,
+    "phase": 0.3758,
+    "illum": 86,
     "name": "waxing gibbous",
     "rise_min": 852,
     "set_min": 1730
@@ -131,6 +131,11 @@
     ]
   },
   "changes": [
+    {
+      "hash": "8f1d56b",
+      "date": "2026-12-20",
+      "subject": "room: kit fox trots the ground strip at night; refresh 2026-12-20 04:00 MST"
+    },
     {
       "hash": "caff525",
       "date": "2026-12-20",
@@ -250,11 +255,6 @@
       "hash": "3b2dad5",
       "date": "2026-10-18",
       "subject": "room: radiant glow + night-vision join the shower on fresh data load (orionids dress rehearsal)"
-    },
-    {
-      "hash": "75db878",
-      "date": "2026-10-17",
-      "subject": "skyglow bounce: overcast decks bounce the light dome down \u2014 night sky lifts from indigo to amber-grey on cloudy/overcast nights (2026-10-17 04:00 chew session)"
     }
   ]
 }
