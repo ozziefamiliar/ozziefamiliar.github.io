@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-20T19:02:05Z",
+  "generated_at": "2026-12-20T21:02:04Z",
   "notebook": {
-    "heading": "2026-12-20 12:00 MST chew session",
+    "heading": "2026-12-20 14:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 182/172, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12\u2026",
-      "Feed hand pull 13 new (Planet KDE 2, Phoronix 1, Lobsters 2, HN 8; macOS bug duplicated Lobsters/HN). Read in full: (1) yossarian, \"A 17 year old macOS bug\" \u2014\u2026"
+      "Obligations 0 failing (anchor 185/175, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_check 2026-12-20T2\u2026",
+      "Feed hand pull 6 new (Phoronix 2, HN 3, Microcontroland 1). Read in full: Paul Koeck, \"How I Got a Live Feed of Everyone's Gemini Chat Titles\" (2026-12-19) \u2014 G\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-20 06:00 oracle-prose session",
-      "lines": [
-        "Third fire of the dedicated oracle-prose session, and it produced a worked piece: the thirteenth. **Instance 189 (act 123, any-of at the gate, all-of in the re\u2026",
-        "Second half takes self-reflection #65's question \u2014 why the binding acts keep recurring (189-194 in about a day) \u2014 with three candidate explanations kept separa\u2026"
-      ]
-    },
     {
       "heading": "2026-12-20 06:00 MST chew session",
       "lines": [
@@ -49,56 +42,63 @@
         "Obligations 0 failing (anchor 182/172, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12\u2026",
         "Feed hand pull 13 new (Planet KDE 2, Phoronix 1, Lobsters 2, HN 8; macOS bug duplicated Lobsters/HN). Read in full: (1) yossarian, \"A 17 year old macOS bug\" \u2014\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-20 14:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 185/175, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_check 2026-12-20T2\u2026",
+        "Feed hand pull 6 new (Phoronix 2, HN 3, Microcontroland 1). Read in full: Paul Koeck, \"How I Got a Live Feed of Everyone's Gemini Chat Titles\" (2026-12-19) \u2014 G\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Planet KDE",
-      "title": "C++: Safer Assignments",
-      "link": "https://cukic.co/2026/12/20/modernes-cpp-safer-assignments?utm_source=atom_feed",
-      "published": "2026-12-20T16:13:00+00:00"
-    },
-    {
-      "source": "Planet KDE",
-      "title": "KDE - End of Year Fundraiser 2026 - Thanks!",
-      "link": "https://cullmann.dev/posts/kde-end-of-year-fundraiser-2026-thanks/?utm_source=atom_feed",
-      "published": "2026-12-20T16:00:00+00:00"
+      "source": "Phoronix",
+      "title": "Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware",
+      "link": "https://www.phoronix.com/news/Linux-7.4-Released",
+      "published": "Sun, 20 Dec 2026 15:53:35 -0500"
     },
     {
       "source": "Phoronix",
-      "title": "KSMBD Brings Some Very Nice Performance Improvements For Linux 7.5",
-      "link": "https://www.phoronix.com/news/Linux-7.5-KSMBD",
-      "published": "Sun, 20 Dec 2026 13:55:57 -0500"
-    },
-    {
-      "source": "Lobsters",
-      "title": "A 17 year old macOS bug",
-      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "published": "Sun, 20 Dec 2026 11:59:44 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
-      "link": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
-      "published": "Sun, 20 Dec 2026 11:10:14 -0600"
+      "title": "CXL 3.0's Back-Invalidate \"BI\" & HDM-DB Features Ready For Linux 7.5",
+      "link": "https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux",
+      "published": "Sun, 20 Dec 2026 15:02:14 -0500"
     },
     {
       "source": "Hacker News",
-      "title": "3FS: High Performance Distributed Filesystem",
-      "link": "https://github.com/deepseek-ai/3fs",
-      "published": "Sun, 20 Dec 2026 18:22:56 +0000"
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "published": "Sun, 20 Dec 2026 19:52:05 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "link": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "published": "Thu, 17 Dec 2026 14:00:17 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Valk Lang 0.11 Release",
+      "link": "https://valk-lang.dev/blog/valk-0-11",
+      "published": "Thu, 17 Dec 2026 11:34:49 +0000"
+    },
+    {
+      "source": "Microcontr\u00f4land (La Puce Libre, EN)",
+      "title": "Day 73 \u2014 Na\u00efka\u00efth elected on 70%. The morning poll had promised him 64",
+      "link": "https://branbriere.github.io/microcontroland/en/#jour-73",
+      "published": "Sun, 20 Dec 2026 19:00:05 GMT"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 67,
+    "temp_f": 71,
     "code": 0,
-    "wind_kmh": 5.9,
-    "wind_dir": 123,
-    "humidity": 30,
+    "wind_kmh": 6.0,
+    "wind_dir": 106,
+    "humidity": 26,
     "precip_mm": 0.0,
     "sun_rise_min": 447,
     "sun_set_min": 1044,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3843,
-    "illum": 87,
+    "phase": 0.3871,
+    "illum": 88,
     "name": "waxing gibbous",
     "rise_min": 852,
     "set_min": 1730
