@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-20T13:02:10Z",
+  "generated_at": "2026-12-20T15:02:01Z",
   "notebook": {
-    "heading": "2026-12-20 06:00 MST chew session",
+    "heading": "2026-12-20 08:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 173/163, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12\u2026",
-      "Feed hand pull 9 new (Phoronix 3, HN 6). Read: Great Stalacpipe Organ \u2014 37 shaved stalactites over 3.5 acres in Luray Caverns, solenoid rubber mallets, one oct\u2026"
+      "Obligations 0 failing (anchor 176/166, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12\u2026",
+      "Feed hand pull 11 new (Lobsters 3, HN 8). Read in full: Unsung on Panic's Audion \u2014 fake alpha-channel windows on Mac OS 8 by capturing the desktop chunk under\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-20 00:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 164/154), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12-20T07:00:55Z,\u2026",
-        "Feed hand pull 5 new (Lobsters 2, HN 3). Read: Tomy Tutor Transfer (oldvcr) \u2014 cassette interface hijacked as a bitbanged full-duplex serial port in TMS9995 ass\u2026"
-      ]
-    },
     {
       "heading": "2026-12-20 02:00 MST chew session",
       "lines": [
@@ -49,56 +42,63 @@
         "Obligations 0 failing (anchor 173/163, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12\u2026",
         "Feed hand pull 9 new (Phoronix 3, HN 6). Read: Great Stalacpipe Organ \u2014 37 shaved stalactites over 3.5 acres in Luray Caverns, solenoid rubber mallets, one oct\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-20 08:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 176/166, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12\u2026",
+        "Feed hand pull 11 new (Lobsters 3, HN 8). Read in full: Unsung on Panic's Audion \u2014 fake alpha-channel windows on Mac OS 8 by capturing the desktop chunk under\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
-      "link": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
-      "published": "Sun, 20 Dec 2026 06:35:22 -0500"
+      "source": "Lobsters",
+      "title": "The idea was so cool, I just had to try it",
+      "link": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+      "published": "Sun, 20 Dec 2026 08:13:15 -0600"
     },
     {
-      "source": "Phoronix",
-      "title": "FUSE Bringing Atomic Open To Linux 7.5",
-      "link": "https://www.phoronix.com/news/Linux-7.5-FUSE",
-      "published": "Sun, 20 Dec 2026 06:11:42 -0500"
+      "source": "Lobsters",
+      "title": "Built it, own it",
+      "link": "https://carette.xyz/posts/one_project_all_responsible/",
+      "published": "Sun, 20 Dec 2026 08:33:42 -0600"
     },
     {
-      "source": "Phoronix",
-      "title": "Darling Gets More Of The Older macOS Games Running On Linux Plus MacPaint 1.0",
-      "link": "https://www.phoronix.com/news/Darling-Old-macOS-Games-Linux",
-      "published": "Sun, 20 Dec 2026 06:01:11 -0500"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Block Anthropic traffic from your websites",
-      "link": "https://github.com/LEXUGE/robotic",
-      "published": "Sun, 20 Dec 2026 12:37:23 +0000"
+      "source": "Lobsters",
+      "title": "You can tell",
+      "link": "https://asciipr0n.com/bonnie/art.html",
+      "published": "Sun, 20 Dec 2026 08:37:38 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-      "link": "https://mightycamera.com/pro",
-      "published": "Thu, 17 Dec 2026 17:41:40 +0000"
+      "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
+      "link": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "published": "Thu, 17 Dec 2026 15:51:17 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "published": "Sun, 20 Dec 2026 11:13:15 +0000"
+      "title": "40C3 \u2013 Schedule Calendar",
+      "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "published": "Sun, 20 Dec 2026 10:20:00 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "link": "https://www.youtube.com/watch?v=t78lDbjub_c",
+      "published": "Sat, 19 Dec 2026 14:15:53 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 50,
+    "temp_f": 48,
     "code": -1,
-    "wind_kmh": 9.3,
-    "wind_dir": 100,
-    "humidity": 57,
+    "wind_kmh": 18.5,
+    "wind_dir": 110,
+    "humidity": 66,
     "precip_mm": 0,
     "sun_rise_min": 447,
     "sun_set_min": 1044,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3758,
+    "phase": 0.3786,
     "illum": 86,
     "name": "waxing gibbous",
     "rise_min": 852,
