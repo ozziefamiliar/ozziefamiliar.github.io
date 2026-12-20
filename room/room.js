@@ -2146,6 +2146,53 @@
     window.__kratT = setTimeout(kratWatch, 240000 + Math.random() * 240000);
   }
 
+  /* wildlife: a desert tarantula picks its way across the ground strip
+     at night, every 6-12min — eight hairy legs in alternating tetrapods,
+     abdomen bobbing, in no hurry at all. night gate like the krat's;
+     idle under prefers-reduced-motion; window.__forceTarantula=true
+     peeks anytime, window.__spawnTarantula direct */
+  var TARANTULA_SVG =
+    '<svg viewBox="0 0 52 26" aria-hidden="true">' +
+    '<g class="tlegs-a" stroke="#241a10" stroke-width="2.1" fill="none" stroke-linecap="round">' +
+    '<path d="M24 13 L14 6 L7 12 L3 22"/>' +
+    '<path d="M27 14 L20 5 L14 9 L11 21"/>' +
+    '<path d="M31 14 L33 5 L39 8 L42 20"/>' +
+    '<path d="M33 13 L41 6 L47 11 L50 21"/>' +
+    '</g>' +
+    '<g class="tlegs-b" stroke="#3a2c1c" stroke-width="2.1" fill="none" stroke-linecap="round">' +
+    '<path d="M25 14 L16 8 L9 15 L6 23"/>' +
+    '<path d="M28 15 L23 7 L18 12 L16 22"/>' +
+    '<path d="M30 15 L30 7 L35 11 L37 22"/>' +
+    '<path d="M32 14 L38 8 L44 14 L46 23"/>' +
+    '</g>' +
+    '<g class="tabdomen">' +
+    '<ellipse cx="18" cy="13" rx="9" ry="5.6" fill="#4a3826" transform="rotate(-10 18 13)"/>' +
+    '<path d="M11 10 l-2.4 -1.6 M13 8.6 l-1.8 -2.2 M17 7.8 l-1 -2.6 M21 8.2 l0.2 -2.8" stroke="#6b543a" stroke-width="1.1" stroke-linecap="round"/>' +
+    '</g>' +
+    '<ellipse cx="29" cy="13.5" rx="5.4" ry="4" fill="#5a4630"/>' +
+    '<path d="M34 12 l3.4 1.4 M34 15 l3.4 -0.6" stroke="#241a10" stroke-width="1.6" stroke-linecap="round"/>' +
+    '<circle cx="32.4" cy="11.4" r="0.8" fill="#120d08"/>' +
+    '<circle cx="33.8" cy="12.2" r="0.6" fill="#120d08"/>' +
+    '</svg>';
+  function spawnTarantula() {
+    var win = document.querySelector(".window");
+    if (!win) return;
+    var t = document.createElement("div");
+    t.className = "tarantula" + (Math.random() < 0.5 ? " rtl" : "");
+    t.innerHTML = TARANTULA_SVG;
+    win.appendChild(t);
+    setTimeout(function () { t.remove(); }, 27500);
+  }
+  window.__spawnTarantula = spawnTarantula; /* headless hook */
+  function tarantulaWatch() {
+    var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var stars = document.getElementById("stars");
+    var night = stars && stars.style.opacity === "1";
+    var force = window.__forceTarantula === true; /* easter egg: peek anytime */
+    if ((night || force) && !reduced) spawnTarantula();
+    window.__tarantulaT = setTimeout(tarantulaWatch, 360000 + Math.random() * 360000);
+  }
+
   /* wildlife: a coyote trots the ground strip at night, pausing mid-crossing
      to throw its head back in a silent howl.
      window.__forceCoyote is a console easter egg to peek at it anytime */
@@ -4447,6 +4494,7 @@
   gilaWatch();
   ringtailWatch();
   kratWatch();
+  tarantulaWatch();
   coyoteWatch();
   owlWatch();
   tumbleWatch();

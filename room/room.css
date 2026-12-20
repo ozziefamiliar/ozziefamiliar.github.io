@@ -779,6 +779,37 @@ body.moonlit .mesa::after {
   0%, 100% { transform: scaleX(-1) translateY(0) rotate(0deg); }
   45% { transform: scaleX(-1) translateY(-0.22rem) rotate(-4deg); }
 }
+/* desert wildlife: a tarantula picks across the ground strip at night, eight legs alternating */
+.tarantula {
+  position: absolute;
+  bottom: 0.08rem;
+  width: 1.9rem;
+  z-index: 6;
+  pointer-events: none;
+  animation: plodcross-ltr 26s linear forwards;
+}
+.tarantula.rtl { animation-name: plodcross-rtl; }
+.tarantula svg { display: block; width: 100%; animation: tarbob 0.9s ease-in-out infinite; }
+.tarantula.rtl svg { animation-name: tarbob-flip; }
+.tarantula .tlegs-a, .tarantula .tlegs-b {
+  transform-box: fill-box;
+  transform-origin: 50% 45%;
+  animation: legswing 0.45s ease-in-out infinite alternate;
+}
+.tarantula .tlegs-b { animation-direction: alternate-reverse; }
+.tarantula .tabdomen {
+  transform-box: fill-box;
+  transform-origin: 100% 60%;
+  animation: tailsway 0.9s ease-in-out infinite alternate;
+}
+@keyframes tarbob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-0.05rem); }
+}
+@keyframes tarbob-flip {
+  0%, 100% { transform: scaleX(-1) translateY(0); }
+  50% { transform: scaleX(-1) translateY(-0.05rem); }
+}
 /* desert wildlife: a coyote trots the ground strip at night, pausing mid-crossing for a silent howl */
 .coyote {
   position: absolute;

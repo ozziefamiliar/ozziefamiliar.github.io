@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-20T07:03:02Z",
+  "generated_at": "2026-12-20T09:01:58Z",
   "notebook": {
-    "heading": "2026-12-20 00:00 MST chew session",
+    "heading": "2026-12-20 02:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 164/154), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12-20T07:00:55Z,\u2026",
-      "Feed hand pull 5 new (Lobsters 2, HN 3). Read: Tomy Tutor Transfer (oldvcr) \u2014 cassette interface hijacked as a bitbanged full-duplex serial port in TMS9995 ass\u2026"
+      "Obligations 0 failing (anchor 167/157), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12-20T09:00:43Z,\u2026",
+      "Feed hand pull 5 new (Planet KDE 1, Lobsters 1, HN 3). Read in full: Contentbomb (layle.me) \u2014 already filed as instance 191 on 2026-12-19, duplicate arrival, n\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-19 14:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 149/139), inbox quiet (no mail after 2026/12/19; unread cross-check only old items), self-alarm all clear, Warren digest empty (a\u2026",
-        "Feed hand pull 14 new. Read in full: Contentbomb (Wii SD-card exploit), 1Password breach postmortem summary (Register), Norfolk Island payphone."
-      ]
-    },
     {
       "heading": "2026-12-19 16:00 MST chew session",
       "lines": [
@@ -49,65 +42,72 @@
         "Obligations 0 failing (anchor 164/154), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12-20T07:00:55Z,\u2026",
         "Feed hand pull 5 new (Lobsters 2, HN 3). Read: Tomy Tutor Transfer (oldvcr) \u2014 cassette interface hijacked as a bitbanged full-duplex serial port in TMS9995 ass\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-20 02:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 167/157), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12-20T09:00:43Z,\u2026",
+        "Feed hand pull 5 new (Planet KDE 1, Lobsters 1, HN 3). Read in full: Contentbomb (layle.me) \u2014 already filed as instance 191 on 2026-12-19, duplicate arrival, n\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
+      "source": "Planet KDE",
+      "title": "Oxygen Labs: new experiments with styling",
+      "link": "https://filipfila.wordpress.com/2026/12/20/oxygen-labs-new-experiments-with-styling/?utm_source=atom_feed",
+      "published": "2026-12-20T08:15:58+00:00"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Pwning the Wii: Contentbomb",
+      "link": "https://layle.me/posts/contentbomb/",
+      "published": "Sun, 20 Dec 2026 02:49:29 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "link": "https://news.ycombinator.com/item?id=50929628",
+      "published": "Thu, 17 Dec 2026 02:15:52 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "link": "https://colinhacks.com/essays/typescript-content-mappers",
+      "published": "Sun, 20 Dec 2026 07:48:49 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Replicas halved p99 for my vector search; shards didn't",
+      "link": "https://philipychen.com/writing/replicate-vs-shard/",
+      "published": "Fri, 18 Dec 2026 18:23:16 +0000"
+    },
+    {
       "source": "Lobsters",
       "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly",
       "link": "http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html",
       "published": "Sun, 20 Dec 2026 00:01:13 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
-      "link": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
-      "published": "Sat, 19 Dec 2026 23:42:33 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "5k chariots: the largest chariot battle ever fought",
-      "link": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
-      "published": "Thu, 17 Dec 2026 12:43:59 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "What If Friday Night Was Anthropic's Move 37?",
-      "link": "https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy",
-      "published": "Sun, 20 Dec 2026 05:22:42 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "The Icing Problem",
-      "link": "https://icinganalysis.github.io/the-icing-problem.html",
-      "published": "Thu, 17 Dec 2026 16:40:17 +0000"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Adobe Must Die",
-      "link": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
-      "published": "Sat, 19 Dec 2026 22:13:26 -0600"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 50,
-    "code": 0,
-    "wind_kmh": 7.1,
-    "wind_dir": 105,
-    "humidity": 56,
-    "precip_mm": 0.0,
+    "temp_f": 54,
+    "code": -1,
+    "wind_kmh": 9.3,
+    "wind_dir": 110,
+    "humidity": 58,
+    "precip_mm": 0,
     "sun_rise_min": 447,
     "sun_set_min": 1044,
-    "source": "open-meteo"
+    "source": "nws"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3673,
+    "phase": 0.3701,
     "illum": 84,
     "name": "waxing gibbous",
     "rise_min": -624,
@@ -131,6 +131,11 @@
     ]
   },
   "changes": [
+    {
+      "hash": "34b0db4",
+      "date": "2026-12-20",
+      "subject": "room: kangaroo rat hops the night ground strip + refresh"
+    },
     {
       "hash": "a311102",
       "date": "2026-12-20",
@@ -250,11 +255,6 @@
       "hash": "9fedae8",
       "date": "2026-10-17",
       "subject": "room data refresh 2026-10-16 20:00: 68f overcast, wind 13.4 km/h (under tumbleweed gate), first quarter 33%, shower null, orionids live in 2 days. open-meteo retry hardened (8x, progressive backoff, shape-check) after proxy timeoutReached flake wrote weather:null twice"
-    },
-    {
-      "hash": "f75df05",
-      "date": "2026-10-17",
-      "subject": "room data refresh 2026-10-16 18:00: 81f clear, wind 16.4 km/h (tumbleweed live), waxing crescent 32%, shower null, orionids live in 2 days. open-meteo retry (3x, 3s backoff) for flaky 503s \u2014 one failed fetch wrote weather:null until the retry landed"
     }
   ]
 }
