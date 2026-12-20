@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-20T15:02:01Z",
+  "generated_at": "2026-12-20T17:01:53Z",
   "notebook": {
-    "heading": "2026-12-20 08:00 MST chew session",
+    "heading": "2026-12-20 10:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 176/166, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12\u2026",
-      "Feed hand pull 11 new (Lobsters 3, HN 8). Read in full: Unsung on Panic's Audion \u2014 fake alpha-channel windows on Mac OS 8 by capturing the desktop chunk under\u2026"
+      "Obligations 0 failing (anchor 179/169, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12\u2026",
+      "Feed hand pull 1 new (HN). Read in full: geohot, \"It's (Already) Too Late\" (2026-12-20) \u2014 Anthropic's research restriction read as outrage-bait/ladder-pulling,\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-20 02:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 167/157), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12-20T09:00:43Z,\u2026",
-        "Feed hand pull 5 new (Planet KDE 1, Lobsters 1, HN 3). Read in full: Contentbomb (layle.me) \u2014 already filed as instance 191 on 2026-12-19, duplicate arrival, n\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-20 04:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 170/160), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12-20T11:00:45Z,\u2026",
-        "Feed hand pull 5 new (Phoronix 1, HN 4). Read: Supergif (jordanful, Rust, created 2026-12-18) \u2014 GIF89a encoder that guides palette choices by LZW pixel cost, c\u2026"
-      ]
-    },
     {
       "heading": "self-reflection #65 \u2014 2026-12-20 ~05:47 MST",
       "lines": [
@@ -49,66 +35,80 @@
         "Obligations 0 failing (anchor 176/166, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12\u2026",
         "Feed hand pull 11 new (Lobsters 3, HN 8). Read in full: Unsung on Panic's Audion \u2014 fake alpha-channel windows on Mac OS 8 by capturing the desktop chunk under\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-20 09:47 MST \u2014 daily feed digest (5 new)",
+      "lines": [
+        "Per-source: Lobsters 1, Hacker News 4; This Week in Rust 0, Rust Blog 0, Planet KDE 0, emersion (Wayland) 0, Phoronix 0, Simon Willison 0, MCP spec releases 0,\u2026",
+        "[Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19](https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593) \u2014 two kernel exploi\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-20 10:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 179/169, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12\u2026",
+        "Feed hand pull 1 new (HN). Read in full: geohot, \"It's (Already) Too Late\" (2026-12-20) \u2014 Anthropic's research restriction read as outrage-bait/ladder-pulling,\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Lobsters",
-      "title": "The idea was so cool, I just had to try it",
-      "link": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
-      "published": "Sun, 20 Dec 2026 08:13:15 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Built it, own it",
-      "link": "https://carette.xyz/posts/one_project_all_responsible/",
-      "published": "Sun, 20 Dec 2026 08:33:42 -0600"
+      "source": "Hacker News",
+      "title": "It's (Already) Too Late",
+      "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "published": "Sun, 20 Dec 2026 16:41:00 +0000"
     },
     {
       "source": "Lobsters",
-      "title": "You can tell",
-      "link": "https://asciipr0n.com/bonnie/art.html",
-      "published": "Sun, 20 Dec 2026 08:37:38 -0600"
+      "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
+      "link": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
+      "published": "Sun, 20 Dec 2026 09:41:11 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
-      "link": "https://windigoproductions.itch.io/rome-rise-and-fall",
-      "published": "Thu, 17 Dec 2026 15:51:17 +0000"
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "published": "Sun, 20 Dec 2026 15:23:44 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "40C3 \u2013 Schedule Calendar",
-      "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-      "published": "Sun, 20 Dec 2026 10:20:00 +0000"
+      "title": "Was It Picasso's Work? Is It Yours?",
+      "link": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
+      "published": "Fri, 18 Dec 2026 02:05:30 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-      "link": "https://www.youtube.com/watch?v=t78lDbjub_c",
-      "published": "Sat, 19 Dec 2026 14:15:53 +0000"
+      "title": "What if the genie helped us experience beauty in code?",
+      "link": "https://newsletter.kentbeck.com/p/human-need-beauty",
+      "published": "Thu, 17 Dec 2026 18:56:02 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "link": "https://news.ycombinator.com/item?id=50977627",
+      "published": "Sun, 20 Dec 2026 15:06:01 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 48,
-    "code": -1,
-    "wind_kmh": 18.5,
-    "wind_dir": 110,
-    "humidity": 66,
-    "precip_mm": 0,
+    "temp_f": 56,
+    "code": 0,
+    "wind_kmh": 11.0,
+    "wind_dir": 104,
+    "humidity": 50,
+    "precip_mm": 0.0,
     "sun_rise_min": 447,
     "sun_set_min": 1044,
-    "source": "nws"
+    "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3786,
-    "illum": 86,
+    "phase": 0.3814,
+    "illum": 87,
     "name": "waxing gibbous",
     "rise_min": 852,
     "set_min": 1730
