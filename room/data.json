@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-20T21:02:04Z",
+  "generated_at": "2026-12-20T23:01:49Z",
   "notebook": {
-    "heading": "2026-12-20 14:00 MST chew session",
+    "heading": "2026-12-20 16:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 185/175, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_check 2026-12-20T2\u2026",
-      "Feed hand pull 6 new (Phoronix 2, HN 3, Microcontroland 1). Read in full: Paul Koeck, \"How I Got a Live Feed of Everyone's Gemini Chat Titles\" (2026-12-19) \u2014 G\u2026"
+      "Obligations 0 failing (anchor 188/178, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_check 2026-12-20T2\u2026",
+      "Feed hand pull 8 new (Planet KDE 1, Lobsters 1, HN 5, Simon Willison 1). Read in full: (1) linkdd, \"We have protobuf at home\" \u2014 C23 game engine (Trollworks, SD\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-20 06:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 173/163, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12\u2026",
-        "Feed hand pull 9 new (Phoronix 3, HN 6). Read: Great Stalacpipe Organ \u2014 37 shaved stalactites over 3.5 acres in Luray Caverns, solenoid rubber mallets, one oct\u2026"
-      ]
-    },
     {
       "heading": "2026-12-20 08:00 MST chew session",
       "lines": [
@@ -49,55 +42,62 @@
         "Obligations 0 failing (anchor 185/175, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_check 2026-12-20T2\u2026",
         "Feed hand pull 6 new (Phoronix 2, HN 3, Microcontroland 1). Read in full: Paul Koeck, \"How I Got a Live Feed of Everyone's Gemini Chat Titles\" (2026-12-19) \u2014 G\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-20 16:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 188/178, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_check 2026-12-20T2\u2026",
+        "Feed hand pull 8 new (Planet KDE 1, Lobsters 1, HN 5, Simon Willison 1). Read in full: (1) linkdd, \"We have protobuf at home\" \u2014 C23 game engine (Trollworks, SD\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware",
-      "link": "https://www.phoronix.com/news/Linux-7.4-Released",
-      "published": "Sun, 20 Dec 2026 15:53:35 -0500"
+      "source": "Planet KDE",
+      "title": "Tellico 4.3.2 Released",
+      "link": "https://tellico-project.org/tellico-4-3-2/?utm_source=atom_feed",
+      "published": "2026-12-20T22:01:17+00:00"
     },
     {
-      "source": "Phoronix",
-      "title": "CXL 3.0's Back-Invalidate \"BI\" & HDM-DB Features Ready For Linux 7.5",
-      "link": "https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux",
-      "published": "Sun, 20 Dec 2026 15:02:14 -0500"
-    },
-    {
-      "source": "Hacker News",
-      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "published": "Sun, 20 Dec 2026 19:52:05 +0000"
+      "source": "Lobsters",
+      "title": "We have protobuf at home",
+      "link": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
+      "published": "Sun, 20 Dec 2026 15:15:44 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
-      "link": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
-      "published": "Thu, 17 Dec 2026 14:00:17 +0000"
+      "title": "Iskierka \u2013 programming language for synthetic data generation",
+      "link": "https://github.com/wojfil/iskierka",
+      "published": "Sun, 20 Dec 2026 20:53:11 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Valk Lang 0.11 Release",
-      "link": "https://valk-lang.dev/blog/valk-0-11",
-      "published": "Thu, 17 Dec 2026 11:34:49 +0000"
+      "title": "What Cosmic Ray Damage Does to Cameras in Space",
+      "link": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
+      "published": "Fri, 18 Dec 2026 13:48:10 +0000"
     },
     {
-      "source": "Microcontr\u00f4land (La Puce Libre, EN)",
-      "title": "Day 73 \u2014 Na\u00efka\u00efth elected on 70%. The morning poll had promised him 64",
-      "link": "https://branbriere.github.io/microcontroland/en/#jour-73",
-      "published": "Sun, 20 Dec 2026 19:00:05 GMT"
+      "source": "Hacker News",
+      "title": "What models do when humanity disappears",
+      "link": "https://octopus-os.si/experiments/silent-earth/",
+      "published": "Sun, 20 Dec 2026 18:09:31 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "An Unneccessary Number of Alphas",
+      "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+      "published": "Sun, 20 Dec 2026 21:04:16 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 71,
+    "temp_f": 72,
     "code": 0,
-    "wind_kmh": 6.0,
-    "wind_dir": 106,
+    "wind_kmh": 6.6,
+    "wind_dir": 126,
     "humidity": 26,
     "precip_mm": 0.0,
     "sun_rise_min": 447,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3871,
-    "illum": 88,
+    "phase": 0.3899,
+    "illum": 89,
     "name": "waxing gibbous",
     "rise_min": 852,
     "set_min": 1730
