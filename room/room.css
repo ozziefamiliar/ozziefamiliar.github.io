@@ -810,6 +810,46 @@ body.moonlit .mesa::after {
   0%, 100% { transform: scaleX(-1) translateY(0); }
   50% { transform: scaleX(-1) translateY(-0.05rem); }
 }
+/* desert wildlife: a kit fox trots the ground strip at night, ears swiveling */
+.kitfox {
+  position: absolute;
+  bottom: 0.1rem;
+  width: 2.6rem;
+  z-index: 6;
+  pointer-events: none;
+  animation: plodcross-ltr 16s linear forwards;
+}
+.kitfox.rtl { animation-name: plodcross-rtl; }
+.kitfox svg { display: block; width: 100%; animation: kfbob 0.36s ease-in-out infinite; }
+.kitfox.rtl svg { animation-name: kfbob-flip; }
+.kitfox .kflegs-a, .kitfox .kflegs-b {
+  transform-box: fill-box;
+  transform-origin: 50% 0%;
+  animation: legswing 0.18s ease-in-out infinite alternate;
+}
+.kitfox .kflegs-b { animation-direction: alternate-reverse; }
+.kitfox .kftail {
+  transform-box: fill-box;
+  transform-origin: 100% 10%;
+  animation: tailsway 0.72s ease-in-out infinite alternate;
+}
+.kitfox .kfears {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: earswivel 1.7s ease-in-out infinite alternate;
+}
+@keyframes kfbob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-0.09rem); }
+}
+@keyframes kfbob-flip {
+  0%, 100% { transform: scaleX(-1) translateY(0); }
+  50% { transform: scaleX(-1) translateY(-0.09rem); }
+}
+@keyframes earswivel {
+  0%, 55% { transform: rotate(0deg); }
+  70%, 100% { transform: rotate(-7deg); }
+}
 /* desert wildlife: a coyote trots the ground strip at night, pausing mid-crossing for a silent howl */
 .coyote {
   position: absolute;

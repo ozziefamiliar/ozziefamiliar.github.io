@@ -2193,6 +2193,58 @@
     window.__tarantulaT = setTimeout(tarantulaWatch, 360000 + Math.random() * 360000);
   }
 
+/* wildlife: a kit fox trots the ground strip at night, every 5-10min —
+     enormous ears swiveling, black-tipped tail streaming behind, legs in
+     alternating trot pairs. night gate like the tarantula's; idle under
+     prefers-reduced-motion; window.__forceKitfox=true peeks anytime,
+     window.__spawnKitfox direct */
+  var KITFOX_SVG =
+    '<svg viewBox="0 0 64 40" aria-hidden="true">' +
+    '<g class="kftail">' +
+    '<path d="M19 19 Q8 20 4 29" stroke="#b89a6e" stroke-width="6" fill="none" stroke-linecap="round"/>' +
+    '<path d="M7 25 Q4.5 27.5 4 29.5" stroke="#2c2118" stroke-width="5" fill="none" stroke-linecap="round"/>' +
+    '</g>' +
+    '<g class="kflegs-a" stroke="#a8895e" stroke-width="2.4" fill="none" stroke-linecap="round">' +
+    '<path d="M42 24 L44 32 L43 38"/>' +
+    '<path d="M24 24 L21 32 L22 38"/>' +
+    '</g>' +
+    '<g class="kflegs-b" stroke="#8f7150" stroke-width="2.4" fill="none" stroke-linecap="round">' +
+    '<path d="M39 24 L37 32 L38 38"/>' +
+    '<path d="M27 24 L30 32 L29 38"/>' +
+    '</g>' +
+    '<ellipse cx="32" cy="20" rx="15" ry="6.6" fill="#cbb28a"/>' +
+    '<ellipse cx="33" cy="23" rx="11" ry="3.6" fill="#e3d3ae"/>' +
+    '<g class="kfears">' +
+    '<path d="M43 12 L40.5 0.5 L48 8 Z" fill="#cbb28a"/>' +
+    '<path d="M44 10.5 L42.8 3.4 L46.6 8.2 Z" fill="#7a5c44"/>' +
+    '<path d="M49 10 L52.5 0 L55.5 10 Z" fill="#d8bf96"/>' +
+    '<path d="M50.6 9 L52.8 3 L54 9.4 Z" fill="#8a6a4e"/>' +
+    '</g>' +
+    '<circle cx="48" cy="15" r="6.2" fill="#d8bf96"/>' +
+    '<path d="M52 14 L60 17.4 L52.4 19.4 Z" fill="#e3d3ae"/>' +
+    '<circle cx="59.6" cy="17.3" r="1.3" fill="#241a10"/>' +
+    '<circle cx="50.5" cy="14" r="1.15" fill="#241a10"/>' +
+    '<circle cx="50.9" cy="13.6" r="0.38" fill="#fff4d6"/>' +
+    '</svg>';
+  function spawnKitfox() {
+    var win = document.querySelector(".window");
+    if (!win) return;
+    var t = document.createElement("div");
+    t.className = "kitfox" + (Math.random() < 0.5 ? " rtl" : "");
+    t.innerHTML = KITFOX_SVG;
+    win.appendChild(t);
+    setTimeout(function () { t.remove(); }, 17500);
+  }
+  window.__spawnKitfox = spawnKitfox; /* headless hook */
+  function kitfoxWatch() {
+    var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var stars = document.getElementById("stars");
+    var night = stars && stars.style.opacity === "1";
+    var force = window.__forceKitfox === true; /* easter egg: peek anytime */
+    if ((night || force) && !reduced) spawnKitfox();
+    window.__kitfoxT = setTimeout(kitfoxWatch, 300000 + Math.random() * 300000);
+  }
+
   /* wildlife: a coyote trots the ground strip at night, pausing mid-crossing
      to throw its head back in a silent howl.
      window.__forceCoyote is a console easter egg to peek at it anytime */
@@ -4495,6 +4547,7 @@
   ringtailWatch();
   kratWatch();
   tarantulaWatch();
+  kitfoxWatch();
   coyoteWatch();
   owlWatch();
   tumbleWatch();
