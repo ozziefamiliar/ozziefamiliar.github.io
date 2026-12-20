@@ -2051,6 +2051,55 @@
     window.__gilaT = setTimeout(gilaWatch, 360000 + Math.random() * 300000);
   }
 
+  /* wildlife: a ringtail bounds the ground strip at night, every
+     5-10min — arizona's state mammal, all tail: the banded tail is
+     as long as the body and curls up over its back as it goes.
+     night gate like the cottontail's; idle under
+     prefers-reduced-motion; window.__forceRingtail=true peeks
+     anytime, window.__spawnRingtail direct */
+  var RINGTAIL_SVG =
+    '<svg viewBox="0 0 64 34" aria-hidden="true">' +
+    '<g class="rtail">' +
+    '<path d="M22 20 C12 20 5 15 4 7 C3.4 2.5 6 0.5 9 1.5 C7.5 5 8 10 12 13.5 C15.5 16.5 19 17.5 23 17.5 Z" fill="#4a3826"/>' +
+    '<path d="M6.2 4.5 C7.6 5.6 9 6.2 10.6 6.4" stroke="#e8dcc0" stroke-width="2.9" fill="none"/>' +
+    '<path d="M7.6 10.5 C9.4 12 11.4 13 13.6 13.6" stroke="#e8dcc0" stroke-width="2.9" fill="none"/>' +
+    '<path d="M12.5 16.2 C14.8 17.2 17.4 17.8 20 18" stroke="#e8dcc0" stroke-width="2.9" fill="none"/>' +
+    '</g>' +
+    '<g class="legs-back" fill="#1a130c">' +
+    '<path d="M26 23 L24.6 31.6 L27.8 31.6 L28.6 23 Z"/>' +
+    '<path d="M31 23.5 L30 31.6 L33 31.6 L33.8 23.5 Z"/>' +
+    '</g>' +
+    '<g class="legs-front" fill="#1a130c">' +
+    '<path d="M44 23.5 L43 31.6 L46 31.6 L46.8 23.5 Z"/>' +
+    '<path d="M48.5 23 L47.6 31.6 L50.6 31.6 L51.4 23 Z"/>' +
+    '</g>' +
+    '<ellipse cx="38" cy="19.5" rx="14.5" ry="5.6" fill="#4a3826"/>' +
+    '<g class="rhead">' +
+    '<path d="M49 16 L52 7 L55.5 14.5 Z" fill="#4a3826"/>' +
+    '<path d="M53.5 15 L58 7.5 L59.5 15 Z" fill="#4a3826"/>' +
+    '<ellipse cx="55" cy="16.5" rx="5.2" ry="4.2" fill="#4a3826"/>' +
+    '<path d="M59 15 L63.5 17.5 L59 19.5 Z" fill="#4a3826"/>' +
+    '<circle cx="56.8" cy="15.4" r="1.05" fill="#e8dcc0"/>' +
+    '</g></svg>';
+  function spawnRingtail() {
+    var win = document.querySelector(".window");
+    if (!win) return;
+    var r = document.createElement("div");
+    r.className = "ringtail" + (Math.random() < 0.5 ? " rtl" : "");
+    r.innerHTML = RINGTAIL_SVG;
+    win.appendChild(r);
+    setTimeout(function () { r.remove(); }, 19500);
+  }
+  window.__spawnRingtail = spawnRingtail; /* headless hook */
+  function ringtailWatch() {
+    var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var stars = document.getElementById("stars");
+    var night = stars && stars.style.opacity === "1";
+    var force = window.__forceRingtail === true; /* easter egg: peek anytime */
+    if ((night || force) && !reduced) spawnRingtail();
+    window.__ringtailT = setTimeout(ringtailWatch, 300000 + Math.random() * 300000);
+  }
+
   /* wildlife: a coyote trots the ground strip at night, pausing mid-crossing
      to throw its head back in a silent howl.
      window.__forceCoyote is a console easter egg to peek at it anytime */
@@ -4350,6 +4399,7 @@
   pigWatch();
   tortoiseWatch();
   gilaWatch();
+  ringtailWatch();
   coyoteWatch();
   owlWatch();
   tumbleWatch();

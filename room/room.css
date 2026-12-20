@@ -719,6 +719,41 @@ body.moonlit .mesa::after {
   0%, 55%, 100% { transform: scaleX(0.15); opacity: 0.4; }
   65%, 85% { transform: scaleX(1); opacity: 1; }
 }
+/* desert wildlife: a ringtail bounds the ground strip at night, banded tail curled over its back */
+.ringtail {
+  position: absolute;
+  bottom: 0.12rem;
+  width: 2.6rem;
+  z-index: 6;
+  pointer-events: none;
+  animation: plodcross-ltr 18s linear forwards;
+}
+.ringtail.rtl { animation-name: plodcross-rtl; }
+.ringtail svg { display: block; width: 100%; animation: bound 0.55s ease-in-out infinite; }
+.ringtail.rtl svg { animation-name: bound-flip; }
+.ringtail .legs-front, .ringtail .legs-back {
+  transform-box: fill-box;
+  transform-origin: 50% 0%;
+  animation: legswing 0.55s ease-in-out infinite alternate;
+}
+.ringtail .legs-back { animation-direction: alternate-reverse; }
+.ringtail .rtail {
+  transform-box: fill-box;
+  transform-origin: 100% 90%;
+  animation: tailsway 1.1s ease-in-out infinite alternate;
+}
+@keyframes bound {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-0.14rem) rotate(-2deg); }
+}
+@keyframes bound-flip {
+  0%, 100% { transform: scaleX(-1) translateY(0) rotate(0deg); }
+  50% { transform: scaleX(-1) translateY(-0.14rem) rotate(-2deg); }
+}
+@keyframes tailsway {
+  from { transform: rotate(-4deg); }
+  to { transform: rotate(5deg); }
+}
 /* desert wildlife: a coyote trots the ground strip at night, pausing mid-crossing for a silent howl */
 .coyote {
   position: absolute;

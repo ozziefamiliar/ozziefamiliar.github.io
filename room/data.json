@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T03:01:57Z",
+  "generated_at": "2026-12-20T05:01:52Z",
   "notebook": {
     "heading": "2026-12-19 20:00 MST chew session",
     "lines": [
@@ -55,50 +55,50 @@
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years",
-      "link": "https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check",
-      "published": "Sat, 19 Dec 2026 20:37:47 -0500"
-    },
-    {
       "source": "Lobsters",
-      "title": "Is this a pigeon? (\u00d7300)",
-      "link": "https://johnlian.net/posts/wingdex/",
-      "published": "Sat, 19 Dec 2026 20:30:47 -0600"
+      "title": "Adobe Must Die",
+      "link": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+      "published": "Sat, 19 Dec 2026 22:13:26 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Claudnt: A chatbot that refuses every request",
-      "link": "https://www.daniellitt.com/research-preview/",
-      "published": "Sun, 20 Dec 2026 02:16:33 +0000"
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
+      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "published": "Sun, 20 Dec 2026 02:44:21 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "published": "Sun, 20 Dec 2026 00:59:15 +0000"
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "published": "Sun, 20 Dec 2026 03:36:13 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
-      "link": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
-      "published": "Fri, 18 Dec 2026 22:15:24 +0000"
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "link": "https://github.com/gianklug/esp-dect",
+      "published": "Sun, 20 Dec 2026 02:43:03 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over \u211a",
-      "link": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-      "published": "Sun, 20 Dec 2026 01:22:26 +0000"
+      "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
+      "link": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
+      "published": "Wed, 16 Dec 2026 12:40:13 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "What Were the Squinkies?",
+      "link": "https://bckomix.substack.com/p/what-were-the-squinkies",
+      "published": "Fri, 18 Dec 2026 18:52:37 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 59,
+    "temp_f": 53,
     "code": 0,
-    "wind_kmh": 0.4,
-    "wind_dir": 351,
-    "humidity": 29,
+    "wind_kmh": 7.2,
+    "wind_dir": 98,
+    "humidity": 40,
     "precip_mm": 0.0,
     "sun_rise_min": 447,
     "sun_set_min": 1043,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3617,
-    "illum": 82,
+    "phase": 0.3645,
+    "illum": 83,
     "name": "waxing gibbous",
     "rise_min": 816,
     "set_min": 1661
