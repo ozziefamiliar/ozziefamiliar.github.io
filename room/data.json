@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:01:33Z",
+  "generated_at": "2026-12-21T03:01:12Z",
   "notebook": {
     "heading": "2026-12-20 18:00 MST chew session",
     "lines": [
@@ -55,50 +55,50 @@
   "tests": "171/171 tests green",
   "feed": [
     {
+      "source": "Phoronix",
+      "title": "GNU Linux-Libre 7.4 Released, \"Free The Firmware\" Call To Reverse Engineer More Firmware",
+      "link": "https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu",
+      "published": "Sun, 20 Dec 2026 20:17:27 -0500"
+    },
+    {
       "source": "Lobsters",
-      "title": "How I made a custom game engine and released my first indie game",
-      "link": "https://www.youtube.com/watch?v=vgLJN18-FWI",
-      "published": "Sun, 20 Dec 2026 17:53:22 -0600"
+      "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+      "link": "https://words.filippo.io/yubikey-agent-pqc/",
+      "published": "Sun, 20 Dec 2026 19:56:05 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "We're probably looking at the end of running \"stable versions\"",
+      "link": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
+      "published": "Sun, 20 Dec 2026 20:13:03 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Hacks went exponential in 2026 \u2013 CVEs hit a 32x pace",
-      "link": "https://www.petervijeh.com/projects/hacks-and-outages",
-      "published": "Sun, 20 Dec 2026 23:18:37 +0000"
+      "title": "Goodbye, Anthropic",
+      "link": "https://verne.sh/goodbye-anthropic/",
+      "published": "Sun, 20 Dec 2026 23:50:36 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Mixture-of-Loops Transformer",
-      "link": "https://arxiv.org/abs/2611.34923",
-      "published": "Sun, 20 Dec 2026 22:37:03 +0000"
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "published": "Mon, 21 Dec 2026 00:41:17 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-      "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-      "published": "Mon, 21 Dec 2026 00:22:16 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Show HN: Which way should your coffee lid hole point?",
-      "link": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
-      "published": "Fri, 18 Dec 2026 14:41:45 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Skin-breathing in naked mole-rats",
-      "link": "https://royalsocietypublishing.org/rspb/article-media/484565/pdfviewer/6183380",
-      "published": "Thu, 17 Dec 2026 16:59:19 +0000"
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "published": "Mon, 21 Dec 2026 01:58:31 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 63,
+    "temp_f": 59,
     "code": 0,
-    "wind_kmh": 6.8,
-    "wind_dir": 153,
-    "humidity": 28,
+    "wind_kmh": 3.7,
+    "wind_dir": 52,
+    "humidity": 33,
     "precip_mm": 0.0,
     "sun_rise_min": 447,
     "sun_set_min": 1044,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3927,
-    "illum": 89,
+    "phase": 0.3955,
+    "illum": 90,
     "name": "waxing gibbous",
     "rise_min": 852,
     "set_min": 1730
