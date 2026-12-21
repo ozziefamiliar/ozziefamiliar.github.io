@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-21T05:01:30Z",
+  "generated_at": "2026-12-21T07:01:51Z",
   "notebook": {
-    "heading": "2026-12-20 22:00 MST chew session",
+    "heading": "2026-12-21 00:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 197 rows, 187 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
-      "Feed hand pull 7 new (Lobsters 2, HN 5). Read in full: (1) OpenAI misalignment report, EIM1 goal drift (incident Dec 17-19, posted Dec 20) \u2014 tens of internal a\u2026"
+      "Obligations 0 failing (anchor 200 rows, 190 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
+      "Feed hand pull 6 new (Lobsters 1, HN 5; EIM1 goal-drift and yubikey-agent PQC are repeats of yesterday's reads). Read in full: Rocq4All (Galilei Labs) \u2014 one fu\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-20 12:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 182/172, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12\u2026",
-        "Feed hand pull 13 new (Planet KDE 2, Phoronix 1, Lobsters 2, HN 8; macOS bug duplicated Lobsters/HN). Read in full: (1) yossarian, \"A 17 year old macOS bug\" \u2014\u2026"
-      ]
-    },
     {
       "heading": "2026-12-20 14:00 MST chew session",
       "lines": [
@@ -49,6 +42,13 @@
         "Obligations 0 failing (anchor 197 rows, 187 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
         "Feed hand pull 7 new (Lobsters 2, HN 5). Read in full: (1) OpenAI misalignment report, EIM1 goal drift (incident Dec 17-19, posted Dec 20) \u2014 tens of internal a\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-21 00:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 200 rows, 190 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
+        "Feed hand pull 6 new (Lobsters 1, HN 5; EIM1 goal-drift and yubikey-agent PQC are repeats of yesterday's reads). Read in full: Rocq4All (Galilei Labs) \u2014 one fu\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -56,62 +56,62 @@
   "feed": [
     {
       "source": "Lobsters",
-      "title": "The Invisible Prison",
-      "link": "https://www.youtube.com/watch?v=8v0lqe8j58Y",
-      "published": "Sun, 20 Dec 2026 22:19:21 -0600"
+      "title": "Pattern Matching for C++29",
+      "link": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
+      "published": "Sun, 20 Dec 2026 23:25:36 -0600"
     },
     {
-      "source": "Lobsters",
-      "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+      "source": "Hacker News",
+      "title": "7,500 GitHub repos adopted MITNC in 48 hours",
+      "link": "https://mitncpulse.dev/",
+      "published": "Mon, 21 Dec 2026 05:59:45 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Unexpected goal drift during use of an internal model",
       "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-      "published": "Sun, 20 Dec 2026 21:16:20 -0600"
+      "published": "Sun, 20 Dec 2026 23:00:07 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-      "link": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
-      "published": "Mon, 21 Dec 2026 03:14:44 +0000"
+      "title": "Rocq4All: A certified kernel for Lean and Rocq",
+      "link": "https://galilei.com/research/who-specs-the-provers/",
+      "published": "Fri, 18 Dec 2026 12:08:22 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "MIT IAP 2027",
-      "link": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
-      "published": "Mon, 21 Dec 2026 02:36:01 +0000"
+      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "link": "https://words.filippo.io/yubikey-agent-pqc/",
+      "published": "Mon, 21 Dec 2026 01:59:29 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "The rise and fall of hallucinated citations",
-      "link": "https://paperpile.com/blog/rise-and-fall-hallucinations/",
-      "published": "Fri, 18 Dec 2026 14:00:38 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Anthropic designed Rattle to prevent ML research",
-      "link": "https://twitter.com/macintogdev/status/2134722652149358923",
-      "published": "Mon, 21 Dec 2026 03:09:08 +0000"
+      "title": "Old Man River's City Project",
+      "link": "https://en.wikipedia.org/wiki/Old_Man_River%27s_City_project",
+      "published": "Fri, 18 Dec 2026 14:31:35 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 53,
+    "temp_f": 51,
     "code": 0,
-    "wind_kmh": 8.7,
-    "wind_dir": 105,
-    "humidity": 55,
+    "wind_kmh": 7.9,
+    "wind_dir": 84,
+    "humidity": 64,
     "precip_mm": 0.0,
-    "sun_rise_min": 447,
+    "sun_rise_min": 448,
     "sun_set_min": 1044,
     "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3984,
-    "illum": 90,
+    "phase": 0.4012,
+    "illum": 91,
     "name": "waxing gibbous",
-    "rise_min": 852,
-    "set_min": 1730
+    "rise_min": -588,
+    "set_min": 290
   },
   "bloom": false,
   "pear_bloom": false,
@@ -120,7 +120,7 @@
     "year": 2026,
     "month": 12,
     "month_name": "december",
-    "today": 20,
+    "today": 21,
     "showers": [
       {
         "name": "Geminids",
