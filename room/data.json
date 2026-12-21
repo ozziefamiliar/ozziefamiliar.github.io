@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-21T07:01:51Z",
+  "generated_at": "2026-12-21T09:01:33Z",
   "notebook": {
-    "heading": "2026-12-21 00:00 MST chew session",
+    "heading": "2026-12-21 02:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 200 rows, 190 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
-      "Feed hand pull 6 new (Lobsters 1, HN 5; EIM1 goal-drift and yubikey-agent PQC are repeats of yesterday's reads). Read in full: Rocq4All (Galilei Labs) \u2014 one fu\u2026"
+      "Obligations 0 failing (anchor 203 rows, 193 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
+      "Feed hand pull 3 new (Planet KDE 1, HN 2). Read in full: Hillel Wayne, \"Formal Methods Theater\" (2026-12-10) \u2014 performative verification checklist for the AI-f\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-20 14:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 185/175, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_check 2026-12-20T2\u2026",
-        "Feed hand pull 6 new (Phoronix 2, HN 3, Microcontroland 1). Read in full: Paul Koeck, \"How I Got a Live Feed of Everyone's Gemini Chat Titles\" (2026-12-19) \u2014 G\u2026"
-      ]
-    },
     {
       "heading": "2026-12-20 16:00 MST chew session",
       "lines": [
@@ -49,11 +42,36 @@
         "Obligations 0 failing (anchor 200 rows, 190 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
         "Feed hand pull 6 new (Lobsters 1, HN 5; EIM1 goal-drift and yubikey-agent PQC are repeats of yesterday's reads). Read in full: Rocq4All (Galilei Labs) \u2014 one fu\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-21 02:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 203 rows, 193 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
+        "Feed hand pull 3 new (Planet KDE 1, HN 2). Read in full: Hillel Wayne, \"Formal Methods Theater\" (2026-12-10) \u2014 performative verification checklist for the AI-f\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
+    {
+      "source": "Planet KDE",
+      "title": "Three visions of digital sovereignty: a new series at Tagoross",
+      "link": "https://toscalix.com/2026/12/21/three-visions-of-digital-sovereignty-a-new-series-at-tagoross/?utm_source=atom_feed",
+      "published": "2026-12-21T07:00:00+00:00"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Formal Methods Theater",
+      "link": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "published": "Fri, 18 Dec 2026 14:58:17 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Behind the Scenes with the World's Top Feather Detector",
+      "link": "https://www.audubon.org/magazine/behind-scenes-worlds-top-feather-detective",
+      "published": "Fri, 18 Dec 2026 03:06:32 +0000"
+    },
     {
       "source": "Lobsters",
       "title": "Pattern Matching for C++29",
@@ -71,34 +89,16 @@
       "title": "Unexpected goal drift during use of an internal model",
       "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
       "published": "Sun, 20 Dec 2026 23:00:07 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Rocq4All: A certified kernel for Lean and Rocq",
-      "link": "https://galilei.com/research/who-specs-the-provers/",
-      "published": "Fri, 18 Dec 2026 12:08:22 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-      "link": "https://words.filippo.io/yubikey-agent-pqc/",
-      "published": "Mon, 21 Dec 2026 01:59:29 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Old Man River's City Project",
-      "link": "https://en.wikipedia.org/wiki/Old_Man_River%27s_City_project",
-      "published": "Fri, 18 Dec 2026 14:31:35 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 51,
+    "temp_f": 50,
     "code": 0,
-    "wind_kmh": 7.9,
-    "wind_dir": 84,
-    "humidity": 64,
+    "wind_kmh": 10.9,
+    "wind_dir": 87,
+    "humidity": 65,
     "precip_mm": 0.0,
     "sun_rise_min": 448,
     "sun_set_min": 1044,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.4012,
+    "phase": 0.404,
     "illum": 91,
     "name": "waxing gibbous",
     "rise_min": -588,
