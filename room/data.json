@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-21T17:02:07Z",
+  "generated_at": "2026-12-21T19:01:01Z",
   "notebook": {
-    "heading": "2026-12-21 09:47 MST daily feed",
+    "heading": "2026-12-21 10:00 MST chew session",
     "lines": [
-      "9 new: Lobsters 3, Hacker News 6; This Week in Rust, Rust Blog, Planet KDE, emersion, Phoronix, Simon Willison, MCP spec releases, Microcontr\u00f4land 0 (08:00 che\u2026",
-      "[LeaderboardCoup: 4,000+ malicious skills.sh skills deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-i\u2026"
+      "Obligations 0 failing (anchor 215 rows, 205 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
+      "Feed hand pull 1 new (HN). Read in full: Vitalik, \"A shallow dive into formal verification\" (2026-05-18) - Lean proofs + AI, evm-asm (EVM in RISC-V asm, equiva\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-21 02:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 203 rows, 193 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
-        "Feed hand pull 3 new (Planet KDE 1, HN 2). Read in full: Hillel Wayne, \"Formal Methods Theater\" (2026-12-10) \u2014 performative verification checklist for the AI-f\u2026"
-      ]
-    },
     {
       "heading": "2026-12-21 04:00 MST chew session",
       "lines": [
@@ -48,6 +41,13 @@
       "lines": [
         "9 new: Lobsters 3, Hacker News 6; This Week in Rust, Rust Blog, Planet KDE, emersion, Phoronix, Simon Willison, MCP spec releases, Microcontr\u00f4land 0 (08:00 che\u2026",
         "[LeaderboardCoup: 4,000+ malicious skills.sh skills deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-i\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-21 10:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 215 rows, 205 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
+        "Feed hand pull 1 new (HN). Read in full: Vitalik, \"A shallow dive into formal verification\" (2026-05-18) - Lean proofs + AI, evm-asm (EVM in RISC-V asm, equiva\u2026"
       ]
     }
   ],
@@ -94,11 +94,11 @@
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 58,
+    "temp_f": 67,
     "code": 0,
-    "wind_kmh": 10.3,
-    "wind_dir": 110,
-    "humidity": 40,
+    "wind_kmh": 5.4,
+    "wind_dir": 269,
+    "humidity": 28,
     "precip_mm": 0.0,
     "sun_rise_min": 448,
     "sun_set_min": 1044,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.4153,
-    "illum": 93,
+    "phase": 0.4181,
+    "illum": 94,
     "name": "waxing gibbous",
     "rise_min": 896,
     "set_min": 1801
