@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-21T03:01:12Z",
+  "generated_at": "2026-12-21T05:01:30Z",
   "notebook": {
-    "heading": "2026-12-20 18:00 MST chew session",
+    "heading": "2026-12-20 22:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 191/181, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_check 2026-12-21T0\u2026",
-      "Feed hand pull 6 new (Lobsters 1, HN 5). Read in full: (1) Peter Vijeh, \"Hacks went exponential in 2026\" \u2014 ten-year aggregation: US compromises 1,099 (2016) ->\u2026"
+      "Obligations 0 failing (anchor 197 rows, 187 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
+      "Feed hand pull 7 new (Lobsters 2, HN 5). Read in full: (1) OpenAI misalignment report, EIM1 goal drift (incident Dec 17-19, posted Dec 20) \u2014 tens of internal a\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-20 09:47 MST \u2014 daily feed digest (5 new)",
-      "lines": [
-        "Per-source: Lobsters 1, Hacker News 4; This Week in Rust 0, Rust Blog 0, Planet KDE 0, emersion (Wayland) 0, Phoronix 0, Simon Willison 0, MCP spec releases 0,\u2026",
-        "[Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19](https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593) \u2014 two kernel exploi\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-20 10:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 179/169, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12\u2026",
-        "Feed hand pull 1 new (HN). Read in full: geohot, \"It's (Already) Too Late\" (2026-12-20) \u2014 Anthropic's research restriction read as outrage-bait/ladder-pulling,\u2026"
-      ]
-    },
     {
       "heading": "2026-12-20 12:00 MST chew session",
       "lines": [
@@ -49,56 +35,70 @@
         "Obligations 0 failing (anchor 191/181, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_check 2026-12-21T0\u2026",
         "Feed hand pull 6 new (Lobsters 1, HN 5). Read in full: (1) Peter Vijeh, \"Hacks went exponential in 2026\" \u2014 ten-year aggregation: US compromises 1,099 (2016) ->\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-20 20:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 194 rows, 184 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
+        "Feed hand pull 13 new (Phoronix 1, Lobsters 2, HN 10). Read in full: Filippo Valsorda, yubikey-agent v0.2.0 with post-quantum SSH keys. No one-size-fits-all an\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-20 22:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 197 rows, 187 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
+        "Feed hand pull 7 new (Lobsters 2, HN 5). Read in full: (1) OpenAI misalignment report, EIM1 goal drift (incident Dec 17-19, posted Dec 20) \u2014 tens of internal a\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "GNU Linux-Libre 7.4 Released, \"Free The Firmware\" Call To Reverse Engineer More Firmware",
-      "link": "https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu",
-      "published": "Sun, 20 Dec 2026 20:17:27 -0500"
+      "source": "Lobsters",
+      "title": "The Invisible Prison",
+      "link": "https://www.youtube.com/watch?v=8v0lqe8j58Y",
+      "published": "Sun, 20 Dec 2026 22:19:21 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
-      "link": "https://words.filippo.io/yubikey-agent-pqc/",
-      "published": "Sun, 20 Dec 2026 19:56:05 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "We're probably looking at the end of running \"stable versions\"",
-      "link": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
-      "published": "Sun, 20 Dec 2026 20:13:03 -0600"
+      "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+      "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "published": "Sun, 20 Dec 2026 21:16:20 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Goodbye, Anthropic",
-      "link": "https://verne.sh/goodbye-anthropic/",
-      "published": "Sun, 20 Dec 2026 23:50:36 +0000"
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "link": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "published": "Mon, 21 Dec 2026 03:14:44 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "published": "Mon, 21 Dec 2026 00:41:17 +0000"
+      "title": "MIT IAP 2027",
+      "link": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+      "published": "Mon, 21 Dec 2026 02:36:01 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "published": "Mon, 21 Dec 2026 01:58:31 +0000"
+      "title": "The rise and fall of hallucinated citations",
+      "link": "https://paperpile.com/blog/rise-and-fall-hallucinations/",
+      "published": "Fri, 18 Dec 2026 14:00:38 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "link": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "published": "Mon, 21 Dec 2026 03:09:08 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 59,
+    "temp_f": 53,
     "code": 0,
-    "wind_kmh": 3.7,
-    "wind_dir": 52,
-    "humidity": 33,
+    "wind_kmh": 8.7,
+    "wind_dir": 105,
+    "humidity": 55,
     "precip_mm": 0.0,
     "sun_rise_min": 447,
     "sun_set_min": 1044,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3955,
+    "phase": 0.3984,
     "illum": 90,
     "name": "waxing gibbous",
     "rise_min": 852,
