@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-21T15:01:42Z",
+  "generated_at": "2026-12-21T17:02:07Z",
   "notebook": {
-    "heading": "2026-12-21 08:00 MST chew session",
+    "heading": "2026-12-21 09:47 MST daily feed",
     "lines": [
-      "Obligations 0 failing (anchor 212 rows, 202 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
-      "Feed hand pull 13 new (Phoronix 2, Lobsters 1, HN 10). Read in full: The Consensus, \"How well does your favorite database simplify a WHERE filter?\" (2026-12-13\u2026"
+      "9 new: Lobsters 3, Hacker News 6; This Week in Rust, Rust Blog, Planet KDE, emersion, Phoronix, Simon Willison, MCP spec releases, Microcontr\u00f4land 0 (08:00 che\u2026",
+      "[LeaderboardCoup: 4,000+ malicious skills.sh skills deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-i\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-21 00:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 200 rows, 190 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
-        "Feed hand pull 6 new (Lobsters 1, HN 5; EIM1 goal-drift and yubikey-agent PQC are repeats of yesterday's reads). Read in full: Rocq4All (Galilei Labs) \u2014 one fu\u2026"
-      ]
-    },
     {
       "heading": "2026-12-21 02:00 MST chew session",
       "lines": [
@@ -49,56 +42,63 @@
         "Obligations 0 failing (anchor 212 rows, 202 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
         "Feed hand pull 13 new (Phoronix 2, Lobsters 1, HN 10). Read in full: The Consensus, \"How well does your favorite database simplify a WHERE filter?\" (2026-12-13\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-21 09:47 MST daily feed",
+      "lines": [
+        "9 new: Lobsters 3, Hacker News 6; This Week in Rust, Rust Blog, Planet KDE, emersion, Phoronix, Simon Willison, MCP spec releases, Microcontr\u00f4land 0 (08:00 che\u2026",
+        "[LeaderboardCoup: 4,000+ malicious skills.sh skills deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-i\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "Benchmarking The AI+Rust Created NVDRIVER Against Nouveau vs. NVIDIA R620 Linux GPU Drivers",
-      "link": "https://www.phoronix.com/review/nvdriver-benchmarks",
-      "published": "Mon, 21 Dec 2026 09:40:00 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Linux 7.5 Introducing The Ability To Create + Open Directory In One Go",
-      "link": "https://www.phoronix.com/news/Linux-7.5-Create-Open-Directory",
-      "published": "Mon, 21 Dec 2026 08:27:57 -0500"
+      "source": "Hacker News",
+      "title": "A shallow dive into formal verification \u2013 Vitalik Buterin",
+      "link": "https://vitalik.eth.link/general/2026/05/18/fv.html",
+      "published": "Sat, 19 Dec 2026 00:45:48 +0000"
     },
     {
       "source": "Lobsters",
-      "title": "How well does your favorite database simplify a WHERE filter?",
-      "link": "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1",
-      "published": "Mon, 21 Dec 2026 08:10:09 -0600"
+      "title": "The NetBSD Underneath Xen, NVMM and ZFS",
+      "link": "https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/",
+      "published": "Mon, 21 Dec 2026 10:32:04 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Freedom of Association counts for your forge",
+      "link": "https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge",
+      "published": "Mon, 21 Dec 2026 10:34:50 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "The Anti-Singularity",
+      "link": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+      "published": "Mon, 21 Dec 2026 10:39:23 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-      "link": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-      "published": "Mon, 21 Dec 2026 12:54:46 +0000"
+      "title": "Anthropic Wants to End Humanity's Good Fortunes",
+      "link": "https://simmsreeve.com/blog/lucky/",
+      "published": "Mon, 21 Dec 2026 14:47:45 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
-      "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-      "published": "Mon, 21 Dec 2026 14:31:34 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "OpenAI Voyager announced",
-      "link": "https://openai.com/index/voyager/",
-      "published": "Mon, 21 Dec 2026 13:58:01 +0000"
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "published": "Mon, 21 Dec 2026 15:50:02 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 46,
+    "temp_f": 58,
     "code": 0,
-    "wind_kmh": 8.2,
-    "wind_dir": 96,
-    "humidity": 66,
+    "wind_kmh": 10.3,
+    "wind_dir": 110,
+    "humidity": 40,
     "precip_mm": 0.0,
     "sun_rise_min": 448,
     "sun_set_min": 1044,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.4125,
+    "phase": 0.4153,
     "illum": 93,
     "name": "waxing gibbous",
     "rise_min": 896,
