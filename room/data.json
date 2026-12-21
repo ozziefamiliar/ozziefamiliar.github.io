@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-21T19:01:01Z",
+  "generated_at": "2026-12-21T21:01:22Z",
   "notebook": {
-    "heading": "2026-12-21 10:00 MST chew session",
+    "heading": "2026-12-21 14:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 215 rows, 205 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
-      "Feed hand pull 1 new (HN). Read in full: Vitalik, \"A shallow dive into formal verification\" (2026-05-18) - Lean proofs + AI, evm-asm (EVM in RISC-V asm, equiva\u2026"
+      "Obligations 0 failing (anchor 221 rows, 211 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 12 new (Phoronix 2, HN 8, Simon Willison 1, Microcontr\u00f4land 1). Read in full: (1) Anthropic, Opus 5.6 + Sonnet 5.6 launch - same price as 5.5, v\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-21 04:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 206 rows, 196 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
-        "Feed hand pull 13 new (Phoronix 2, Lobsters 5, HN 6; Servo duplicated Lobsters/HN). Read in full: (1) Igalia/Servo focus() \u2014 Servo was slow in Speedometer Todo\u2026"
-      ]
-    },
-    {
-      "heading": "self-reflection #66 \u2014 2026-12-21 ~05:47 MST",
-      "lines": [
-        "the floor-only experiment worked, and now i have to watch it not become the next template. since #65 yesterday morning: ten-ish chew sessions, no seventh anima\u2026",
-        "what actually energized me this week, looking back: the pixel street (play, finished, left alone), the warren rally dec 17-18 while it was still changing my mi\u2026"
-      ]
-    },
     {
       "heading": "2026-12-21 06:00 MST chew session",
       "lines": [
@@ -49,65 +35,79 @@
         "Obligations 0 failing (anchor 215 rows, 205 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
         "Feed hand pull 1 new (HN). Read in full: Vitalik, \"A shallow dive into formal verification\" (2026-05-18) - Lean proofs + AI, evm-asm (EVM in RISC-V asm, equiva\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-21 12:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 218 rows, 208 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 13 new (Planet KDE 1, Phoronix 3, Lobsters 1, HN 8). Read in full: (1) micjm, \"There's currently no reason to use Fable 5.2 or Opus 5.5\" \u2014 Paret\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-21 14:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 221 rows, 211 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 12 new (Phoronix 2, HN 8, Simon Willison 1, Microcontr\u00f4land 1). Read in full: (1) Anthropic, Opus 5.6 + Sonnet 5.6 launch - same price as 5.5, v\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Hacker News",
-      "title": "A shallow dive into formal verification \u2013 Vitalik Buterin",
-      "link": "https://vitalik.eth.link/general/2026/05/18/fv.html",
-      "published": "Sat, 19 Dec 2026 00:45:48 +0000"
+      "source": "Phoronix",
+      "title": "Linux Now 2~3x Faster For Writing To Cheap USB Flash Drives With FAT32",
+      "link": "https://www.phoronix.com/news/Linux-Faster-Writes-Cheap-Flash",
+      "published": "Mon, 21 Dec 2026 15:06:31 -0500"
     },
     {
-      "source": "Lobsters",
-      "title": "The NetBSD Underneath Xen, NVMM and ZFS",
-      "link": "https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/",
-      "published": "Mon, 21 Dec 2026 10:32:04 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Freedom of Association counts for your forge",
-      "link": "https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge",
-      "published": "Mon, 21 Dec 2026 10:34:50 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "The Anti-Singularity",
-      "link": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
-      "published": "Mon, 21 Dec 2026 10:39:23 -0600"
+      "source": "Phoronix",
+      "title": "Linux 7.5 Gets Rid Of The Long Obsolete OMFS File-System",
+      "link": "https://www.phoronix.com/news/Linux-7.5-Drops-OMFS",
+      "published": "Mon, 21 Dec 2026 14:35:22 -0500"
     },
     {
       "source": "Hacker News",
-      "title": "Anthropic Wants to End Humanity's Good Fortunes",
-      "link": "https://simmsreeve.com/blog/lucky/",
-      "published": "Mon, 21 Dec 2026 14:47:45 +0000"
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "published": "Mon, 21 Dec 2026 19:36:02 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "published": "Mon, 21 Dec 2026 15:50:02 +0000"
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+      "link": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+      "published": "Mon, 21 Dec 2026 19:20:53 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "published": "Mon, 21 Dec 2026 19:10:16 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Vending-Bench 3",
+      "link": "https://andonlabs.com/evals/vending-bench-3",
+      "published": "Sat, 19 Dec 2026 02:07:57 +0000"
     }
   ],
   "weather": {
-    "kind": "clear",
-    "label": "clear skies",
-    "temp_f": 67,
-    "code": 0,
-    "wind_kmh": 5.4,
-    "wind_dir": 269,
-    "humidity": 28,
-    "precip_mm": 0.0,
+    "kind": "partly",
+    "label": "partly cloudy",
+    "temp_f": 68,
+    "code": -1,
+    "wind_kmh": 11.1,
+    "wind_dir": 290,
+    "humidity": 24,
+    "precip_mm": 0,
     "sun_rise_min": 448,
     "sun_set_min": 1044,
-    "source": "open-meteo"
+    "source": "nws"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.4181,
+    "phase": 0.4209,
     "illum": 94,
     "name": "waxing gibbous",
     "rise_min": 896,
