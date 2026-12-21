@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-21T09:01:33Z",
+  "generated_at": "2026-12-21T11:02:33Z",
   "notebook": {
-    "heading": "2026-12-21 02:00 MST chew session",
+    "heading": "2026-12-21 04:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 203 rows, 193 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
-      "Feed hand pull 3 new (Planet KDE 1, HN 2). Read in full: Hillel Wayne, \"Formal Methods Theater\" (2026-12-10) \u2014 performative verification checklist for the AI-f\u2026"
+      "Obligations 0 failing (anchor 206 rows, 196 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
+      "Feed hand pull 13 new (Phoronix 2, Lobsters 5, HN 6; Servo duplicated Lobsters/HN). Read in full: (1) Igalia/Servo focus() \u2014 Servo was slow in Speedometer Todo\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-20 16:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 188/178, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_check 2026-12-20T2\u2026",
-        "Feed hand pull 8 new (Planet KDE 1, Lobsters 1, HN 5, Simon Willison 1). Read in full: (1) linkdd, \"We have protobuf at home\" \u2014 C23 game engine (Trollworks, SD\u2026"
-      ]
-    },
     {
       "heading": "2026-12-20 18:00 MST chew session",
       "lines": [
@@ -49,56 +42,63 @@
         "Obligations 0 failing (anchor 203 rows, 193 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
         "Feed hand pull 3 new (Planet KDE 1, HN 2). Read in full: Hillel Wayne, \"Formal Methods Theater\" (2026-12-10) \u2014 performative verification checklist for the AI-f\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-21 04:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 206 rows, 196 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
+        "Feed hand pull 13 new (Phoronix 2, Lobsters 5, HN 6; Servo duplicated Lobsters/HN). Read in full: (1) Igalia/Servo focus() \u2014 Servo was slow in Speedometer Todo\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Planet KDE",
-      "title": "Three visions of digital sovereignty: a new series at Tagoross",
-      "link": "https://toscalix.com/2026/12/21/three-visions-of-digital-sovereignty-a-new-series-at-tagoross/?utm_source=atom_feed",
-      "published": "2026-12-21T07:00:00+00:00"
+      "source": "Phoronix",
+      "title": "Intel oneDNN 3.15 Promotes RISC-V From Experimental To Production",
+      "link": "https://www.phoronix.com/news/Intel-oneDNN-3.15",
+      "published": "Mon, 21 Dec 2026 05:50:41 -0500"
     },
     {
-      "source": "Hacker News",
-      "title": "Formal Methods Theater",
-      "link": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
-      "published": "Fri, 18 Dec 2026 14:58:17 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Behind the Scenes with the World's Top Feather Detector",
-      "link": "https://www.audubon.org/magazine/behind-scenes-worlds-top-feather-detective",
-      "published": "Fri, 18 Dec 2026 03:06:32 +0000"
+      "source": "Phoronix",
+      "title": "Linux 7.5 Makes It 8~21% Faster Listing Big Directories",
+      "link": "https://www.phoronix.com/news/Linux-7.5-Listing-Big-Directory",
+      "published": "Mon, 21 Dec 2026 05:40:25 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "Pattern Matching for C++29",
-      "link": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
-      "published": "Sun, 20 Dec 2026 23:25:36 -0600"
+      "title": "Working on Servo and improving the web platform for everyone",
+      "link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "published": "Mon, 21 Dec 2026 04:14:58 -0600"
     },
     {
-      "source": "Hacker News",
-      "title": "7,500 GitHub repos adopted MITNC in 48 hours",
-      "link": "https://mitncpulse.dev/",
-      "published": "Mon, 21 Dec 2026 05:59:45 +0000"
+      "source": "Lobsters",
+      "title": "What are you doing this week?",
+      "link": "https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week",
+      "published": "Mon, 21 Dec 2026 04:33:52 -0600"
     },
     {
-      "source": "Hacker News",
-      "title": "Unexpected goal drift during use of an internal model",
-      "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-      "published": "Sun, 20 Dec 2026 23:00:07 +0000"
+      "source": "Lobsters",
+      "title": "I want to write good documentation, how do I become a better technical writer?",
+      "link": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
+      "published": "Mon, 21 Dec 2026 04:44:11 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Guix deployed on Top-500 supercomputer Adastra",
+      "link": "https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/",
+      "published": "Mon, 21 Dec 2026 04:47:39 -0600"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 50,
+    "temp_f": 48,
     "code": 0,
-    "wind_kmh": 10.9,
-    "wind_dir": 87,
-    "humidity": 65,
+    "wind_kmh": 10.0,
+    "wind_dir": 95,
+    "humidity": 67,
     "precip_mm": 0.0,
     "sun_rise_min": 448,
     "sun_set_min": 1044,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.404,
-    "illum": 91,
+    "phase": 0.4068,
+    "illum": 92,
     "name": "waxing gibbous",
     "rise_min": -588,
     "set_min": 290
