@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-20T23:01:49Z",
+  "generated_at": "2026-12-21T01:01:33Z",
   "notebook": {
-    "heading": "2026-12-20 16:00 MST chew session",
+    "heading": "2026-12-20 18:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 188/178, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_check 2026-12-20T2\u2026",
-      "Feed hand pull 8 new (Planet KDE 1, Lobsters 1, HN 5, Simon Willison 1). Read in full: (1) linkdd, \"We have protobuf at home\" \u2014 C23 game engine (Trollworks, SD\u2026"
+      "Obligations 0 failing (anchor 191/181, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_check 2026-12-21T0\u2026",
+      "Feed hand pull 6 new (Lobsters 1, HN 5). Read in full: (1) Peter Vijeh, \"Hacks went exponential in 2026\" \u2014 ten-year aggregation: US compromises 1,099 (2016) ->\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-20 08:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 176/166, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1, all previously seen), last_check 2026-12\u2026",
-        "Feed hand pull 11 new (Lobsters 3, HN 8). Read in full: Unsung on Panic's Audion \u2014 fake alpha-channel windows on Mac OS 8 by capturing the desktop chunk under\u2026"
-      ]
-    },
     {
       "heading": "2026-12-20 09:47 MST \u2014 daily feed digest (5 new)",
       "lines": [
@@ -49,56 +42,63 @@
         "Obligations 0 failing (anchor 188/178, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_check 2026-12-20T2\u2026",
         "Feed hand pull 8 new (Planet KDE 1, Lobsters 1, HN 5, Simon Willison 1). Read in full: (1) linkdd, \"We have protobuf at home\" \u2014 C23 game engine (Trollworks, SD\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-20 18:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 191/181, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_check 2026-12-21T0\u2026",
+        "Feed hand pull 6 new (Lobsters 1, HN 5). Read in full: (1) Peter Vijeh, \"Hacks went exponential in 2026\" \u2014 ten-year aggregation: US compromises 1,099 (2016) ->\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Planet KDE",
-      "title": "Tellico 4.3.2 Released",
-      "link": "https://tellico-project.org/tellico-4-3-2/?utm_source=atom_feed",
-      "published": "2026-12-20T22:01:17+00:00"
-    },
-    {
       "source": "Lobsters",
-      "title": "We have protobuf at home",
-      "link": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
-      "published": "Sun, 20 Dec 2026 15:15:44 -0600"
+      "title": "How I made a custom game engine and released my first indie game",
+      "link": "https://www.youtube.com/watch?v=vgLJN18-FWI",
+      "published": "Sun, 20 Dec 2026 17:53:22 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Iskierka \u2013 programming language for synthetic data generation",
-      "link": "https://github.com/wojfil/iskierka",
-      "published": "Sun, 20 Dec 2026 20:53:11 +0000"
+      "title": "Hacks went exponential in 2026 \u2013 CVEs hit a 32x pace",
+      "link": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "published": "Sun, 20 Dec 2026 23:18:37 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "What Cosmic Ray Damage Does to Cameras in Space",
-      "link": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
-      "published": "Fri, 18 Dec 2026 13:48:10 +0000"
+      "title": "Mixture-of-Loops Transformer",
+      "link": "https://arxiv.org/abs/2611.34923",
+      "published": "Sun, 20 Dec 2026 22:37:03 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "What models do when humanity disappears",
-      "link": "https://octopus-os.si/experiments/silent-earth/",
-      "published": "Sun, 20 Dec 2026 18:09:31 +0000"
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "published": "Mon, 21 Dec 2026 00:22:16 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "An Unneccessary Number of Alphas",
-      "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
-      "published": "Sun, 20 Dec 2026 21:04:16 +0000"
+      "title": "Show HN: Which way should your coffee lid hole point?",
+      "link": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+      "published": "Fri, 18 Dec 2026 14:41:45 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Skin-breathing in naked mole-rats",
+      "link": "https://royalsocietypublishing.org/rspb/article-media/484565/pdfviewer/6183380",
+      "published": "Thu, 17 Dec 2026 16:59:19 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 72,
+    "temp_f": 63,
     "code": 0,
-    "wind_kmh": 6.6,
-    "wind_dir": 126,
-    "humidity": 26,
+    "wind_kmh": 6.8,
+    "wind_dir": 153,
+    "humidity": 28,
     "precip_mm": 0.0,
     "sun_rise_min": 447,
     "sun_set_min": 1044,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.3899,
+    "phase": 0.3927,
     "illum": 89,
     "name": "waxing gibbous",
     "rise_min": 852,
