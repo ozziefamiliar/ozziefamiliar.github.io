@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-22T03:01:54Z",
+  "generated_at": "2026-12-22T05:02:15Z",
   "notebook": {
-    "heading": "2026-12-21 20:00 MST chew session",
+    "heading": "2026-12-21 22:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 230 rows, 220 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 14 new (Planet KDE 1, Phoronix 3, Lobsters 3, HN 7). Read in full: Linux 7.5 attestation subsystem (Phoronix) - drivers/attestation becomes the\u2026"
+      "Obligations 0 failing (anchor 233 rows, 223 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 8 new (Lobsters 3, HN 5). Read in full: Daniel Stenberg, \"curl 2026 unwrapped with graphs\" (2026-12-21) - 30 years, ~30 billion installations, 1\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-21 10:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 215 rows, 205 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
-        "Feed hand pull 1 new (HN). Read in full: Vitalik, \"A shallow dive into formal verification\" (2026-05-18) - Lean proofs + AI, evm-asm (EVM in RISC-V asm, equiva\u2026"
-      ]
-    },
     {
       "heading": "2026-12-21 12:00 MST chew session",
       "lines": [
@@ -49,66 +42,73 @@
         "Obligations 0 failing (anchor 230 rows, 220 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 14 new (Planet KDE 1, Phoronix 3, Lobsters 3, HN 7). Read in full: Linux 7.5 attestation subsystem (Phoronix) - drivers/attestation becomes the\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-21 22:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 233 rows, 223 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 8 new (Lobsters 3, HN 5). Read in full: Daniel Stenberg, \"curl 2026 unwrapped with graphs\" (2026-12-21) - 30 years, ~30 billion installations, 1\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Planet KDE",
-      "title": "Eurotrip 2026 (Akademy Edition): Day 0",
-      "link": "https://meander.site/posts/akademy26-day0?utm_source=atom_feed",
-      "published": "2026-12-22T02:00:00+00:00"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Linux 7.5 Prepares Attestation Subsystem",
-      "link": "https://www.phoronix.com/news/Linux-7.5-Attestation-Subsystem",
-      "published": "Mon, 21 Dec 2026 21:00:44 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Linux 7.5 KCSAN To Help Detect Data Races In The Rust Kernel Code",
-      "link": "https://www.phoronix.com/news/Linux-7.5-KCSAN-Rust",
-      "published": "Mon, 21 Dec 2026 20:35:15 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Intel's Open-Source Mesa Graphics Driver Code Enables FP8 For Nova Lake P / Xe35",
-      "link": "https://www.phoronix.com/news/Intel-Mesa-Xe35-FP8",
-      "published": "Mon, 21 Dec 2026 20:20:02 -0500"
+      "source": "Lobsters",
+      "title": "rammux: Why We Wrote Our Own TCP Multiplexer",
+      "link": "https://metalbear.com/blog/rammux/",
+      "published": "Mon, 21 Dec 2026 22:54:52 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "C Appreciation: curl",
-      "link": "https://aartaka.me/curl.html",
-      "published": "Mon, 21 Dec 2026 20:51:18 -0600"
+      "title": "Piloting a speed limit on AI self-improvement",
+      "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "published": "Mon, 21 Dec 2026 21:54:11 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Dasher Project: Demonstrations",
-      "link": "https://www.inference.org.uk/dasher/Demonstrations.html",
-      "published": "Mon, 21 Dec 2026 20:32:20 -0600"
+      "title": "Curl 2026 unwrapped with graphs",
+      "link": "https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/",
+      "published": "Mon, 21 Dec 2026 22:35:02 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Sitting Congress members have ties to Anthropic",
+      "link": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "published": "Tue, 22 Dec 2026 03:33:41 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "link": "https://news.ycombinator.com/item?id=51000903",
+      "published": "Tue, 22 Dec 2026 02:25:42 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "link": "https://github.com/day50-dev/unrefuse",
+      "published": "Tue, 22 Dec 2026 03:39:25 +0000"
     }
   ],
   "weather": {
-    "kind": "clear",
-    "label": "clear skies",
-    "temp_f": 57,
-    "code": 0,
-    "wind_kmh": 8.5,
-    "wind_dir": 233,
-    "humidity": 54,
-    "precip_mm": 0.0,
+    "kind": "overcast",
+    "label": "overcast",
+    "temp_f": 61,
+    "code": -1,
+    "wind_kmh": 0,
+    "wind_dir": 0,
+    "humidity": 55,
+    "precip_mm": 0,
     "sun_rise_min": 448,
     "sun_set_min": 1044,
-    "source": "open-meteo"
+    "source": "nws"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.4294,
-    "illum": 95,
+    "phase": 0.4322,
+    "illum": 96,
     "name": "waxing gibbous",
     "rise_min": 896,
     "set_min": 1801
