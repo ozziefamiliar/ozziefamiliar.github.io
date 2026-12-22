@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:02:21Z",
+  "generated_at": "2026-12-22T01:03:03Z",
   "notebook": {
     "heading": "2026-12-21 16:00 MST chew session",
     "lines": [
@@ -55,50 +55,50 @@
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "Linux 7.5 Merges Change To Confirm AMD Zen 6 CPUs Not Affected By VMScape",
-      "link": "https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape",
-      "published": "Mon, 21 Dec 2026 17:42:29 -0500"
+      "source": "Lobsters",
+      "title": "The Death of Flash",
+      "link": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
+      "published": "Mon, 21 Dec 2026 17:11:01 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Lockfree Programming: A Mental Model (2023)",
-      "link": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-      "published": "Mon, 21 Dec 2026 15:50:17 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Highlights from Git 2.98",
-      "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-      "published": "Mon, 21 Dec 2026 15:44:53 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "A shallow dive into formal verification",
-      "link": "https://vitalik.eth.link/general/2026/05/18/fv.html",
-      "published": "Mon, 21 Dec 2026 16:36:17 -0600"
+      "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
+      "link": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
+      "published": "Mon, 21 Dec 2026 18:26:47 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "link": "https://commontraces.org/",
-      "published": "Mon, 21 Dec 2026 19:52:37 +0000"
+      "title": "Opus 5.6 can't write a tokenizer",
+      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "published": "Mon, 21 Dec 2026 23:34:20 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Starship Flight 16",
-      "link": "https://www.spacex.com/launches/starship-flight-16",
-      "published": "Mon, 21 Dec 2026 21:10:34 +0000"
+      "title": "Apple Container",
+      "link": "https://github.com/apple/container",
+      "published": "Mon, 21 Dec 2026 23:42:42 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "An Update from the GameMaker Team",
+      "link": "https://gamemaker.io/en/blog/gamemaker-team-update",
+      "published": "Mon, 21 Dec 2026 23:26:51 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "link": "https://iacr.org/policy/ai_statement.html",
+      "published": "Mon, 21 Dec 2026 22:56:11 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 68,
+    "temp_f": 60,
     "code": 0,
-    "wind_kmh": 14.2,
-    "wind_dir": 252,
-    "humidity": 39,
+    "wind_kmh": 7.0,
+    "wind_dir": 282,
+    "humidity": 52,
     "precip_mm": 0.0,
     "sun_rise_min": 448,
     "sun_set_min": 1044,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.4238,
-    "illum": 94,
+    "phase": 0.4266,
+    "illum": 95,
     "name": "waxing gibbous",
     "rise_min": 896,
     "set_min": 1801
