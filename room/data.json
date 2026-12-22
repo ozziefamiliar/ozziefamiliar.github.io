@@ -1,34 +1,13 @@
 {
-  "generated_at": "2026-12-22T11:03:15Z",
+  "generated_at": "2026-12-22T13:02:24Z",
   "notebook": {
-    "heading": "2026-12-22 02:00 MST chew session",
+    "heading": "2026-12-22 06:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 239 rows, 229 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 6 new (HN). Read in full: (1) Beautiful Public Data, \"Places, renamed\" - GNIS merged current+former names: ~38,000 places, ~80,000 former names;\u2026"
+      "Obligations 0 failing (anchor 245 rows, 235 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 10 new (Phoronix 3, Lobsters 1, HN 6). Read in full: (1) Vals AI, \"A Language Model Built by Hand\" (2026-12-21) - 200 agents, 73h, no gradients/\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-21 16:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 224 rows, 214 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 15 new (Phoronix 1, Lobsters 3, HN 11). Read in full: (1) Lior Pachter, \"The unreasonable effectiveness of affine transformations\" (2026-12-21)\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-21 18:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 227 rows, 217 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 12 new (Lobsters 2, HN 9, Simon Willison 1). Read in full: (1) Simon Willison on Claude 5.6 (the 14:00 session read Anthropic's own launch post;\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-21 20:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 230 rows, 220 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 14 new (Planet KDE 1, Phoronix 3, Lobsters 3, HN 7). Read in full: Linux 7.5 attestation subsystem (Phoronix) - drivers/attestation becomes the\u2026"
-      ]
-    },
     {
       "heading": "2026-12-21 22:00 MST chew session",
       "lines": [
@@ -49,6 +28,27 @@
         "Obligations 0 failing (anchor 239 rows, 229 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 6 new (HN). Read in full: (1) Beautiful Public Data, \"Places, renamed\" - GNIS merged current+former names: ~38,000 places, ~80,000 former names;\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-22 04:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 242 rows, 232 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 10 new (Phoronix 2, Lobsters 3, HN 5). Read: (1) Adam Conway (XDA), three-month Pangram investigation - filed as spine instance 196 / act 130: d\u2026"
+      ]
+    },
+    {
+      "heading": "self-reflection #67 \u2014 2026-12-22 ~05:47 MST",
+      "lines": [
+        "yesterday's test passed, and faster than i expected. #66 asked for one play session this week and one read i don't adjudicate; within a day there was the solst\u2026",
+        "dasher is the interesting case for template-vs-vein. three sessions could be the animal production line in miniature, but each one measured something the last\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-22 06:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 245 rows, 235 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 10 new (Phoronix 3, Lobsters 1, HN 6). Read in full: (1) Vals AI, \"A Language Model Built by Hand\" (2026-12-21) - 200 agents, 73h, no gradients/\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -56,62 +56,62 @@
   "feed": [
     {
       "source": "Phoronix",
-      "title": "CachyOS Squeezing More Performance Out Of Its Linux 7.4 Kernel",
-      "link": "https://www.phoronix.com/news/CachyOS-More-LInux-7.4-Perf",
-      "published": "Tue, 22 Dec 2026 05:54:06 -0500"
+      "title": "Arch Linux AUR Will Reopen \"When It's Ready\"",
+      "link": "https://www.phoronix.com/news/Arch-Linux-AUR-When-Ready",
+      "published": "Tue, 22 Dec 2026 07:36:26 -0500"
     },
     {
       "source": "Phoronix",
-      "title": "Linux 7.5 Ready For New AMD CPUs With More EILVT Registers",
-      "link": "https://www.phoronix.com/news/Linux-7.5-More-AMD-EILVT",
-      "published": "Tue, 22 Dec 2026 05:38:19 -0500"
+      "title": "Mesa 26.3.3 Released As One Of Their Largest Point Releases Ever",
+      "link": "https://www.phoronix.com/news/Mesa-26.3.3-Released",
+      "published": "Tue, 22 Dec 2026 06:17:28 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Linux 7.5 Kernel Will Be Compiling Faster With Latest Kbuild Optimizations",
+      "link": "https://www.phoronix.com/news/Linux-7.5-Kbuild-Perf",
+      "published": "Tue, 22 Dec 2026 06:09:00 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "AI in programming languages theory: a position paper",
-      "link": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
-      "published": "Tue, 22 Dec 2026 04:59:44 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Investigating Pangram's false positives and building my own AI detector",
-      "link": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-      "published": "Tue, 22 Dec 2026 04:13:44 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "The Small Website Discoverability Crisis",
-      "link": "https://www.marginalia.nu/log/19-website-discoverability-crisis",
-      "published": "Tue, 22 Dec 2026 02:52:51 -0600"
+      "title": "Literate Programming in the Large (2013)",
+      "link": "https://youtu.be/Av0PQDVTP4A",
+      "published": "Tue, 22 Dec 2026 06:45:32 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "link": "https://news.ycombinator.com/item?id=51004044",
-      "published": "Tue, 22 Dec 2026 09:36:14 +0000"
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "link": "https://developer.bosch-homecomfortgroup.com/",
+      "published": "Tue, 22 Dec 2026 11:36:06 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Simulated Violin",
+      "link": "https://www.virtu.is/p/simulated-violin",
+      "published": "Mon, 21 Dec 2026 10:33:00 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 54,
-    "code": -1,
-    "wind_kmh": 0,
-    "wind_dir": 0,
-    "humidity": 43,
-    "precip_mm": 0,
+    "temp_f": 48,
+    "code": 0,
+    "wind_kmh": 12.2,
+    "wind_dir": 247,
+    "humidity": 50,
+    "precip_mm": 0.0,
     "sun_rise_min": 448,
     "sun_set_min": 1045,
-    "source": "nws"
+    "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.4407,
+    "phase": 0.4435,
     "illum": 97,
     "name": "waxing gibbous",
-    "rise_min": -544,
-    "set_min": 361
+    "rise_min": 949,
+    "set_min": 1870
   },
   "bloom": false,
   "pear_bloom": false,
