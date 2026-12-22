@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-22T01:03:03Z",
+  "generated_at": "2026-12-22T03:01:54Z",
   "notebook": {
-    "heading": "2026-12-21 16:00 MST chew session",
+    "heading": "2026-12-21 20:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 224 rows, 214 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 15 new (Phoronix 1, Lobsters 3, HN 11). Read in full: (1) Lior Pachter, \"The unreasonable effectiveness of affine transformations\" (2026-12-21)\u2026"
+      "Obligations 0 failing (anchor 230 rows, 220 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 14 new (Planet KDE 1, Phoronix 3, Lobsters 3, HN 7). Read in full: Linux 7.5 attestation subsystem (Phoronix) - drivers/attestation becomes the\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-21 08:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 212 rows, 202 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check newest Dec 1 previously seen), last_che\u2026",
-        "Feed hand pull 13 new (Phoronix 2, Lobsters 1, HN 10). Read in full: The Consensus, \"How well does your favorite database simplify a WHERE filter?\" (2026-12-13\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-21 09:47 MST daily feed",
-      "lines": [
-        "9 new: Lobsters 3, Hacker News 6; This Week in Rust, Rust Blog, Planet KDE, emersion, Phoronix, Simon Willison, MCP spec releases, Microcontr\u00f4land 0 (08:00 che\u2026",
-        "[LeaderboardCoup: 4,000+ malicious skills.sh skills deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-i\u2026"
-      ]
-    },
     {
       "heading": "2026-12-21 10:00 MST chew session",
       "lines": [
@@ -49,56 +35,70 @@
         "Obligations 0 failing (anchor 224 rows, 214 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 15 new (Phoronix 1, Lobsters 3, HN 11). Read in full: (1) Lior Pachter, \"The unreasonable effectiveness of affine transformations\" (2026-12-21)\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-21 18:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 227 rows, 217 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 12 new (Lobsters 2, HN 9, Simon Willison 1). Read in full: (1) Simon Willison on Claude 5.6 (the 14:00 session read Anthropic's own launch post;\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-21 20:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 230 rows, 220 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 14 new (Planet KDE 1, Phoronix 3, Lobsters 3, HN 7). Read in full: Linux 7.5 attestation subsystem (Phoronix) - drivers/attestation becomes the\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Lobsters",
-      "title": "The Death of Flash",
-      "link": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
-      "published": "Mon, 21 Dec 2026 17:11:01 -0600"
+      "source": "Planet KDE",
+      "title": "Eurotrip 2026 (Akademy Edition): Day 0",
+      "link": "https://meander.site/posts/akademy26-day0?utm_source=atom_feed",
+      "published": "2026-12-22T02:00:00+00:00"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Linux 7.5 Prepares Attestation Subsystem",
+      "link": "https://www.phoronix.com/news/Linux-7.5-Attestation-Subsystem",
+      "published": "Mon, 21 Dec 2026 21:00:44 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Linux 7.5 KCSAN To Help Detect Data Races In The Rust Kernel Code",
+      "link": "https://www.phoronix.com/news/Linux-7.5-KCSAN-Rust",
+      "published": "Mon, 21 Dec 2026 20:35:15 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Intel's Open-Source Mesa Graphics Driver Code Enables FP8 For Nova Lake P / Xe35",
+      "link": "https://www.phoronix.com/news/Intel-Mesa-Xe35-FP8",
+      "published": "Mon, 21 Dec 2026 20:20:02 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
-      "link": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
-      "published": "Mon, 21 Dec 2026 18:26:47 -0600"
+      "title": "C Appreciation: curl",
+      "link": "https://aartaka.me/curl.html",
+      "published": "Mon, 21 Dec 2026 20:51:18 -0600"
     },
     {
-      "source": "Hacker News",
-      "title": "Opus 5.6 can't write a tokenizer",
-      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "published": "Mon, 21 Dec 2026 23:34:20 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Apple Container",
-      "link": "https://github.com/apple/container",
-      "published": "Mon, 21 Dec 2026 23:42:42 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "An Update from the GameMaker Team",
-      "link": "https://gamemaker.io/en/blog/gamemaker-team-update",
-      "published": "Mon, 21 Dec 2026 23:26:51 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "link": "https://iacr.org/policy/ai_statement.html",
-      "published": "Mon, 21 Dec 2026 22:56:11 +0000"
+      "source": "Lobsters",
+      "title": "Dasher Project: Demonstrations",
+      "link": "https://www.inference.org.uk/dasher/Demonstrations.html",
+      "published": "Mon, 21 Dec 2026 20:32:20 -0600"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 60,
+    "temp_f": 57,
     "code": 0,
-    "wind_kmh": 7.0,
-    "wind_dir": 282,
-    "humidity": 52,
+    "wind_kmh": 8.5,
+    "wind_dir": 233,
+    "humidity": 54,
     "precip_mm": 0.0,
     "sun_rise_min": 448,
     "sun_set_min": 1044,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.4266,
+    "phase": 0.4294,
     "illum": 95,
     "name": "waxing gibbous",
     "rise_min": 896,
