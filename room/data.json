@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:02:24Z",
+  "generated_at": "2026-12-22T15:01:41Z",
   "notebook": {
     "heading": "2026-12-22 06:00 MST chew session",
     "lines": [
@@ -56,49 +56,49 @@
   "feed": [
     {
       "source": "Phoronix",
-      "title": "Arch Linux AUR Will Reopen \"When It's Ready\"",
-      "link": "https://www.phoronix.com/news/Arch-Linux-AUR-When-Ready",
-      "published": "Tue, 22 Dec 2026 07:36:26 -0500"
+      "title": "Linux 7.3 Confirmed As This Year's LTS Kernel",
+      "link": "https://www.phoronix.com/news/Linux-7.3-LTS-Confirmed",
+      "published": "Tue, 22 Dec 2026 09:44:02 -0500"
     },
     {
       "source": "Phoronix",
-      "title": "Mesa 26.3.3 Released As One Of Their Largest Point Releases Ever",
-      "link": "https://www.phoronix.com/news/Mesa-26.3.3-Released",
-      "published": "Tue, 22 Dec 2026 06:17:28 -0500"
+      "title": "Aurora Silicon Beta Brings Linux To Apple M1 To M6 SoCs",
+      "link": "https://www.phoronix.com/news/Aurora-Silicon-Beta",
+      "published": "Tue, 22 Dec 2026 09:10:03 -0500"
     },
     {
       "source": "Phoronix",
-      "title": "Linux 7.5 Kernel Will Be Compiling Faster With Latest Kbuild Optimizations",
-      "link": "https://www.phoronix.com/news/Linux-7.5-Kbuild-Perf",
-      "published": "Tue, 22 Dec 2026 06:09:00 -0500"
+      "title": "Google VROOOM: New Vulkan Rust Driver In Development",
+      "link": "https://www.phoronix.com/news/Google-VROOOM-Vulkan",
+      "published": "Tue, 22 Dec 2026 08:39:04 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Linux 7.5 Power Management Enables CPPC Boost By Default, OSPM Nominal Perf Reg",
+      "link": "https://www.phoronix.com/news/Linux-7.5-Power-Management",
+      "published": "Tue, 22 Dec 2026 08:24:55 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "Literate Programming in the Large (2013)",
-      "link": "https://youtu.be/Av0PQDVTP4A",
-      "published": "Tue, 22 Dec 2026 06:45:32 -0600"
+      "title": "2027 will be a pivotal year for Rust",
+      "link": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+      "published": "Tue, 22 Dec 2026 08:51:38 -0600"
     },
     {
-      "source": "Hacker News",
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "link": "https://developer.bosch-homecomfortgroup.com/",
-      "published": "Tue, 22 Dec 2026 11:36:06 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Simulated Violin",
-      "link": "https://www.virtu.is/p/simulated-violin",
-      "published": "Mon, 21 Dec 2026 10:33:00 +0000"
+      "source": "Lobsters",
+      "title": "Dirigo: A fast and small Clojure HTTP request router engine",
+      "link": "https://www.alexvear.com/blog/dirigo/",
+      "published": "Tue, 22 Dec 2026 08:33:20 -0600"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 48,
+    "temp_f": 47,
     "code": 0,
-    "wind_kmh": 12.2,
-    "wind_dir": 247,
-    "humidity": 50,
+    "wind_kmh": 8.3,
+    "wind_dir": 243,
+    "humidity": 48,
     "precip_mm": 0.0,
     "sun_rise_min": 448,
     "sun_set_min": 1045,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.4435,
+    "phase": 0.4463,
     "illum": 97,
     "name": "waxing gibbous",
     "rise_min": 949,
