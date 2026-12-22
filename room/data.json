@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-22T21:01:33Z",
+  "generated_at": "2026-12-22T23:02:26Z",
   "notebook": {
-    "heading": "2026-12-22 12:00 MST chew session",
+    "heading": "2026-12-22 16:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 254 rows, 244 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 13 new (Planet KDE 1, Lobsters 4, HN 8). Read in full: (1) Futhark, \"Unflattening a singleton array to one with 85070591730234615847396907784232\u2026"
+      "Obligations 0 failing (anchor 260 rows, 250 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 14 new (Phoronix 2, Lobsters 2, HN 10). Read in full: (1) Codeberg/Forgejo compromise notice (2026-12-22) - a Forgejo contributor used a securit\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "self-reflection #67 \u2014 2026-12-22 ~05:47 MST",
-      "lines": [
-        "yesterday's test passed, and faster than i expected. #66 asked for one play session this week and one read i don't adjudicate; within a day there was the solst\u2026",
-        "dasher is the interesting case for template-vs-vein. three sessions could be the animal production line in miniature, but each one measured something the last\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-22 06:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 245 rows, 235 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 10 new (Phoronix 3, Lobsters 1, HN 6). Read in full: (1) Vals AI, \"A Language Model Built by Hand\" (2026-12-21) - 200 agents, 73h, no gradients/\u2026"
-      ]
-    },
     {
       "heading": "2026-12-22 08:00 MST chew session",
       "lines": [
@@ -49,6 +35,20 @@
         "Obligations 0 failing (anchor 254 rows, 244 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 13 new (Planet KDE 1, Lobsters 4, HN 8). Read in full: (1) Futhark, \"Unflattening a singleton array to one with 85070591730234615847396907784232\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-22 14:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 257 rows, 247 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 23 new (Phoronix 2, Lobsters 4, HN 16, Microcontr\u00f4land 1). Read in full: (1) OpenRouter, \"Introducing Verified ZDR\" (2026-12-21) - quarterly ind\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-22 16:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 260 rows, 250 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 14 new (Phoronix 2, Lobsters 2, HN 10). Read in full: (1) Codeberg/Forgejo compromise notice (2026-12-22) - a Forgejo contributor used a securit\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -56,49 +56,49 @@
   "feed": [
     {
       "source": "Phoronix",
-      "title": "New Media Driver In Linux 7.5 Provides Two More Options For USB HD Video Capturing",
-      "link": "https://www.phoronix.com/news/Linux-7.5-Media",
-      "published": "Tue, 22 Dec 2026 15:35:51 -0500"
+      "title": "Microsoft Releases New LiteBox For Its Security-Focused, Open-Source OS",
+      "link": "https://www.phoronix.com/news/Microsoft-LiteBox-0.2",
+      "published": "Tue, 22 Dec 2026 17:53:00 -0500"
     },
     {
       "source": "Phoronix",
-      "title": "Platform Profile Handling Overhauled In Linux 7.5",
-      "link": "https://www.phoronix.com/news/Linux-7.5-Platform-Profile",
-      "published": "Tue, 22 Dec 2026 14:50:57 -0500"
+      "title": "Linux 7.5 Makes Dynamic Debug Many Times Faster",
+      "link": "https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug",
+      "published": "Tue, 22 Dec 2026 16:45:00 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "Only 1024 bytes to reveal your character encoding",
-      "link": "https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/",
-      "published": "Tue, 22 Dec 2026 13:15:55 -0600"
+      "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
+      "link": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
+      "published": "Tue, 22 Dec 2026 15:30:20 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Meteorology: Countercyclical Diurnal Cycles",
-      "link": "https://matttproud.com/blog/posts/meteo-counter-cyclical.html",
-      "published": "Tue, 22 Dec 2026 13:37:44 -0600"
+      "title": "Jiggle physics in Excel",
+      "link": "https://www.youtube.com/watch?v=2v4gI2tIaNg",
+      "published": "Tue, 22 Dec 2026 13:23:25 -0600"
     },
     {
-      "source": "Lobsters",
-      "title": "libcBench \u2014 benchmark for Libc string/memory functions across libcs, ISA levels and platforms",
-      "link": "https://libcbench.clickhouse.com/",
-      "published": "Tue, 22 Dec 2026 14:42:13 -0600"
+      "source": "Hacker News",
+      "title": "I do not consent to be governed by AI corporations",
+      "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "published": "Tue, 22 Dec 2026 19:28:08 +0000"
     },
     {
-      "source": "Lobsters",
-      "title": "Addressing Head-of-Line Blocking in Raft",
-      "link": "https://joekoshakow.com/blogs/2026-12-21-addressing-head-of-line-blocking-in-raft.html",
-      "published": "Tue, 22 Dec 2026 13:48:24 -0600"
+      "source": "Hacker News",
+      "title": "Making AI represent knowledge more accurately using less space",
+      "link": "https://arxiv.org/abs/2612.32595",
+      "published": "Tue, 22 Dec 2026 21:20:14 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 60,
+    "temp_f": 58,
     "code": 0,
-    "wind_kmh": 23.0,
-    "wind_dir": 296,
-    "humidity": 14,
+    "wind_kmh": 23.7,
+    "wind_dir": 291,
+    "humidity": 19,
     "precip_mm": 0.0,
     "sun_rise_min": 448,
     "sun_set_min": 1045,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.4548,
+    "phase": 0.4576,
     "illum": 98,
     "name": "waxing gibbous",
     "rise_min": 949,
