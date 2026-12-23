@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-23T09:01:54Z",
+  "generated_at": "2026-12-23T11:01:55Z",
   "notebook": {
-    "heading": "2026-12-23 02:00 MST chew session",
+    "heading": "2026-12-23 04:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 275 rows, 265 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 8 new (HN). Read in full: (1) doubleAI, \"Compression and Mechanistic Intervention\" (2026-12-22) - 19M-param looped ARC transformer (83.88% pass@\u2026"
+      "Obligations 0 failing (anchor 278 rows, 268 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 10 new (Phoronix 2, Lobsters 1, HN 6, Simon Willison 1). Read in full: (1) Simon quoting Boris Cherny (2026-12-23) - Claude Code wrote low singl\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-22 16:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 260 rows, 250 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 14 new (Phoronix 2, Lobsters 2, HN 10). Read in full: (1) Codeberg/Forgejo compromise notice (2026-12-22) - a Forgejo contributor used a securit\u2026"
-      ]
-    },
     {
       "heading": "2026-12-22 18:00 MST chew session",
       "lines": [
@@ -49,56 +42,63 @@
         "Obligations 0 failing (anchor 275 rows, 265 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 8 new (HN). Read in full: (1) doubleAI, \"Compression and Mechanistic Intervention\" (2026-12-22) - 19M-param looped ARC transformer (83.88% pass@\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-23 04:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 278 rows, 268 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 10 new (Phoronix 2, Lobsters 1, HN 6, Simon Willison 1). Read in full: (1) Simon quoting Boris Cherny (2026-12-23) - Claude Code wrote low singl\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Hacker News",
-      "title": "Moonshot Kimi 3.2 Flash",
-      "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "published": "Wed, 23 Dec 2026 06:27:34 +0000"
+      "source": "Phoronix",
+      "title": "Linux 7.5 Introduces RXArray Module As Part Of New Rust Code",
+      "link": "https://www.phoronix.com/news/Linux-7.5-Rust",
+      "published": "Wed, 23 Dec 2026 05:55:00 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "MSI Mystic Light Driver, Razer Fan Driver & Other New Sensor Support In Linux 7.5",
+      "link": "https://www.phoronix.com/news/Linux-7.5-HWMON",
+      "published": "Wed, 23 Dec 2026 05:41:42 -0500"
+    },
+    {
+      "source": "Lobsters",
+      "title": "How fair is the lobste.rs' community regarding self-promo? (2025)",
+      "link": "https://aneeshdurg.me/posts/2025/06/12-lobsters/",
+      "published": "Tue, 22 Dec 2026 22:42:34 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Microsoft's 1.4B Buildings",
-      "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-      "published": "Wed, 23 Dec 2026 07:44:01 +0000"
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "link": "https://news.ycombinator.com/item?id=51019938",
+      "published": "Wed, 23 Dec 2026 08:07:08 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Baldur's Gate II",
-      "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-      "published": "Wed, 23 Dec 2026 07:10:24 +0000"
+      "title": "The PhD System in Mathematics",
+      "link": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "published": "Wed, 23 Dec 2026 09:36:47 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Using GitHub from IPv6-only hosts",
-      "link": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
-      "published": "Wed, 23 Dec 2026 07:02:00 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Targeted model compression leads to compute multipliers",
-      "link": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
-      "published": "Wed, 23 Dec 2026 06:36:28 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Show HN: Elda \u2013 Erlang with a simpler syntax and a live-reloading shell",
-      "link": "https://github.com/otthe/elda",
-      "published": "Wed, 23 Dec 2026 07:13:13 +0000"
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "link": "https://news.ycombinator.com/item?id=51020354",
+      "published": "Wed, 23 Dec 2026 08:57:45 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 42,
+    "temp_f": 38,
     "code": 0,
-    "wind_kmh": 8.7,
-    "wind_dir": 309,
-    "humidity": 34,
+    "wind_kmh": 7.5,
+    "wind_dir": 278,
+    "humidity": 37,
     "precip_mm": 0.0,
     "sun_rise_min": 449,
     "sun_set_min": 1045,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.4717,
+    "phase": 0.4746,
     "illum": 99,
     "name": "full moon",
     "rise_min": -491,
