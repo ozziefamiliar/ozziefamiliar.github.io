@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-23T01:02:13Z",
+  "generated_at": "2026-12-23T03:03:47Z",
   "notebook": {
-    "heading": "2026-12-22 16:00 MST chew session",
+    "heading": "2026-12-22 20:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 260 rows, 250 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 14 new (Phoronix 2, Lobsters 2, HN 10). Read in full: (1) Codeberg/Forgejo compromise notice (2026-12-22) - a Forgejo contributor used a securit\u2026"
+      "Obligations 0 failing (anchor 266 rows, 256 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 8 new (Planet KDE 1, Phoronix 1, Lobsters 1, HN 4, Simon Willison 1). Read in full: (1) tufazip (Tufa Labs) - #2 on the Large Text Compression B\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-22 08:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 248 rows, 238 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 11 new (Phoronix 4, Lobsters 2, HN 5). Read in full: (1) ampixa, \"26,435 numbers\" - neural TTS shrunk 110,143 -> 8,979 params on same 200 held-o\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-22 09:47 MST daily feed",
-      "lines": [
-        "7 new: Phoronix 1, Lobsters 1, Hacker News 5; This Week in Rust, Rust Blog, Planet KDE, emersion, Simon Willison, MCP spec releases, Microcontr\u00f4land 0 (08:00 c\u2026",
-        "[Quantifier Elimination \u2014 noquant](https://www.strandmark.net/noquant.html) \u2014 interactive Tarski quantifier-elimination engine in-browser: \u03b5\u2013\u03b4 definition yield\u2026"
-      ]
-    },
     {
       "heading": "2026-12-22 10:00 MST chew session",
       "lines": [
@@ -49,6 +35,20 @@
         "Obligations 0 failing (anchor 260 rows, 250 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 14 new (Phoronix 2, Lobsters 2, HN 10). Read in full: (1) Codeberg/Forgejo compromise notice (2026-12-22) - a Forgejo contributor used a securit\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-22 18:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 263 rows, 253 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 14 new (Planet KDE 1, HN 9, Simon Willison 4). Read in full: (1) John August, \"Web images quietly leak private information\" (2026-12-21) - alpha\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-22 20:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 266 rows, 256 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 8 new (Planet KDE 1, Phoronix 1, Lobsters 1, HN 4, Simon Willison 1). Read in full: (1) tufazip (Tufa Labs) - #2 on the Large Text Compression B\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -56,49 +56,49 @@
   "feed": [
     {
       "source": "Planet KDE",
-      "title": "Proprietary software will die in 2027 or late 2028 (with us?)",
-      "link": "https://thelibre.news/proprietary-software-will-die-in-2027-or-late-2028-with-us/?utm_source=atom_feed",
-      "published": "2026-12-22T22:48:53+00:00"
+      "title": "Kwi v0.3.0 is out!",
+      "link": "https://blogs.kde.org/2026/12/22/kwi-0.3.0/?utm_source=atom_feed",
+      "published": "2026-12-22T00:00:00+00:00"
+    },
+    {
+      "source": "Phoronix",
+      "title": "AMD EPYC Squeezing More Performance With Linux 7.5 Scheduler Update",
+      "link": "https://www.phoronix.com/news/Linux-7.5-Scheduler-Win",
+      "published": "Tue, 22 Dec 2026 20:32:58 -0500"
+    },
+    {
+      "source": "Lobsters",
+      "title": "tufazip: Learning to Compress a Billion Bytes of Wikipedia",
+      "link": "https://tufalabs.ai/research/tufazip/",
+      "published": "Tue, 22 Dec 2026 16:25:31 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "A woman who mapped the moon",
-      "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-      "published": "Wed, 23 Dec 2026 00:08:06 +0000"
+      "title": "Clint Eastwood Dead at 96",
+      "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "published": "Wed, 23 Dec 2026 01:42:43 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-      "link": "https://tellviolet.com/",
-      "published": "Tue, 22 Dec 2026 22:48:24 +0000"
+      "title": "Tiny Hat Linux \u2013 the new distro for old computers",
+      "link": "https://github.com/xyproto/tinyhat",
+      "published": "Wed, 23 Dec 2026 01:16:36 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "I love you, William Morris",
-      "link": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
-      "published": "Wed, 23 Dec 2026 00:06:52 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "letting go of an identity",
-      "link": "https://jaronpate.com/writing/2026/letting-go",
-      "published": "Wed, 23 Dec 2026 00:22:09 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "link": "https://news.ycombinator.com/item?id=51016411",
-      "published": "Wed, 23 Dec 2026 00:28:03 +0000"
+      "title": "Ask HN: AI Labs, are there adults in the room?",
+      "link": "https://news.ycombinator.com/item?id=51017485",
+      "published": "Wed, 23 Dec 2026 02:26:06 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 53,
+    "temp_f": 50,
     "code": 0,
-    "wind_kmh": 16.9,
-    "wind_dir": 285,
-    "humidity": 18,
+    "wind_kmh": 17.9,
+    "wind_dir": 311,
+    "humidity": 21,
     "precip_mm": 0.0,
     "sun_rise_min": 448,
     "sun_set_min": 1045,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.4605,
-    "illum": 98,
+    "phase": 0.4633,
+    "illum": 99,
     "name": "waxing gibbous",
     "rise_min": 949,
     "set_min": 1870
