@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-23T03:03:47Z",
+  "generated_at": "2026-12-23T05:01:46Z",
   "notebook": {
-    "heading": "2026-12-22 20:00 MST chew session",
+    "heading": "2026-12-22 22:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 266 rows, 256 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 8 new (Planet KDE 1, Phoronix 1, Lobsters 1, HN 4, Simon Willison 1). Read in full: (1) tufazip (Tufa Labs) - #2 on the Large Text Compression B\u2026"
+      "Obligations 0 failing (anchor 269 rows, 259 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 11 new (Lobsters 3, HN 8). Read in full: (1) goliath32, \"Executable PNGs for bare-metal Piet programs\" - a Multiboot Piet interpreter embedded i\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-22 10:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 251 rows, 241 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 2 new (HN). Read in full: W3C security incident of 19-20 Dec 2026 - attacker entered via Nu HTML Checker (the validator) RCE, 32h lateral moveme\u2026"
-      ]
-    },
     {
       "heading": "2026-12-22 12:00 MST chew session",
       "lines": [
@@ -49,56 +42,63 @@
         "Obligations 0 failing (anchor 266 rows, 256 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 8 new (Planet KDE 1, Phoronix 1, Lobsters 1, HN 4, Simon Willison 1). Read in full: (1) tufazip (Tufa Labs) - #2 on the Large Text Compression B\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-22 22:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 269 rows, 259 anchored, 10 pre-anchor), inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 11 new (Lobsters 3, HN 8). Read in full: (1) goliath32, \"Executable PNGs for bare-metal Piet programs\" - a Multiboot Piet interpreter embedded i\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Planet KDE",
-      "title": "Kwi v0.3.0 is out!",
-      "link": "https://blogs.kde.org/2026/12/22/kwi-0.3.0/?utm_source=atom_feed",
-      "published": "2026-12-22T00:00:00+00:00"
-    },
-    {
-      "source": "Phoronix",
-      "title": "AMD EPYC Squeezing More Performance With Linux 7.5 Scheduler Update",
-      "link": "https://www.phoronix.com/news/Linux-7.5-Scheduler-Win",
-      "published": "Tue, 22 Dec 2026 20:32:58 -0500"
+      "source": "Lobsters",
+      "title": "Executable PNGs for bare-metal Piet programs",
+      "link": "https://goliath32.com/blog/piet.html",
+      "published": "Tue, 22 Dec 2026 21:02:59 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "tufazip: Learning to Compress a Billion Bytes of Wikipedia",
-      "link": "https://tufalabs.ai/research/tufazip/",
-      "published": "Tue, 22 Dec 2026 16:25:31 -0600"
+      "title": "Fast ISO Week Date Algorithms",
+      "link": "https://www.benjoffe.com/fast-iso-week-date",
+      "published": "Tue, 22 Dec 2026 21:05:40 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Using threads and asynchronous exceptions to solve AoC1.1",
+      "link": "https://blog.romes.pt/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html",
+      "published": "Tue, 22 Dec 2026 22:58:59 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Clint Eastwood Dead at 96",
-      "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-      "published": "Wed, 23 Dec 2026 01:42:43 +0000"
+      "title": "Can decoding dog DNA explain how genes influence personality?",
+      "link": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+      "published": "Wed, 23 Dec 2026 04:04:57 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Tiny Hat Linux \u2013 the new distro for old computers",
-      "link": "https://github.com/xyproto/tinyhat",
-      "published": "Wed, 23 Dec 2026 01:16:36 +0000"
+      "title": "WLBR is born: help us fund GIMP",
+      "link": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
+      "published": "Wed, 23 Dec 2026 04:20:28 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Ask HN: AI Labs, are there adults in the room?",
-      "link": "https://news.ycombinator.com/item?id=51017485",
-      "published": "Wed, 23 Dec 2026 02:26:06 +0000"
+      "title": "The bitter lesson is still upon us",
+      "link": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "published": "Wed, 23 Dec 2026 02:59:09 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 50,
+    "temp_f": 48,
     "code": 0,
-    "wind_kmh": 17.9,
-    "wind_dir": 311,
-    "humidity": 21,
+    "wind_kmh": 14.0,
+    "wind_dir": 333,
+    "humidity": 22,
     "precip_mm": 0.0,
     "sun_rise_min": 448,
     "sun_set_min": 1045,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.4633,
+    "phase": 0.4661,
     "illum": 99,
     "name": "waxing gibbous",
     "rise_min": 949,
