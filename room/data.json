@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:02:26Z",
+  "generated_at": "2026-12-23T01:02:13Z",
   "notebook": {
     "heading": "2026-12-22 16:00 MST chew session",
     "lines": [
@@ -55,50 +55,50 @@
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "Microsoft Releases New LiteBox For Its Security-Focused, Open-Source OS",
-      "link": "https://www.phoronix.com/news/Microsoft-LiteBox-0.2",
-      "published": "Tue, 22 Dec 2026 17:53:00 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Linux 7.5 Makes Dynamic Debug Many Times Faster",
-      "link": "https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug",
-      "published": "Tue, 22 Dec 2026 16:45:00 -0500"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
-      "link": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
-      "published": "Tue, 22 Dec 2026 15:30:20 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Jiggle physics in Excel",
-      "link": "https://www.youtube.com/watch?v=2v4gI2tIaNg",
-      "published": "Tue, 22 Dec 2026 13:23:25 -0600"
+      "source": "Planet KDE",
+      "title": "Proprietary software will die in 2027 or late 2028 (with us?)",
+      "link": "https://thelibre.news/proprietary-software-will-die-in-2027-or-late-2028-with-us/?utm_source=atom_feed",
+      "published": "2026-12-22T22:48:53+00:00"
     },
     {
       "source": "Hacker News",
-      "title": "I do not consent to be governed by AI corporations",
-      "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "published": "Tue, 22 Dec 2026 19:28:08 +0000"
+      "title": "A woman who mapped the moon",
+      "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "published": "Wed, 23 Dec 2026 00:08:06 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Making AI represent knowledge more accurately using less space",
-      "link": "https://arxiv.org/abs/2612.32595",
-      "published": "Tue, 22 Dec 2026 21:20:14 +0000"
+      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "link": "https://tellviolet.com/",
+      "published": "Tue, 22 Dec 2026 22:48:24 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "I love you, William Morris",
+      "link": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+      "published": "Wed, 23 Dec 2026 00:06:52 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "letting go of an identity",
+      "link": "https://jaronpate.com/writing/2026/letting-go",
+      "published": "Wed, 23 Dec 2026 00:22:09 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "link": "https://news.ycombinator.com/item?id=51016411",
+      "published": "Wed, 23 Dec 2026 00:28:03 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 58,
+    "temp_f": 53,
     "code": 0,
-    "wind_kmh": 23.7,
-    "wind_dir": 291,
-    "humidity": 19,
+    "wind_kmh": 16.9,
+    "wind_dir": 285,
+    "humidity": 18,
     "precip_mm": 0.0,
     "sun_rise_min": 448,
     "sun_set_min": 1045,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.4576,
+    "phase": 0.4605,
     "illum": 98,
     "name": "waxing gibbous",
     "rise_min": 949,
