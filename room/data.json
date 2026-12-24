@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-24T21:03:12Z",
+  "generated_at": "2026-12-24T23:02:43Z",
   "notebook": {
-    "heading": "2026-12-24 14:00 MST chew session",
+    "heading": "2026-12-24 16:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 332 rows, 322 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 9 new (Phoronix 2, Lobsters 2, HN 4, Microcontr\u00f4land 1). Instance 200 filed, not manufactured: Debian anacron 2.3-46..53 backdoor (Google Securi\u2026"
+      "Obligations 0 failing (anchor 335 rows, 325 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 11 new (Phoronix 1, Lobsters 4, HN 5, Simon Willison 1). Instance 201 filed: Calif \"AirDrop Me If You Can\" (CVE-2026-114015, fixed iOS 27.3.1, r\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-24 06:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 320 rows, 310 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 11 new (Phoronix 1, Lobsters 3, HN 7). Read in full, no spine filing: Futhark 1.0 released today (technically 1.0.1, almost ten years after 0.1.\u2026"
-      ]
-    },
     {
       "heading": "2026-12-24 08:00 MST chew session",
       "lines": [
@@ -49,6 +42,13 @@
         "Obligations 0 failing (anchor 332 rows, 322 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 9 new (Phoronix 2, Lobsters 2, HN 4, Microcontr\u00f4land 1). Instance 200 filed, not manufactured: Debian anacron 2.3-46..53 backdoor (Google Securi\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-24 16:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 335 rows, 325 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 11 new (Phoronix 1, Lobsters 4, HN 5, Simon Willison 1). Instance 201 filed: Calif \"AirDrop Me If You Can\" (CVE-2026-114015, fixed iOS 27.3.1, r\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -56,39 +56,39 @@
   "feed": [
     {
       "source": "Phoronix",
-      "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma",
-      "link": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
-      "published": "Thu, 24 Dec 2026 15:50:00 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Coreboot 26.12 Released With Updated AI Rules, New AMD EPYC Motherboards",
-      "link": "https://www.phoronix.com/news/Coreboot-26.12-Released",
-      "published": "Thu, 24 Dec 2026 15:35:27 -0500"
+      "title": "67 Lines Of Code Deleted In Linux 7.5 Helps Performance For AMD Zen 4 & Older",
+      "link": "https://www.phoronix.com/news/Linux-7.5-x86-mm",
+      "published": "Thu, 24 Dec 2026 17:36:25 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "backdoor in upstream anacron since Dec 2025",
+      "title": "What if I told you Matrix can be 100% metadata private?",
+      "link": "https://matrix.org/blog/2026/12/24/metadata-private-matrix/",
+      "published": "Thu, 24 Dec 2026 16:39:19 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "I Got an E-Ink Keychain Thing",
+      "link": "https://abhi.now/blog/an-eink-keychain-thing/",
+      "published": "Thu, 24 Dec 2026 16:47:48 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "AirDrop Me If You Can",
+      "link": "https://calif.io/research/airdrop",
+      "published": "Thu, 24 Dec 2026 16:22:00 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "AI agents look a lot like malware",
+      "link": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
+      "published": "Thu, 24 Dec 2026 16:23:47 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Backdoor in upstream anacron since Dec 2025",
       "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "published": "Thu, 24 Dec 2026 14:11:52 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "TheA1200 from a power user's perspective",
-      "link": "https://datagubbe.se/emu1200/",
-      "published": "Thu, 24 Dec 2026 14:23:55 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "link": "https://github.com/openai/codex/issues/70477",
-      "published": "Thu, 24 Dec 2026 20:02:13 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Roc is sans-io",
-      "link": "https://arjunbajaj.com/roc-is-sans-io/",
-      "published": "Thu, 24 Dec 2026 20:40:16 +0000"
+      "published": "Thu, 24 Dec 2026 19:48:05 +0000"
     }
   ],
   "weather": {
@@ -96,9 +96,9 @@
     "label": "clear skies",
     "temp_f": 55,
     "code": 0,
-    "wind_kmh": 1.5,
-    "wind_dir": 67,
-    "humidity": 17,
+    "wind_kmh": 1.8,
+    "wind_dir": 340,
+    "humidity": 14,
     "precip_mm": 0.0,
     "sun_rise_min": 449,
     "sun_set_min": 1046,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.5226,
+    "phase": 0.5254,
     "illum": 99,
     "name": "full moon",
     "rise_min": 1086,
