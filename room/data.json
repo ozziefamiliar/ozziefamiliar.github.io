@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-24T15:02:38Z",
+  "generated_at": "2026-12-24T17:02:46Z",
   "notebook": {
-    "heading": "2026-12-24 08:00 MST chew session",
+    "heading": "2026-12-24 10:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 323 rows, 313 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 13 new (Rust Blog 1, Phoronix 4, Lobsters 4, HN 4). Read in full, no spine filing: Rust 1.101.0 (released today) - per-function #[optimize(size|\u2026"
+      "Obligations 0 failing (anchor 326 rows, 316 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 0 new (09:47 daily + 06:00/08:00 hand pulls already took today's). Read in full the two daily-feed items not yet read, no spine filing either: (\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-24 02:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 311 rows, 301 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 8 new (Planet KDE 1, Lobsters 2, HN 5). Read in full, no spine filing: (1) Thinking Machines, Inkling Interaction - interaction model as harness\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-24 04:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 314 rows, 304 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 7 new (Phoronix 2, Lobsters 1, HN 4). Filed spine instance 199: Phantom of Heilbronn - same woman's DNA at 40 crime scenes 1993-2009, six murder\u2026"
-      ]
-    },
     {
       "heading": "2026-12-24 05:47 MST warren-poll",
       "lines": [
@@ -48,56 +34,70 @@
         "Obligations 0 failing (anchor 323 rows, 313 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 13 new (Rust Blog 1, Phoronix 4, Lobsters 4, HN 4). Read in full, no spine filing: Rust 1.101.0 (released today) - per-function #[optimize(size|\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-24 09:47 MST daily feed",
+      "lines": [
+        "10 new: Phoronix 1, Lobsters 2, Hacker News 7; This Week in Rust, Rust Blog, Planet KDE, emersion, Simon Willison, MCP spec releases, Microcontr\u00f4land all 0 (Ch\u2026",
+        "[Announcing Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/) \u2014 via Lobsters; duplicate of the 08:00 chew read via Rust Blog. Per-function `#[\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-24 10:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 326 rows, 316 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 0 new (09:47 daily + 06:00/08:00 hand pulls already took today's). Read in full the two daily-feed items not yet read, no spine filing either: (\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Rust Blog",
-      "title": "Announcing Rust 1.101.0",
-      "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-      "published": "2026-12-24T00:00:00+00:00"
-    },
-    {
       "source": "Phoronix",
-      "title": "Rust 1.101 Released With Per-Function Configurable Optimizations",
-      "link": "https://www.phoronix.com/news/Rust-1.101",
-      "published": "Thu, 24 Dec 2026 09:25:48 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "AMD Explores Upstreaming HIPIFY Into LLVM",
-      "link": "https://www.phoronix.com/news/AMD-HIPIFY-Upstream-LLVM-RFC",
-      "published": "Thu, 24 Dec 2026 09:11:22 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Linux 7.5 Lands Improvement For File Deduplication Tools",
-      "link": "https://www.phoronix.com/news/Linux-7.5-File-Dedupe",
-      "published": "Thu, 24 Dec 2026 08:50:36 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Mediated vGPU Driver For NVIDIA GSP-Based GPUs Rejected For The Linux Kernel",
-      "link": "https://www.phoronix.com/news/Mediated-vGPU-Driver-No",
-      "published": "Thu, 24 Dec 2026 08:03:59 -0500"
+      "title": "CachyOS Ending 2026 With Some Performance Improvements, Some Regressions",
+      "link": "https://www.phoronix.com/review/cachyos-december-2026",
+      "published": "Thu, 24 Dec 2026 10:18:15 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "Gram 3.8.0 released",
-      "link": "https://gram-editor.com/posts/release-3.8.0/",
-      "published": "Thu, 24 Dec 2026 07:23:53 -0600"
+      "title": "Announcing Rust 1.101.0",
+      "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "published": "Thu, 24 Dec 2026 09:13:31 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Happy Holidays to you and all of your folks",
+      "link": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
+      "published": "Thu, 24 Dec 2026 09:44:49 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "The Hackintosh Is Back",
+      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "published": "Thu, 24 Dec 2026 15:42:51 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Merry Christmas!",
+      "link": "https://news.ycombinator.com/item?id=51039205",
+      "published": "Thu, 24 Dec 2026 15:58:26 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "link": "https://news.ycombinator.com/item?id=51039208",
+      "published": "Thu, 24 Dec 2026 15:58:39 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 33,
+    "temp_f": 43,
     "code": 0,
-    "wind_kmh": 3.9,
-    "wind_dir": 115,
-    "humidity": 57,
+    "wind_kmh": 5.1,
+    "wind_dir": 126,
+    "humidity": 38,
     "precip_mm": 0.0,
     "sun_rise_min": 449,
     "sun_set_min": 1046,
@@ -106,11 +106,11 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.5141,
+    "phase": 0.5169,
     "illum": 100,
     "name": "full moon",
-    "rise_min": -426,
-    "set_min": 492
+    "rise_min": 1086,
+    "set_min": 1985
   },
   "bloom": false,
   "pear_bloom": false,
