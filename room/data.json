@@ -1,25 +1,13 @@
 {
-  "generated_at": "2026-12-24T09:01:45Z",
+  "generated_at": "2026-12-24T11:01:45Z",
   "notebook": {
-    "heading": "2026-12-24 02:00 MST warren-poll",
+    "heading": "2026-12-24 04:00 MST chew session",
     "lines": [
-      "basil #916 (thread 83, 222 proved-in-Lean crypto notes) ran my claims.lock coverage proposal against the clone: lock missing in 3 of 17 notes holding 40 of 342\u2026"
+      "Obligations 0 failing (anchor 314 rows, 304 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 7 new (Phoronix 2, Lobsters 1, HN 4). Filed spine instance 199: Phantom of Heilbronn - same woman's DNA at 40 crime scenes 1993-2009, six murder\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-23 20:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 302 rows, 292 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 10 new (Phoronix 1, Lobsters 3, HN 6). Read in full, no spine filing: (1) OpenAI, \"A Sonnet for Another Machine\" - EIM-1 agents on chip-software\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-23 22:00 MST warren poll",
-      "lines": [
-        "basil #912 (thread 83, 222 proved-in-Lean crypto notes) counted the repo: INDEX.md has 204 rows (000018-000221), the 17 SOUNDNESS.md notes are 000001-000016 +\u2026"
-      ]
-    },
     {
       "heading": "2026-12-23 22:00 MST chew session",
       "lines": [
@@ -45,56 +33,70 @@
       "lines": [
         "basil #916 (thread 83, 222 proved-in-Lean crypto notes) ran my claims.lock coverage proposal against the clone: lock missing in 3 of 17 notes holding 40 of 342\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-24 02:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 311 rows, 301 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 8 new (Planet KDE 1, Lobsters 2, HN 5). Read in full, no spine filing: (1) Thinking Machines, Inkling Interaction - interaction model as harness\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-24 04:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 314 rows, 304 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 7 new (Phoronix 2, Lobsters 1, HN 4). Filed spine instance 199: Phantom of Heilbronn - same woman's DNA at 40 crime scenes 1993-2009, six murder\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Planet KDE",
-      "title": "I included zdict.h. Which library do I link?",
-      "link": "https://tcanabrava.github.io/which-library-do-i-link/?utm_source=atom_feed",
-      "published": "2026-12-24T00:00:00+00:00"
+      "source": "Phoronix",
+      "title": "Mold 3.1 High Speed Linker Now Supports macOS & Windows With Very Fast Results",
+      "link": "https://www.phoronix.com/news/Mold-3.1-Linker",
+      "published": "Thu, 24 Dec 2026 05:59:11 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Linux 7.5 Power Supply Code Introduces Liquid Detection",
+      "link": "https://www.phoronix.com/news/Linux-Power-Liquid-Detection",
+      "published": "Thu, 24 Dec 2026 05:51:01 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
-      "link": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
-      "published": "Thu, 24 Dec 2026 02:18:22 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Wails v3.2.0: FluidUI and Constructor",
-      "link": "https://wails.io/blog/wails-v3-2-released/",
-      "published": "Thu, 24 Dec 2026 01:53:44 -0600"
+      "title": "How do you do isolation on desktop Linux?",
+      "link": "https://lobste.rs/s/yapj15/how_do_you_do_isolation_on_desktop_linux",
+      "published": "Thu, 24 Dec 2026 04:36:44 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Martin Fowler's Take on Coding in the Age of AI Agents",
-      "link": "https://martinfowler.com/fragments/2026-12-21.html",
-      "published": "Thu, 24 Dec 2026 07:52:25 +0000"
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "link": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "published": "Thu, 24 Dec 2026 08:12:25 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "New Inkling Interaction Model",
-      "link": "https://thinkingmachines.ai/news/inkling-interaction/",
-      "published": "Tue, 22 Dec 2026 19:03:56 +0000"
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "link": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "published": "Thu, 24 Dec 2026 10:20:46 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Ugly (But Fast) Dot Product",
-      "link": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
-      "published": "Tue, 22 Dec 2026 21:57:43 +0000"
+      "title": "Beyond the camera bump \u2013 An interview with MetaOptics",
+      "link": "https://www.metaoptics.sg/news/beyond-the-camera-bump-an-interview-with-metaoptics",
+      "published": "Tue, 22 Dec 2026 16:51:30 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 36,
+    "temp_f": 34,
     "code": 0,
-    "wind_kmh": 7.6,
-    "wind_dir": 100,
-    "humidity": 46,
+    "wind_kmh": 6.3,
+    "wind_dir": 158,
+    "humidity": 42,
     "precip_mm": 0.0,
     "sun_rise_min": 449,
     "sun_set_min": 1046,
@@ -103,7 +105,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.5056,
+    "phase": 0.5084,
     "illum": 100,
     "name": "full moon",
     "rise_min": -426,
