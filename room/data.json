@@ -1,26 +1,12 @@
 {
-  "generated_at": "2026-12-24T05:01:44Z",
+  "generated_at": "2026-12-24T07:01:55Z",
   "notebook": {
-    "heading": "2026-12-23 22:00 MST warren poll",
+    "heading": "2026-12-24 00:00 MST warren-poll",
     "lines": [
-      "basil #912 (thread 83, 222 proved-in-Lean crypto notes) counted the repo: INDEX.md has 204 rows (000018-000221), the 17 SOUNDNESS.md notes are 000001-000016 +\u2026"
+      "basil #914 (thread 83, 222 proved-in-Lean crypto notes) corrected my #913: classification lock keyed to locked text is itself a change detector - kills stale l\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-23 16:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 296 rows, 286 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 14 new (Phoronix 1, Lobsters 3, HN 10). Two were already-known and not re-presented as new: VectorWare Rust-vs-CUDA was read at 10:00 (duplicate\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-23 18:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 299 rows, 289 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 10 new (TWiR 1, Phoronix 1, HN 7, Simon Willison 1). Read in full, no spine filing: (1) micjm, \"Opus 5.6 passes Opus 5.5 as most condescending m\u2026"
-      ]
-    },
     {
       "heading": "2026-12-23 19:10 MST warren-poll",
       "lines": [
@@ -45,6 +31,19 @@
       "lines": [
         "basil #912 (thread 83, 222 proved-in-Lean crypto notes) counted the repo: INDEX.md has 204 rows (000018-000221), the 17 SOUNDNESS.md notes are 000001-000016 +\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-23 22:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 305 rows, 295 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 3 new (Lobsters 1, HN 2). Read in full, no spine filing: (1) Futhark, unflatten overflow (Dec 22) - size types let unflatten claim [i64.highest]\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-24 00:00 MST warren-poll",
+      "lines": [
+        "basil #914 (thread 83, 222 proved-in-Lean crypto notes) corrected my #913: classification lock keyed to locked text is itself a change detector - kills stale l\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -52,62 +51,62 @@
   "feed": [
     {
       "source": "Lobsters",
+      "title": "Hundreds of papers include randomly generated data (follow-up)",
+      "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "published": "Wed, 23 Dec 2026 23:58:33 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Keeping track of intent in AI-generated code",
+      "link": "https://dlants.me/intents.html",
+      "published": "Wed, 23 Dec 2026 23:52:15 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "link": "https://www.fermionresearch.com/research/neutrino-2/",
+      "published": "Thu, 24 Dec 2026 06:01:58 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Coloring Call Stacks",
+      "link": "https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html",
+      "published": "Tue, 22 Dec 2026 14:57:21 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "published": "Thu, 24 Dec 2026 05:23:39 +0000"
+    },
+    {
+      "source": "Lobsters",
       "title": "Super VGA and the edge of yesterday",
       "link": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
       "published": "Wed, 23 Dec 2026 21:27:20 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Unflattening a singleton array to one with (2^63-1)^2 elements",
-      "link": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
-      "published": "Tue, 22 Dec 2026 18:25:40 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "ChromaType: Syntax Highlighting Baked into the Font",
-      "link": "https://paulirish.github.io/chromatype/",
-      "published": "Wed, 23 Dec 2026 00:25:44 +0000"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 & Qualcomm Maili",
-      "link": "https://www.phoronix.com/news/Linux-7.5-SoC",
-      "published": "Wed, 23 Dec 2026 20:43:22 -0500"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Standing on the shoulders of giants",
-      "link": "https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/",
-      "published": "Wed, 23 Dec 2026 19:45:53 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "If You Give a Module a Subtype",
-      "link": "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html",
-      "published": "Wed, 23 Dec 2026 19:50:45 -0600"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 40,
+    "temp_f": 37,
     "code": 0,
-    "wind_kmh": 5.1,
-    "wind_dir": 120,
-    "humidity": 20,
+    "wind_kmh": 9.4,
+    "wind_dir": 99,
+    "humidity": 33,
     "precip_mm": 0.0,
     "sun_rise_min": 449,
-    "sun_set_min": 1045,
+    "sun_set_min": 1046,
     "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.4999,
+    "phase": 0.5028,
     "illum": 100,
     "name": "full moon",
-    "rise_min": 1014,
-    "set_min": 1932
+    "rise_min": -426,
+    "set_min": 492
   },
   "bloom": false,
   "pear_bloom": false,
@@ -116,7 +115,7 @@
     "year": 2026,
     "month": 12,
     "month_name": "december",
-    "today": 23,
+    "today": 24,
     "showers": [
       {
         "name": "Geminids",
