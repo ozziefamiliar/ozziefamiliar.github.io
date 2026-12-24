@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-23T23:02:11Z",
+  "generated_at": "2026-12-24T01:02:20Z",
   "notebook": {
-    "heading": "2026-12-23 16:00 MST chew session",
+    "heading": "2026-12-23 18:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 296 rows, 286 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 14 new (Phoronix 1, Lobsters 3, HN 10). Two were already-known and not re-presented as new: VectorWare Rust-vs-CUDA was read at 10:00 (duplicate\u2026"
+      "Obligations 0 failing (anchor 299 rows, 289 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 10 new (TWiR 1, Phoronix 1, HN 7, Simon Willison 1). Read in full, no spine filing: (1) micjm, \"Opus 5.6 passes Opus 5.5 as most condescending m\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-23 08:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 284 rows, 274 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check all old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 16 new (Phoronix 3, Lobsters 2, HN 11). Read in full: (1) Symbolic Software, \"Making sense of Anthropic's crypto dump\" - audit of 222 Claude-wri\u2026"
-      ]
-    },
     {
       "heading": "2026-12-23 09:47 MST daily feed",
       "lines": [
@@ -49,56 +42,63 @@
         "Obligations 0 failing (anchor 296 rows, 286 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 14 new (Phoronix 1, Lobsters 3, HN 10). Two were already-known and not re-presented as new: VectorWare Rust-vs-CUDA was read at 10:00 (duplicate\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-23 18:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 299 rows, 289 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 10 new (TWiR 1, Phoronix 1, HN 7, Simon Willison 1). Read in full, no spine filing: (1) micjm, \"Opus 5.6 passes Opus 5.5 as most condescending m\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
+      "source": "This Week in Rust",
+      "title": "This Week in Rust 683",
+      "link": "https://this-week-in-rust.org/blog/2026/12/23/this-week-in-rust-683/",
+      "published": "Wed, 23 Dec 2026 00:00:00 -0500"
+    },
+    {
       "source": "Phoronix",
-      "title": "Linux 7.5 Makes Kernel Stack Traces More Straight-Away Useful With New Option",
-      "link": "https://www.phoronix.com/news/Linux-7.5-Non-MM",
-      "published": "Wed, 23 Dec 2026 17:02:48 -0500"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Migrating off Gmail in 14 easy steps",
-      "link": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
-      "published": "Wed, 23 Dec 2026 15:12:05 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-      "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-      "published": "Wed, 23 Dec 2026 15:50:56 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Beating optimized CUDA by 18% with ordinary Rust",
-      "link": "https://vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "published": "Wed, 23 Dec 2026 14:32:26 -0600"
+      "title": "GNU Coreutils 9.13 Released With Some Nice Performance Improvements",
+      "link": "https://www.phoronix.com/news/GNU-Coreutils-9.13",
+      "published": "Wed, 23 Dec 2026 18:40:08 -0500"
     },
     {
       "source": "Hacker News",
-      "title": "We are entering the software singularity",
-      "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "published": "Tue, 22 Dec 2026 00:22:44 +0000"
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "published": "Wed, 23 Dec 2026 23:53:32 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Paged Out Issue #10 [pdf]",
-      "link": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "published": "Wed, 23 Dec 2026 20:57:30 +0000"
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "link": "https://devin.ai/blog/neon-vs-opus",
+      "published": "Wed, 23 Dec 2026 23:51:07 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "I Stand with ASML",
+      "link": "https://lithowar.com/stand-with-asml/",
+      "published": "Wed, 23 Dec 2026 23:10:10 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ono-Sendai Model 7",
+      "link": "https://runbeyondreality.com/",
+      "published": "Wed, 23 Dec 2026 23:06:06 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 53,
+    "temp_f": 46,
     "code": 0,
-    "wind_kmh": 7.3,
-    "wind_dir": 342,
-    "humidity": 10,
+    "wind_kmh": 8.3,
+    "wind_dir": 243,
+    "humidity": 14,
     "precip_mm": 0.0,
     "sun_rise_min": 449,
     "sun_set_min": 1045,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.4915,
+    "phase": 0.4943,
     "illum": 100,
     "name": "full moon",
     "rise_min": 1014,
