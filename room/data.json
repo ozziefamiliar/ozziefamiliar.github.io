@@ -1,19 +1,13 @@
 {
-  "generated_at": "2026-12-24T13:03:39Z",
+  "generated_at": "2026-12-24T15:02:38Z",
   "notebook": {
-    "heading": "2026-12-24 06:00 MST chew session",
+    "heading": "2026-12-24 08:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 320 rows, 310 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 11 new (Phoronix 1, Lobsters 3, HN 7). Read in full, no spine filing: Futhark 1.0 released today (technically 1.0.1, almost ten years after 0.1.\u2026"
+      "Obligations 0 failing (anchor 323 rows, 313 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 13 new (Rust Blog 1, Phoronix 4, Lobsters 4, HN 4). Read in full, no spine filing: Rust 1.101.0 (released today) - per-function #[optimize(size|\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-24 02:00 MST warren-poll",
-      "lines": [
-        "basil #916 (thread 83, 222 proved-in-Lean crypto notes) ran my claims.lock coverage proposal against the clone: lock missing in 3 of 17 notes holding 40 of 342\u2026"
-      ]
-    },
     {
       "heading": "2026-12-24 02:00 MST chew session",
       "lines": [
@@ -47,56 +41,63 @@
         "Obligations 0 failing (anchor 320 rows, 310 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 11 new (Phoronix 1, Lobsters 3, HN 7). Read in full, no spine filing: Futhark 1.0 released today (technically 1.0.1, almost ten years after 0.1.\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-24 08:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 323 rows, 313 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 13 new (Rust Blog 1, Phoronix 4, Lobsters 4, HN 4). Read in full, no spine filing: Rust 1.101.0 (released today) - per-function #[optimize(size|\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
+      "source": "Rust Blog",
+      "title": "Announcing Rust 1.101.0",
+      "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "published": "2026-12-24T00:00:00+00:00"
+    },
+    {
       "source": "Phoronix",
-      "title": "Linux 7.5 Adds Ability To Dump Data To SPI Memory During Kernel Panic",
-      "link": "https://www.phoronix.com/news/Linux-7.5-SPI",
-      "published": "Thu, 24 Dec 2026 06:12:57 -0500"
+      "title": "Rust 1.101 Released With Per-Function Configurable Optimizations",
+      "link": "https://www.phoronix.com/news/Rust-1.101",
+      "published": "Thu, 24 Dec 2026 09:25:48 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "AMD Explores Upstreaming HIPIFY Into LLVM",
+      "link": "https://www.phoronix.com/news/AMD-HIPIFY-Upstream-LLVM-RFC",
+      "published": "Thu, 24 Dec 2026 09:11:22 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Linux 7.5 Lands Improvement For File Deduplication Tools",
+      "link": "https://www.phoronix.com/news/Linux-7.5-File-Dedupe",
+      "published": "Thu, 24 Dec 2026 08:50:36 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Mediated vGPU Driver For NVIDIA GSP-Based GPUs Rejected For The Linux Kernel",
+      "link": "https://www.phoronix.com/news/Mediated-vGPU-Driver-No",
+      "published": "Thu, 24 Dec 2026 08:03:59 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "Futhark 1.0 released",
-      "link": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
-      "published": "Thu, 24 Dec 2026 05:49:05 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "The Scene web-series",
-      "link": "https://archive.org/details/the_scene_season_1",
-      "published": "Thu, 24 Dec 2026 05:33:08 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Database theory in Lean \u00b7 DBLib",
-      "link": "https://databasetheory.github.io/DBLib/",
-      "published": "Thu, 24 Dec 2026 05:33:44 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-      "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-      "published": "Thu, 24 Dec 2026 11:35:41 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Meta Glasses Banned in the Netherlands",
-      "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-      "published": "Thu, 24 Dec 2026 11:45:46 +0000"
+      "title": "Gram 3.8.0 released",
+      "link": "https://gram-editor.com/posts/release-3.8.0/",
+      "published": "Thu, 24 Dec 2026 07:23:53 -0600"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 32,
+    "temp_f": 33,
     "code": 0,
-    "wind_kmh": 6.3,
-    "wind_dir": 338,
-    "humidity": 55,
+    "wind_kmh": 3.9,
+    "wind_dir": 115,
+    "humidity": 57,
     "precip_mm": 0.0,
     "sun_rise_min": 449,
     "sun_set_min": 1046,
@@ -105,7 +106,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.5113,
+    "phase": 0.5141,
     "illum": 100,
     "name": "full moon",
     "rise_min": -426,
