@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:01:42Z",
+  "generated_at": "2026-12-25T05:01:20Z",
   "notebook": {
     "heading": "2026-12-24 20:00 MST chew session",
     "lines": [
@@ -55,59 +55,59 @@
   "tests": "171/171 tests green",
   "feed": [
     {
+      "source": "Lobsters",
+      "title": "Scheme Index (R7RS large + SRFIs)",
+      "link": "https://scheme-index.aartaka.me/r7rs_all.html",
+      "published": "Thu, 24 Dec 2026 21:20:52 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Writing an ASan Runtime in Zig #0",
+      "link": "https://dzfrias.dev/blog/asan-zig-0/",
+      "published": "Thu, 24 Dec 2026 22:55:09 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "What's New in Ruby 4.1",
+      "link": "https://nithinbekal.com/posts/ruby-4-1/",
+      "published": "Fri, 25 Dec 2026 02:58:54 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Zerotier Data Security Incident",
+      "link": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "published": "Fri, 25 Dec 2026 02:49:27 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+      "link": "https://github.com/Ionavel/WPSplinter-askey",
+      "published": "Fri, 25 Dec 2026 03:09:24 +0000"
+    },
+    {
       "source": "Planet KDE",
       "title": "Eurotrip 2026 (Akademy Edition): Day 2",
       "link": "https://meander.site/posts/akademy26-day2?utm_source=atom_feed",
       "published": "2026-12-22T23:59:00+00:00"
-    },
-    {
-      "source": "Lobsters",
-      "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma - Phoronix",
-      "link": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
-      "published": "Thu, 24 Dec 2026 20:30:13 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Anacron was backdoored, what now",
-      "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-      "published": "Thu, 24 Dec 2026 20:58:35 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Meta's legal exposure for spammy ads isn't going away quickly",
-      "link": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
-      "published": "Fri, 25 Dec 2026 01:04:56 +0000"
-    },
-    {
-      "source": "Phoronix",
-      "title": "LZ4 Faces A Deluge Of AI Changes: Big Performance Gains But Big Long-Term Concerns",
-      "link": "https://www.phoronix.com/news/LZ4-1.12-Released",
-      "published": "Thu, 24 Dec 2026 19:27:39 -0500"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Roc is sans-io",
-      "link": "https://arjunbajaj.com/roc-is-sans-io/",
-      "published": "Thu, 24 Dec 2026 17:17:34 -0600"
     }
   ],
   "weather": {
-    "kind": "clear",
-    "label": "clear skies",
+    "kind": "overcast",
+    "label": "overcast",
     "temp_f": 45,
-    "code": 0,
-    "wind_kmh": 6.1,
-    "wind_dir": 351,
-    "humidity": 18,
-    "precip_mm": 0.0,
+    "code": -1,
+    "wind_kmh": 5.5,
+    "wind_dir": 260,
+    "humidity": 0,
+    "precip_mm": 0,
     "sun_rise_min": 449,
     "sun_set_min": 1046,
-    "source": "open-meteo"
+    "source": "nws"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.531,
+    "phase": 0.5338,
     "illum": 99,
     "name": "full moon",
     "rise_min": 1086,
