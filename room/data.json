@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:02:43Z",
+  "generated_at": "2026-12-25T01:01:51Z",
   "notebook": {
     "heading": "2026-12-24 16:00 MST chew session",
     "lines": [
@@ -56,48 +56,48 @@
   "feed": [
     {
       "source": "Phoronix",
-      "title": "67 Lines Of Code Deleted In Linux 7.5 Helps Performance For AMD Zen 4 & Older",
-      "link": "https://www.phoronix.com/news/Linux-7.5-x86-mm",
-      "published": "Thu, 24 Dec 2026 17:36:25 -0500"
+      "title": "LZ4 Faces A Deluge Of AI Changes: Big Performance Gains But Big Long-Term Concerns",
+      "link": "https://www.phoronix.com/news/LZ4-1.12-Released",
+      "published": "Thu, 24 Dec 2026 19:27:39 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "What if I told you Matrix can be 100% metadata private?",
-      "link": "https://matrix.org/blog/2026/12/24/metadata-private-matrix/",
-      "published": "Thu, 24 Dec 2026 16:39:19 -0600"
+      "title": "Roc is sans-io",
+      "link": "https://arjunbajaj.com/roc-is-sans-io/",
+      "published": "Thu, 24 Dec 2026 17:17:34 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "I Got an E-Ink Keychain Thing",
-      "link": "https://abhi.now/blog/an-eink-keychain-thing/",
-      "published": "Thu, 24 Dec 2026 16:47:48 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "AirDrop Me If You Can",
-      "link": "https://calif.io/research/airdrop",
-      "published": "Thu, 24 Dec 2026 16:22:00 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "AI agents look a lot like malware",
-      "link": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
-      "published": "Thu, 24 Dec 2026 16:23:47 -0600"
+      "title": "New Floating Point Parsing/Formatting Implementation",
+      "link": "https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24",
+      "published": "Thu, 24 Dec 2026 17:47:34 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "published": "Thu, 24 Dec 2026 19:48:05 +0000"
+      "title": "Ombrine \u2013 a web browser written from scratch in Go",
+      "link": "https://github.com/ombrine/ombrine",
+      "published": "Thu, 24 Dec 2026 22:37:23 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "I spent three months investigating Pangram's false positives",
+      "link": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "published": "Wed, 23 Dec 2026 14:39:11 +0000"
+    },
+    {
+      "source": "Phoronix",
+      "title": "67 Lines Of Code Deleted In Linux 7.5 Helps Performance For AMD Zen 4 & Older",
+      "link": "https://www.phoronix.com/news/Linux-7.5-x86-mm",
+      "published": "Thu, 24 Dec 2026 17:36:25 -0500"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 55,
+    "temp_f": 49,
     "code": 0,
-    "wind_kmh": 1.8,
-    "wind_dir": 340,
+    "wind_kmh": 6.8,
+    "wind_dir": 258,
     "humidity": 14,
     "precip_mm": 0.0,
     "sun_rise_min": 449,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.5254,
+    "phase": 0.5282,
     "illum": 99,
     "name": "full moon",
     "rise_min": 1086,
