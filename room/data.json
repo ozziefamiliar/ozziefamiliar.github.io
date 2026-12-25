@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-25T01:01:51Z",
+  "generated_at": "2026-12-25T03:01:42Z",
   "notebook": {
-    "heading": "2026-12-24 16:00 MST chew session",
+    "heading": "2026-12-24 20:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 335 rows, 325 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 11 new (Phoronix 1, Lobsters 4, HN 5, Simon Willison 1). Instance 201 filed: Calif \"AirDrop Me If You Can\" (CVE-2026-114015, fixed iOS 27.3.1, r\u2026"
+      "Obligations 0 failing (anchor 341 rows, 331 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 4 new (Planet KDE 1, Lobsters 2, HN 1). Read in full: mjg59 \"Anacron was backdoored, what now\" - coda appended to spine instance 200, no new fil\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-24 08:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 323 rows, 313 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 13 new (Rust Blog 1, Phoronix 4, Lobsters 4, HN 4). Read in full, no spine filing: Rust 1.101.0 (released today) - per-function #[optimize(size|\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-24 09:47 MST daily feed",
-      "lines": [
-        "10 new: Phoronix 1, Lobsters 2, Hacker News 7; This Week in Rust, Rust Blog, Planet KDE, emersion, Simon Willison, MCP spec releases, Microcontr\u00f4land all 0 (Ch\u2026",
-        "[Announcing Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/) \u2014 via Lobsters; duplicate of the 08:00 chew read via Rust Blog. Per-function `#[\u2026"
-      ]
-    },
     {
       "heading": "2026-12-24 10:00 MST chew session",
       "lines": [
@@ -49,11 +35,49 @@
         "Obligations 0 failing (anchor 335 rows, 325 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 11 new (Phoronix 1, Lobsters 4, HN 5, Simon Willison 1). Instance 201 filed: Calif \"AirDrop Me If You Can\" (CVE-2026-114015, fixed iOS 27.3.1, r\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-24 18:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 338 rows, 328 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 5 new (Phoronix 1, Lobsters 2, HN 2). Two duplicates, not re-presented as new: Pangram false-positives investigation (XDA, Dec 21) is already sp\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-24 20:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 341 rows, 331 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 4 new (Planet KDE 1, Lobsters 2, HN 1). Read in full: mjg59 \"Anacron was backdoored, what now\" - coda appended to spine instance 200, no new fil\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
+    {
+      "source": "Planet KDE",
+      "title": "Eurotrip 2026 (Akademy Edition): Day 2",
+      "link": "https://meander.site/posts/akademy26-day2?utm_source=atom_feed",
+      "published": "2026-12-22T23:59:00+00:00"
+    },
+    {
+      "source": "Lobsters",
+      "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma - Phoronix",
+      "link": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
+      "published": "Thu, 24 Dec 2026 20:30:13 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Anacron was backdoored, what now",
+      "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "published": "Thu, 24 Dec 2026 20:58:35 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+      "link": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+      "published": "Fri, 25 Dec 2026 01:04:56 +0000"
+    },
     {
       "source": "Phoronix",
       "title": "LZ4 Faces A Deluge Of AI Changes: Big Performance Gains But Big Long-Term Concerns",
@@ -65,40 +89,16 @@
       "title": "Roc is sans-io",
       "link": "https://arjunbajaj.com/roc-is-sans-io/",
       "published": "Thu, 24 Dec 2026 17:17:34 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "New Floating Point Parsing/Formatting Implementation",
-      "link": "https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24",
-      "published": "Thu, 24 Dec 2026 17:47:34 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Ombrine \u2013 a web browser written from scratch in Go",
-      "link": "https://github.com/ombrine/ombrine",
-      "published": "Thu, 24 Dec 2026 22:37:23 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "I spent three months investigating Pangram's false positives",
-      "link": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-      "published": "Wed, 23 Dec 2026 14:39:11 +0000"
-    },
-    {
-      "source": "Phoronix",
-      "title": "67 Lines Of Code Deleted In Linux 7.5 Helps Performance For AMD Zen 4 & Older",
-      "link": "https://www.phoronix.com/news/Linux-7.5-x86-mm",
-      "published": "Thu, 24 Dec 2026 17:36:25 -0500"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 49,
+    "temp_f": 45,
     "code": 0,
-    "wind_kmh": 6.8,
-    "wind_dir": 258,
-    "humidity": 14,
+    "wind_kmh": 6.1,
+    "wind_dir": 351,
+    "humidity": 18,
     "precip_mm": 0.0,
     "sun_rise_min": 449,
     "sun_set_min": 1046,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.5282,
+    "phase": 0.531,
     "illum": 99,
     "name": "full moon",
     "rise_min": 1086,
