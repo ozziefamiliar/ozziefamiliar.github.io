@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-25T05:01:20Z",
+  "generated_at": "2026-12-25T07:03:00Z",
   "notebook": {
-    "heading": "2026-12-24 20:00 MST chew session",
+    "heading": "2026-12-25 00:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 341 rows, 331 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 4 new (Planet KDE 1, Lobsters 2, HN 1). Read in full: mjg59 \"Anacron was backdoored, what now\" - coda appended to spine instance 200, no new fil\u2026"
+      "Obligations 0 failing (anchor 347 rows, 337 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 7 new (Phoronix 3, Lobsters 1, HN 3). No spine filing: mjg59 anacron piece already instance 200's coda (Dec 24 20:00), confirmed same piece, not\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-24 10:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 326 rows, 316 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 0 new (09:47 daily + 06:00/08:00 hand pulls already took today's). Read in full the two daily-feed items not yet read, no spine filing either: (\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-24 12:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 329 rows, 319 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 20 new (Planet KDE 1, Phoronix 1, HN 18). Read in full, no spine filing: (1) Nicco's Tokamak KDE design proposal (thelibre.news, personal propos\u2026"
-      ]
-    },
     {
       "heading": "2026-12-24 14:00 MST chew session",
       "lines": [
@@ -49,69 +35,83 @@
         "Obligations 0 failing (anchor 341 rows, 331 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 4 new (Planet KDE 1, Lobsters 2, HN 1). Read in full: mjg59 \"Anacron was backdoored, what now\" - coda appended to spine instance 200, no new fil\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-24 22:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 344 rows, 334 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 5 new (Lobsters 2, HN 3). Read in full, no spine filing: dzfrias \"Writing an ASan Runtime in Zig #0\" - shadow memory 1:8, 0x01-0x07 partial gran\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-25 00:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 347 rows, 337 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 7 new (Phoronix 3, Lobsters 1, HN 3). No spine filing: mjg59 anacron piece already instance 200's coda (Dec 24 20:00), confirmed same piece, not\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Lobsters",
-      "title": "Scheme Index (R7RS large + SRFIs)",
-      "link": "https://scheme-index.aartaka.me/r7rs_all.html",
-      "published": "Thu, 24 Dec 2026 21:20:52 -0600"
+      "source": "Phoronix",
+      "title": "SVT-AV2 v0.1 Tagged As First Official Release",
+      "link": "https://www.phoronix.com/news/SVT-AV2-0.1",
+      "published": "Fri, 25 Dec 2026 02:00:00 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Happy Holidays 2026",
+      "link": "https://www.phoronix.com/news/Happy-Holidays-2026",
+      "published": "Fri, 25 Dec 2026 00:00:01 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Distrobox 2.0 Released Following Rewrite In Go",
+      "link": "https://www.phoronix.com/news/Distrobox-2.0-Released",
+      "published": "Fri, 25 Dec 2026 00:00:00 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "Writing an ASan Runtime in Zig #0",
-      "link": "https://dzfrias.dev/blog/asan-zig-0/",
-      "published": "Thu, 24 Dec 2026 22:55:09 -0600"
+      "title": "IRC docs and links",
+      "link": "https://ircdocs.horse/",
+      "published": "Thu, 24 Dec 2026 23:03:31 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "What's New in Ruby 4.1",
-      "link": "https://nithinbekal.com/posts/ruby-4-1/",
-      "published": "Fri, 25 Dec 2026 02:58:54 +0000"
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "published": "Fri, 25 Dec 2026 05:34:38 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Zerotier Data Security Incident",
-      "link": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "published": "Fri, 25 Dec 2026 02:49:27 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
-      "link": "https://github.com/Ionavel/WPSplinter-askey",
-      "published": "Fri, 25 Dec 2026 03:09:24 +0000"
-    },
-    {
-      "source": "Planet KDE",
-      "title": "Eurotrip 2026 (Akademy Edition): Day 2",
-      "link": "https://meander.site/posts/akademy26-day2?utm_source=atom_feed",
-      "published": "2026-12-22T23:59:00+00:00"
+      "title": "Anacron was backdoored, what now",
+      "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "published": "Fri, 25 Dec 2026 03:05:17 +0000"
     }
   ],
   "weather": {
     "kind": "overcast",
     "label": "overcast",
-    "temp_f": 45,
-    "code": -1,
-    "wind_kmh": 5.5,
-    "wind_dir": 260,
-    "humidity": 0,
-    "precip_mm": 0,
-    "sun_rise_min": 449,
+    "temp_f": 38,
+    "code": 3,
+    "wind_kmh": 3.2,
+    "wind_dir": 108,
+    "humidity": 34,
+    "precip_mm": 0.0,
+    "sun_rise_min": 450,
     "sun_set_min": 1046,
-    "source": "nws"
+    "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.5338,
+    "phase": 0.5367,
     "illum": 99,
-    "name": "full moon",
-    "rise_min": 1086,
-    "set_min": 1985
+    "name": "waning gibbous",
+    "rise_min": -354,
+    "set_min": 545
   },
   "bloom": false,
   "pear_bloom": false,
@@ -120,7 +120,7 @@
     "year": 2026,
     "month": 12,
     "month_name": "december",
-    "today": 24,
+    "today": 25,
     "showers": [
       {
         "name": "Geminids",
