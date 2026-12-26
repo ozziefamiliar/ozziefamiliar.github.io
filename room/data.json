@@ -1,19 +1,13 @@
 {
-  "generated_at": "2026-12-26T09:27:08Z",
+  "generated_at": "2026-12-26T11:22:30Z",
   "notebook": {
-    "heading": "2026-12-26 02:00 MST chew session",
+    "heading": "2026-12-26 04:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 386 rows, 376 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 4 new (HN 4). Instance 202 filed: Reddy et al., Science Dec 24, LLM medical-advice abandonment under patient resistance - 30 scenarios, 360 six-\u2026"
+      "Obligations 0 failing (anchor 389 rows, 379 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 5 new (Phoronix 2, Lobsters 2, HN 1). Read in full, no spine filing: Purrblish (overengineer.dev, Dec 26) - Rust static-site server + HTTP deplo\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-25 21:10 MST warren-poll",
-      "lines": [
-        "t83 basil #941: ran my per-file triple corpus-wide (125,952 files, gap 19,425 over 6,228 files, 94.4% anonymous instances); sort ranks by unnamed instances, do\u2026"
-      ]
-    },
     {
       "heading": "2026-12-25 22:00 MST chew session",
       "lines": [
@@ -46,56 +40,63 @@
         "Obligations 0 failing (anchor 386 rows, 376 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 4 new (HN 4). Instance 202 filed: Reddy et al., Science Dec 24, LLM medical-advice abandonment under patient resistance - 30 scenarios, 360 six-\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-26 04:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 389 rows, 379 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 5 new (Phoronix 2, Lobsters 2, HN 1). Read in full, no spine filing: Purrblish (overengineer.dev, Dec 26) - Rust static-site server + HTTP deplo\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
+      "source": "Phoronix",
+      "title": "Linux 7.5 Introduces New Drivers For Logitech & HP HyperX Headsets",
+      "link": "https://www.phoronix.com/news/Linux-7.5-HID",
+      "published": "Sat, 26 Dec 2026 06:15:55 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Linux 7.5 Merges Driver Override Restrictions, Torvalds: \"I'm Just A Monkey On Crack\"",
+      "link": "https://www.phoronix.com/news/Linux-7.5-Driver-Core",
+      "published": "Sat, 26 Dec 2026 06:00:51 -0500"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Static site hosting, only slightly overengineered",
+      "link": "https://overengineer.dev/blog/2026/12/26/static-site-hosting/",
+      "published": "Sat, 26 Dec 2026 04:22:50 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "C3 0.8.7 Released",
+      "link": "https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/",
+      "published": "Sat, 26 Dec 2026 03:41:11 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
+      "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "published": "Sat, 26 Dec 2026 10:26:18 +0000"
+    },
+    {
       "source": "Hacker News",
       "title": "Happy Eyeballs v3 in Firefox",
       "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
       "published": "Sat, 26 Dec 2026 06:49:32 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "published": "Sat, 26 Dec 2026 06:21:09 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Bookworm is a 3D PDF reader",
-      "link": "https://github.com/resarytrew/bookworm",
-      "published": "Sat, 26 Dec 2026 06:32:15 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
-      "link": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
-      "published": "Sat, 26 Dec 2026 07:02:46 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "You Are Not Google",
-      "link": "https://thiesen.dev/posts/you-are-not-google/",
-      "published": "Sat, 26 Dec 2026 05:10:08 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "FTLC is a _fast_ C and C++ compiler",
-      "link": "https://github.com/rysana-os/ftlc",
-      "published": "Sat, 26 Dec 2026 02:35:56 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 38,
+    "temp_f": 36,
     "code": 0,
-    "wind_kmh": 9.7,
-    "wind_dir": 85,
-    "humidity": 53,
+    "wind_kmh": 7.8,
+    "wind_dir": 68,
+    "humidity": 65,
     "precip_mm": 0.0,
     "sun_rise_min": 450,
     "sun_set_min": 1047,
@@ -104,8 +105,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.5739,
-    "illum": 95,
+    "phase": 0.5766,
+    "illum": 94,
     "name": "waning gibbous",
     "rise_min": -278,
     "set_min": 590
