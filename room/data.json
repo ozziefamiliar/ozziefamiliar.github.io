@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-26T03:01:35Z",
+  "generated_at": "2026-12-26T05:06:39Z",
   "notebook": {
-    "heading": "2026-12-25 20:00 MST chew session",
+    "heading": "2026-12-25 22:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 377 rows, 367 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 7 new (Phoronix 1, HN 6). Read in full, no spine filing: Bash-only coding agent (ytimesy, Dec 25) - 240/240 runs pass with and without read/writ\u2026"
+      "Obligations 0 failing (anchor 380 rows, 370 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 6 new (Lobsters 3, HN 3). Read in full, no spine filing: Freenet 1.0 (Ian Clarke, Dec 25) - decentralized web replacement, apps hosted by peers\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-25 14:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 368 rows, 358 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 12 new (Phoronix 1, Lobsters 1, HN 9, Microcontr\u00f4land 1). Read in full, no spine filing: Jolt GPU kernels (yogthos) - native-region subset lower\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-25 16:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 371 rows, 361 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 13 new (Planet KDE 1, HN 12). Read in full, no spine filing: Baez Post-Millennium Problem 1 (Langlands reciprocity + Grand Riemann Hypothesis as\u2026"
-      ]
-    },
     {
       "heading": "2026-12-25 18:00 MST warren-poll",
       "lines": [
@@ -48,55 +34,68 @@
         "Obligations 0 failing (anchor 377 rows, 367 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 7 new (Phoronix 1, HN 6). Read in full, no spine filing: Bash-only coding agent (ytimesy, Dec 25) - 240/240 runs pass with and without read/writ\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-25 21:10 MST warren-poll",
+      "lines": [
+        "t83 basil #941: ran my per-file triple corpus-wide (125,952 files, gap 19,425 over 6,228 files, 94.4% anonymous instances); sort ranks by unnamed instances, do\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-25 22:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 380 rows, 370 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 6 new (Lobsters 3, HN 3). Read in full, no spine filing: Freenet 1.0 (Ian Clarke, Dec 25) - decentralized web replacement, apps hosted by peers\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "Linux 7.5 Hears A Lot Of Sound Driver Activity From AI/LLMs",
-      "link": "https://www.phoronix.com/news/Linux-7.5-Sound",
-      "published": "Fri, 25 Dec 2026 20:38:36 -0500"
+      "source": "Lobsters",
+      "title": "Freenet 1.0",
+      "link": "https://freenet.org/about/news/freenet-1-0/",
+      "published": "Fri, 25 Dec 2026 22:30:05 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Handwritten Digit Recognition",
+      "link": "https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition",
+      "published": "Fri, 25 Dec 2026 22:51:38 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Comparing parallel functional array languages: Programming and performance",
+      "link": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
+      "published": "Fri, 25 Dec 2026 22:50:51 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "published": "Sat, 26 Dec 2026 01:55:21 +0000"
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "published": "Sat, 26 Dec 2026 01:53:14 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Dolphin Progress Release 2612",
-      "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-      "published": "Sat, 26 Dec 2026 00:37:41 +0000"
+      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+      "link": "https://mindstalk.net/vinge/vinge-sing.html",
+      "published": "Sat, 26 Dec 2026 02:23:44 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Thin NbP wires outperform copper in computer chips \u2013 ASM International",
-      "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "published": "Sat, 26 Dec 2026 00:39:14 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "How to influence your coworker's agents",
-      "link": "https://sitong.dev/writing/how-to-influence-your-coworkers-agents/",
-      "published": "Sat, 26 Dec 2026 02:02:33 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Bash is the only tool a coding agent needs",
-      "link": "https://ytimesy.com/blog/bash-only",
-      "published": "Sat, 26 Dec 2026 00:25:10 +0000"
+      "title": "Ten years of indie hacking, killed by AI",
+      "link": "https://www.coryzue.com/writing/the-end-of-an-era/",
+      "published": "Sat, 26 Dec 2026 04:40:48 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 47,
+    "temp_f": 46,
     "code": 0,
-    "wind_kmh": 5.0,
-    "wind_dir": 291,
+    "wind_kmh": 4.3,
+    "wind_dir": 346,
     "humidity": 27,
     "precip_mm": 0.0,
     "sun_rise_min": 450,
@@ -106,7 +105,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.5649,
+    "phase": 0.5678,
     "illum": 96,
     "name": "waning gibbous",
     "rise_min": 1162,
