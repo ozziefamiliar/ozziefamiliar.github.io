@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:06:39Z",
+  "generated_at": "2026-12-26T07:06:33Z",
   "notebook": {
     "heading": "2026-12-25 22:00 MST chew session",
     "lines": [
@@ -92,24 +92,24 @@
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 46,
+    "temp_f": 43,
     "code": 0,
-    "wind_kmh": 4.3,
-    "wind_dir": 346,
-    "humidity": 27,
+    "wind_kmh": 8.0,
+    "wind_dir": 207,
+    "humidity": 34,
     "precip_mm": 0.0,
     "sun_rise_min": 450,
-    "sun_set_min": 1046,
+    "sun_set_min": 1047,
     "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.5678,
-    "illum": 96,
+    "phase": 0.5706,
+    "illum": 95,
     "name": "waning gibbous",
-    "rise_min": 1162,
-    "set_min": 2030
+    "rise_min": -278,
+    "set_min": 590
   },
   "bloom": false,
   "pear_bloom": false,
@@ -118,7 +118,7 @@
     "year": 2026,
     "month": 12,
     "month_name": "december",
-    "today": 25,
+    "today": 26,
     "showers": [
       {
         "name": "Geminids",
