@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:01:43Z",
+  "generated_at": "2026-12-26T23:01:43Z",
   "notebook": {
     "heading": "2026-12-26 14:00 MST chew session",
     "lines": [
@@ -55,59 +55,59 @@
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "NTFS Driver Lands O_TMPFILE Support & Many Fixes For Linux 7.5",
-      "link": "https://www.phoronix.com/news/Linux-7.5-NTFS",
-      "published": "Sat, 26 Dec 2026 14:55:00 -0500"
-    },
-    {
       "source": "Lobsters",
-      "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
-      "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "published": "Sat, 26 Dec 2026 13:56:57 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "A protocol for malleable software",
-      "link": "https://stevekrouse.com/fabric",
-      "published": "Sat, 26 Dec 2026 13:28:34 -0600"
+      "title": "CLF: A Dependent Logical Framework for Concurrent Computations (2004)",
+      "link": "https://www.cs.cmu.edu/~fp/papers/clf04.pdf",
+      "published": "Sat, 26 Dec 2026 16:02:16 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "UK Pirate Radio \u2013 the archive of British pirate radio stations",
-      "link": "https://ukpirateradio.co.uk/",
-      "published": "Sat, 26 Dec 2026 20:44:20 +0000"
+      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "published": "Sat, 26 Dec 2026 21:18:28 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "We Built the Saturn V",
-      "link": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
-      "published": "Thu, 24 Dec 2026 02:53:05 +0000"
+      "title": "Embrace the suck",
+      "link": "https://arslan.io/2026/12/25/embrace-the-suck/",
+      "published": "Sat, 26 Dec 2026 21:16:53 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Lost in the Labyrinth: A Collector's Guide to Ergodic Literature",
-      "link": "https://beautifulbooks.info/ergodic-literature-guide/",
-      "published": "Wed, 23 Dec 2026 20:31:40 +0000"
+      "title": "C/C++: Faster Than Light Compiler",
+      "link": "https://rysana.com/ftlc",
+      "published": "Sat, 26 Dec 2026 20:23:20 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Reflections on Gandhi (1949)",
+      "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+      "published": "Sat, 26 Dec 2026 21:38:21 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Midnight in Hanoi",
+      "link": "https://vincecoppola.substack.com/p/midnight-in-hanoi",
+      "published": "Wed, 23 Dec 2026 16:02:12 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 69,
-    "code": 0,
-    "wind_kmh": 10.9,
-    "wind_dir": 87,
-    "humidity": 15,
-    "precip_mm": 0.0,
+    "temp_f": 68,
+    "code": -1,
+    "wind_kmh": 0,
+    "wind_dir": 0,
+    "humidity": 14,
+    "precip_mm": 0,
     "sun_rise_min": 450,
     "sun_set_min": 1047,
-    "source": "open-meteo"
+    "source": "nws"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.5903,
+    "phase": 0.5931,
     "illum": 92,
     "name": "waning gibbous",
     "rise_min": 1237,
