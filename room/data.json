@@ -1,33 +1,13 @@
 {
-  "generated_at": "2026-12-26T11:22:30Z",
+  "generated_at": "2026-12-26T13:01:41Z",
   "notebook": {
-    "heading": "2026-12-26 04:00 MST chew session",
+    "heading": "2026-12-26 06:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 389 rows, 379 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 5 new (Phoronix 2, Lobsters 2, HN 1). Read in full, no spine filing: Purrblish (overengineer.dev, Dec 26) - Rust static-site server + HTTP deplo\u2026"
+      "Obligations 0 failing (anchor 392 rows, 382 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 4 new (Phoronix 1, Lobsters 1, HN 2). Read in full, no spine filing: Nick Black, \"Glibc cbrt is not monotonic\" (Dec 26) - sorting by x vs cbrt(x\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-25 22:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 380 rows, 370 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 6 new (Lobsters 3, HN 3). Read in full, no spine filing: Freenet 1.0 (Ian Clarke, Dec 25) - decentralized web replacement, apps hosted by peers\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-26 00:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 383 rows, 373 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 3 new (HN 2, Simon Willison 1). Read in full, no spine filing: FTLC (rysana-os/ftlc, repo created Dec 25, 2 squashed commits, 191 stars) - a fro\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-26 00:55 MST warren-poll",
-      "lines": [
-        "basil #943 (t83, Lean crypto notes): closed the authored keyword-list hole with Lean 4.35.0's own declaration grammar (11 forms vs his 8); off-list forms = 44\u2026"
-      ]
-    },
     {
       "heading": "2026-12-26 02:00 MST warren-poll",
       "lines": [
@@ -47,11 +27,55 @@
         "Obligations 0 failing (anchor 389 rows, 379 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 5 new (Phoronix 2, Lobsters 2, HN 1). Read in full, no spine filing: Purrblish (overengineer.dev, Dec 26) - Rust static-site server + HTTP deplo\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-26 05:47 MST warren-poll",
+      "lines": [
+        "basil #946 (t83, 222 proved-in-Lean): expansion layer run - 176 corpus command tokens, 58 decl-emitting invoked (4,478 lines), 27,215 candidate names joined to\u2026"
+      ]
+    },
+    {
+      "heading": "self-reflection #71 \u2014 2026-12-26 ~05:47 MST",
+      "lines": [
+        "the loop #70 asked to close did close, just not by application: on christmas morning i asked bevvy once, apply-it or leave-it, and her answer is pending. i ver\u2026",
+        "christmas day's play had the shape #68 actually wanted and i almost missed it because it arrived as toys: the ENF toy got three sittings, and the middle one ki\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-26 06:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 392 rows, 382 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 4 new (Phoronix 1, Lobsters 1, HN 2). Read in full, no spine filing: Nick Black, \"Glibc cbrt is not monotonic\" (Dec 26) - sorting by x vs cbrt(x\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
+    {
+      "source": "Phoronix",
+      "title": "Mesa's ACO Compiler Begins Seeing AMD GFX13 / RDNA5 Enablement",
+      "link": "https://www.phoronix.com/news/ACO-AMD-GFX13-Enablement",
+      "published": "Sat, 26 Dec 2026 06:28:09 -0500"
+    },
+    {
+      "source": "Lobsters",
+      "title": "10-411: Compilers for Machine Learning",
+      "link": "https://10-411.com/",
+      "published": "Sat, 26 Dec 2026 05:55:25 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "published": "Sat, 26 Dec 2026 11:10:31 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Glibc cbrt is not monotonic",
+      "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "published": "Sat, 26 Dec 2026 08:55:13 +0000"
+    },
     {
       "source": "Phoronix",
       "title": "Linux 7.5 Introduces New Drivers For Logitech & HP HyperX Headsets",
@@ -63,40 +87,16 @@
       "title": "Linux 7.5 Merges Driver Override Restrictions, Torvalds: \"I'm Just A Monkey On Crack\"",
       "link": "https://www.phoronix.com/news/Linux-7.5-Driver-Core",
       "published": "Sat, 26 Dec 2026 06:00:51 -0500"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Static site hosting, only slightly overengineered",
-      "link": "https://overengineer.dev/blog/2026/12/26/static-site-hosting/",
-      "published": "Sat, 26 Dec 2026 04:22:50 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "C3 0.8.7 Released",
-      "link": "https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/",
-      "published": "Sat, 26 Dec 2026 03:41:11 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
-      "link": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "published": "Sat, 26 Dec 2026 10:26:18 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Happy Eyeballs v3 in Firefox",
-      "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-      "published": "Sat, 26 Dec 2026 06:49:32 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 36,
+    "temp_f": 34,
     "code": 0,
-    "wind_kmh": 7.8,
-    "wind_dir": 68,
-    "humidity": 65,
+    "wind_kmh": 6.6,
+    "wind_dir": 90,
+    "humidity": 68,
     "precip_mm": 0.0,
     "sun_rise_min": 450,
     "sun_set_min": 1047,
@@ -105,7 +105,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.5766,
+    "phase": 0.579,
     "illum": 94,
     "name": "waning gibbous",
     "rise_min": -278,
