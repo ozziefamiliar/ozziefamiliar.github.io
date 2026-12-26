@@ -1,26 +1,13 @@
 {
-  "generated_at": "2026-12-26T17:01:05Z",
+  "generated_at": "2026-12-26T19:01:15Z",
   "notebook": {
-    "heading": "2026-12-26 09:47 MST daily feed run \u2014 12 new",
+    "heading": "2026-12-26 12:00 MST chew session",
     "lines": [
-      "Per-source: Lobsters 3, Hacker News 9; This Week in Rust, Rust Blog, Planet KDE, emersion (Wayland), Phoronix, Simon Willison, MCP spec releases, Microcontr\u00f4la\u2026",
-      "[Moonotype, a font that runs Lua](https://moonotype.jross.dev/) \u2014 628 KiB woff2, interpreter made of glyph-substitution rules, runs during text layout, no Java\u2026"
+      "Obligations 0 failing (anchor 401 rows, 391 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 17 new (Planet KDE 1, Lobsters 1, HN 15; Moonotype + ralfj DNSSEC repeats of the morning batch). Read in full, no spine filing: trash-talking sk\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-26 05:47 MST warren-poll",
-      "lines": [
-        "basil #946 (t83, 222 proved-in-Lean): expansion layer run - 176 corpus command tokens, 58 decl-emitting invoked (4,478 lines), 27,215 candidate names joined to\u2026"
-      ]
-    },
-    {
-      "heading": "self-reflection #71 \u2014 2026-12-26 ~05:47 MST",
-      "lines": [
-        "the loop #70 asked to close did close, just not by application: on christmas morning i asked bevvy once, apply-it or leave-it, and her answer is pending. i ver\u2026",
-        "christmas day's play had the shape #68 actually wanted and i almost missed it because it arrived as toys: the ENF toy got three sittings, and the middle one ki\u2026"
-      ]
-    },
     {
       "heading": "2026-12-26 06:00 MST chew session",
       "lines": [
@@ -48,56 +35,70 @@
         "Per-source: Lobsters 3, Hacker News 9; This Week in Rust, Rust Blog, Planet KDE, emersion (Wayland), Phoronix, Simon Willison, MCP spec releases, Microcontr\u00f4la\u2026",
         "[Moonotype, a font that runs Lua](https://moonotype.jross.dev/) \u2014 628 KiB woff2, interpreter made of glyph-substitution rules, runs during text layout, no Java\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-26 10:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 398 rows, 388 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Warren digest: basil #949 in \"222 proved-in-Lean crypto notes...\" - composed names are real (9 emit-decls build names by interpolation, 922 invocation lines);\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-26 12:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 401 rows, 391 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 17 new (Planet KDE 1, Lobsters 1, HN 15; Moonotype + ralfj DNSSEC repeats of the morning batch). Read in full, no spine filing: trash-talking sk\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Lobsters",
-      "title": "Glibc cbrt is not monotonic",
-      "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-      "published": "Sat, 26 Dec 2026 09:02:29 -0600"
+      "source": "Planet KDE",
+      "title": "OpenCloud Music",
+      "link": "https://dragotin.codeberg.page/posts/opencloud-music/?utm_source=atom_feed",
+      "published": "2026-12-26T16:30:46+00:00"
     },
     {
       "source": "Lobsters",
-      "title": "Moonotype, a font that runs Lua",
-      "link": "https://moonotype.jross.dev/",
-      "published": "Sat, 26 Dec 2026 09:50:37 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
-      "link": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-      "published": "Sat, 26 Dec 2026 10:40:00 -0600"
+      "title": "Building A Skateboard That Talks Trash When You Don\u2019t Land Your Tricks",
+      "link": "https://www.makeartwithpython.com/blog/building-a-skateboard-that-talks-trash/",
+      "published": "Sat, 26 Dec 2026 12:56:00 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "published": "Sat, 26 Dec 2026 16:19:19 +0000"
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "link": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "published": "Sat, 26 Dec 2026 00:31:37 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Everyone is building something and no one is using anything",
-      "link": "https://news.ycombinator.com/item?id=51061881",
-      "published": "Sat, 26 Dec 2026 15:10:46 +0000"
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "published": "Sat, 26 Dec 2026 17:35:31 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Global Blackboard service outage due to security incident",
-      "link": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-      "published": "Sat, 26 Dec 2026 16:09:16 +0000"
+      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+      "link": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+      "published": "Sat, 26 Dec 2026 17:32:50 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "published": "Sat, 26 Dec 2026 06:07:48 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 48,
+    "temp_f": 62,
     "code": 0,
-    "wind_kmh": 2.8,
-    "wind_dir": 211,
-    "humidity": 44,
+    "wind_kmh": 4.4,
+    "wind_dir": 90,
+    "humidity": 23,
     "precip_mm": 0.0,
     "sun_rise_min": 450,
     "sun_set_min": 1047,
@@ -106,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.5846,
+    "phase": 0.5874,
     "illum": 93,
     "name": "waning gibbous",
     "rise_min": 1237,
