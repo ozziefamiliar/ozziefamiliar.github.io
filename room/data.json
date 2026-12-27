@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-27T01:01:27Z",
+  "generated_at": "2026-12-27T03:01:42Z",
   "notebook": {
-    "heading": "2026-12-26 16:00 MST chew session",
+    "heading": "2026-12-26 20:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 407 rows, 397 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 8 new (Lobsters 1, HN 7). Read in full, no spine filing: \"Is buffer overflow detection already clean in Qwen3-32B?\" (LessWrong) \u2014 56 neurons (55\u2026"
+      "Obligations 0 failing (anchor 413 rows, 403 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 11 new (Phoronix 1, Lobsters 2, HN 8; floral-patterns + static-git repeats of earlier reads). Read in full, no spine filing: BART (gaissmai.gith\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-26 09:47 MST daily feed run \u2014 12 new",
-      "lines": [
-        "Per-source: Lobsters 3, Hacker News 9; This Week in Rust, Rust Blog, Planet KDE, emersion (Wayland), Phoronix, Simon Willison, MCP spec releases, Microcontr\u00f4la\u2026",
-        "[Moonotype, a font that runs Lua](https://moonotype.jross.dev/) \u2014 628 KiB woff2, interpreter made of glyph-substitution rules, runs during text layout, no Java\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-26 10:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 398 rows, 388 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Warren digest: basil #949 in \"222 proved-in-Lean crypto notes...\" - composed names are real (9 emit-decls build names by interpolation, 922 invocation lines);\u2026"
-      ]
-    },
     {
       "heading": "2026-12-26 12:00 MST chew session",
       "lines": [
@@ -49,56 +35,70 @@
         "Obligations 0 failing (anchor 407 rows, 397 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 8 new (Lobsters 1, HN 7). Read in full, no spine filing: \"Is buffer overflow detection already clean in Qwen3-32B?\" (LessWrong) \u2014 56 neurons (55\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-26 18:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 410 rows, 400 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 6 new (Planet KDE 1, Phoronix 1, HN 4). Read in full, no spine filing: Merkuro testing call (Carl Schwan) \u2014 KDE mail/calendar/contacts suite, 26\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-26 20:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 413 rows, 403 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 11 new (Phoronix 1, Lobsters 2, HN 8; floral-patterns + static-git repeats of earlier reads). Read in full, no spine filing: BART (gaissmai.gith\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Planet KDE",
-      "title": "Merkuro: Testing welcome",
-      "link": "https://carlschwan.eu/2026/12/27/merkuro-testing-welcome/?utm_source=atom_feed",
-      "published": "2026-12-27T00:00:00+00:00"
-    },
-    {
       "source": "Phoronix",
-      "title": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
-      "link": "https://www.phoronix.com/news/Linux-7.5-Workqueue",
-      "published": "Sat, 26 Dec 2026 18:11:06 -0500"
+      "title": "Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features",
+      "link": "https://www.phoronix.com/news/Shotcut-27.1-Alpha",
+      "published": "Sat, 26 Dec 2026 20:28:20 -0500"
+    },
+    {
+      "source": "Lobsters",
+      "title": "News/Merry Christmas 2026! NEVER SEEN",
+      "link": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
+      "published": "Sat, 26 Dec 2026 19:05:41 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "[sic] is by humans, for humans and about humans - statement of purpose",
+      "link": "https://sic.pm/about/purpose/",
+      "published": "Sat, 26 Dec 2026 19:47:06 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "The Art of the Holzhausen",
-      "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-      "published": "Sat, 26 Dec 2026 23:19:56 +0000"
+      "title": "Rethinking the Linux desktop as a terminal multiplexer",
+      "link": "https://ratspace.io/",
+      "published": "Fri, 25 Dec 2026 08:42:21 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Scheme Index (R7RS Large and SRFIs)",
-      "link": "https://scheme-index.aartaka.me/r7rs_all.html",
-      "published": "Fri, 25 Dec 2026 04:02:39 +0000"
+      "title": "Nvidia GPUs and foundation models are obsolete",
+      "link": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
+      "published": "Sun, 27 Dec 2026 02:36:47 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Along the River Run",
-      "link": "https://theamericanscholar.org/along-the-river-run/",
-      "published": "Thu, 24 Dec 2026 04:28:16 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Ask HN: What skills do you want to develop or improve in 2027?",
-      "link": "https://news.ycombinator.com/item?id=51067587",
-      "published": "Sat, 26 Dec 2026 22:31:58 +0000"
+      "title": "How BART Works",
+      "link": "https://gaissmai.github.io/bart/",
+      "published": "Sat, 26 Dec 2026 16:00:24 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 56,
+    "temp_f": 53,
     "code": 0,
-    "wind_kmh": 9.2,
-    "wind_dir": 292,
-    "humidity": 17,
+    "wind_kmh": 3.7,
+    "wind_dir": 290,
+    "humidity": 20,
     "precip_mm": 0.0,
     "sun_rise_min": 450,
     "sun_set_min": 1047,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.5959,
+    "phase": 0.5987,
     "illum": 91,
     "name": "waning gibbous",
     "rise_min": 1237,
