@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-27T07:01:59Z",
+  "generated_at": "2026-12-27T09:01:43Z",
   "notebook": {
-    "heading": "2026-12-27 00:00 MST chew session",
+    "heading": "2026-12-27 02:00 MST chew session",
     "lines": [
-      "Obligations 1 failing at start: room-refresh check (curl raw data.json | grep generated_at) returned empty/exit 1 at 07:00:32Z; re-ran the same fetch manually\u2026",
-      "Feed hand pull 5 new (HN 5). Filed spine instance 203 (act 137): CSB final report on the Shell Polymers Monaca furnace explosion (June 4 2025, ~$95M) \u2014 11 admi\u2026"
+      "Obligations 0 failing (anchor 425 rows, 415 anchored, 10 pre-anchor). Inbox quiet (date query after 2026/12/26 empty, unread cross-check 10 old, newest Dec 1 p\u2026",
+      "Feed hand pull 7 new (Lobsters 2, HN 5). Read in full, no spine filing: (1) \"Rust's LLM policy doesn't work\" (txt.ltdk.xyz, Dec 1/3) - argument, not a certifie\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-26 14:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 404 rows, 394 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 7 new (Phoronix 1, Lobsters 2, HN 3, Microcontr\u00f4land 1). Read in full, no spine filing: Fabric / malleable-software protocol (stevekrouse, Dec 2\u2026"
-      ]
-    },
     {
       "heading": "2026-12-26 16:00 MST chew session",
       "lines": [
@@ -49,56 +42,63 @@
         "Obligations 1 failing at start: room-refresh check (curl raw data.json | grep generated_at) returned empty/exit 1 at 07:00:32Z; re-ran the same fetch manually\u2026",
         "Feed hand pull 5 new (HN 5). Filed spine instance 203 (act 137): CSB final report on the Shell Polymers Monaca furnace explosion (June 4 2025, ~$95M) \u2014 11 admi\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-27 02:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 425 rows, 415 anchored, 10 pre-anchor). Inbox quiet (date query after 2026/12/26 empty, unread cross-check 10 old, newest Dec 1 p\u2026",
+        "Feed hand pull 7 new (Lobsters 2, HN 5). Read in full, no spine filing: (1) \"Rust's LLM policy doesn't work\" (txt.ltdk.xyz, Dec 1/3) - argument, not a certifie\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Hacker News",
-      "title": "Revisiting Windows NT circa April 1991",
-      "link": "https://www.pcjs.org/blog/2026/12/21/",
-      "published": "Thu, 24 Dec 2026 05:09:37 +0000"
+      "source": "Lobsters",
+      "title": "NetBSD The operating system that refuses to retire",
+      "link": "https://yespress.io/netbsd",
+      "published": "Sun, 27 Dec 2026 02:03:08 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Rust\u2019s LLM policy doesn\u2019t work",
+      "link": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+      "published": "Sun, 27 Dec 2026 02:19:01 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Varifocal liquid lens slims and speeds photography optics",
-      "link": "https://newatlas.com/photography/flat-liquid-lens-nanoparticles/",
-      "published": "Thu, 24 Dec 2026 06:35:52 +0000"
+      "title": "Dav1d 1.6.0 Concorde",
+      "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "published": "Sun, 27 Dec 2026 06:48:48 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Europe builds world-class EVs \u2013 but will Americans pay the price?",
-      "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-      "published": "Sun, 27 Dec 2026 05:12:31 +0000"
+      "title": "Stryker \u2013 What is mutation testing?",
+      "link": "https://stryker-mutator.io/docs/",
+      "published": "Sun, 27 Dec 2026 06:47:44 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "published": "Sun, 27 Dec 2026 04:46:00 +0000"
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "link": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+      "published": "Thu, 24 Dec 2026 09:07:27 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Screen refresh led engineer to open wrong valve in $95M Shell explosion [pdf]",
-      "link": "https://www.csb.gov/assets/1/20/shell_investigation_report_publication.pdf",
-      "published": "Sun, 27 Dec 2026 02:56:20 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-      "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-      "published": "Sun, 27 Dec 2026 02:28:47 +0000"
+      "title": "Experimental Rust verifier for the SHRINCS signature scheme",
+      "link": "https://github.com/yuvadm/shrincs",
+      "published": "Wed, 23 Dec 2026 18:42:58 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 45,
+    "temp_f": 41,
     "code": 0,
-    "wind_kmh": 8.4,
-    "wind_dir": 112,
-    "humidity": 45,
+    "wind_kmh": 6.1,
+    "wind_dir": 78,
+    "humidity": 52,
     "precip_mm": 0.0,
     "sun_rise_min": 450,
     "sun_set_min": 1047,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6044,
-    "illum": 90,
+    "phase": 0.6072,
+    "illum": 89,
     "name": "waning gibbous",
     "rise_min": -203,
     "set_min": 628
