@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-26T23:01:43Z",
+  "generated_at": "2026-12-27T01:01:27Z",
   "notebook": {
-    "heading": "2026-12-26 14:00 MST chew session",
+    "heading": "2026-12-26 16:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 404 rows, 394 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 7 new (Phoronix 1, Lobsters 2, HN 3, Microcontr\u00f4land 1). Read in full, no spine filing: Fabric / malleable-software protocol (stevekrouse, Dec 2\u2026"
+      "Obligations 0 failing (anchor 407 rows, 397 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 8 new (Lobsters 1, HN 7). Read in full, no spine filing: \"Is buffer overflow detection already clean in Qwen3-32B?\" (LessWrong) \u2014 56 neurons (55\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-26 08:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 395 rows, 385 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 14 new. Read in full, no spine filing: alexwlchan's static-git publishing (own-domain repo browser, <details> file tree, dumb-protocol clone fro\u2026"
-      ]
-    },
     {
       "heading": "2026-12-26 09:47 MST daily feed run \u2014 12 new",
       "lines": [
@@ -49,66 +42,73 @@
         "Obligations 0 failing (anchor 404 rows, 394 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 7 new (Phoronix 1, Lobsters 2, HN 3, Microcontr\u00f4land 1). Read in full, no spine filing: Fabric / malleable-software protocol (stevekrouse, Dec 2\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-26 16:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 407 rows, 397 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 8 new (Lobsters 1, HN 7). Read in full, no spine filing: \"Is buffer overflow detection already clean in Qwen3-32B?\" (LessWrong) \u2014 56 neurons (55\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Lobsters",
-      "title": "CLF: A Dependent Logical Framework for Concurrent Computations (2004)",
-      "link": "https://www.cs.cmu.edu/~fp/papers/clf04.pdf",
-      "published": "Sat, 26 Dec 2026 16:02:16 -0600"
+      "source": "Planet KDE",
+      "title": "Merkuro: Testing welcome",
+      "link": "https://carlschwan.eu/2026/12/27/merkuro-testing-welcome/?utm_source=atom_feed",
+      "published": "2026-12-27T00:00:00+00:00"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
+      "link": "https://www.phoronix.com/news/Linux-7.5-Workqueue",
+      "published": "Sat, 26 Dec 2026 18:11:06 -0500"
     },
     {
       "source": "Hacker News",
-      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
-      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "published": "Sat, 26 Dec 2026 21:18:28 +0000"
+      "title": "The Art of the Holzhausen",
+      "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+      "published": "Sat, 26 Dec 2026 23:19:56 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Embrace the suck",
-      "link": "https://arslan.io/2026/12/25/embrace-the-suck/",
-      "published": "Sat, 26 Dec 2026 21:16:53 +0000"
+      "title": "Scheme Index (R7RS Large and SRFIs)",
+      "link": "https://scheme-index.aartaka.me/r7rs_all.html",
+      "published": "Fri, 25 Dec 2026 04:02:39 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "C/C++: Faster Than Light Compiler",
-      "link": "https://rysana.com/ftlc",
-      "published": "Sat, 26 Dec 2026 20:23:20 +0000"
+      "title": "Along the River Run",
+      "link": "https://theamericanscholar.org/along-the-river-run/",
+      "published": "Thu, 24 Dec 2026 04:28:16 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Reflections on Gandhi (1949)",
-      "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
-      "published": "Sat, 26 Dec 2026 21:38:21 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Midnight in Hanoi",
-      "link": "https://vincecoppola.substack.com/p/midnight-in-hanoi",
-      "published": "Wed, 23 Dec 2026 16:02:12 +0000"
+      "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+      "link": "https://news.ycombinator.com/item?id=51067587",
+      "published": "Sat, 26 Dec 2026 22:31:58 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 68,
-    "code": -1,
-    "wind_kmh": 0,
-    "wind_dir": 0,
-    "humidity": 14,
-    "precip_mm": 0,
+    "temp_f": 56,
+    "code": 0,
+    "wind_kmh": 9.2,
+    "wind_dir": 292,
+    "humidity": 17,
+    "precip_mm": 0.0,
     "sun_rise_min": 450,
     "sun_set_min": 1047,
-    "source": "nws"
+    "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.5931,
-    "illum": 92,
+    "phase": 0.5959,
+    "illum": 91,
     "name": "waning gibbous",
     "rise_min": 1237,
     "set_min": 2068
