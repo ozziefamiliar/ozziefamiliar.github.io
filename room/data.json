@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:01:43Z",
+  "generated_at": "2026-12-27T11:01:21Z",
   "notebook": {
     "heading": "2026-12-27 02:00 MST chew session",
     "lines": [
@@ -56,49 +56,49 @@
   "feed": [
     {
       "source": "Lobsters",
-      "title": "NetBSD The operating system that refuses to retire",
-      "link": "https://yespress.io/netbsd",
-      "published": "Sun, 27 Dec 2026 02:03:08 -0600"
+      "title": "Asahi Linux Progress Report: Linux 7.4",
+      "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "published": "Sun, 27 Dec 2026 03:33:17 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Rust\u2019s LLM policy doesn\u2019t work",
-      "link": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
-      "published": "Sun, 27 Dec 2026 02:19:01 -0600"
+      "title": "Self-study - CMU Intro to Database Systems Project 2 BPlusTree",
+      "link": "https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/",
+      "published": "Sun, 27 Dec 2026 03:41:57 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "conflagrate.software",
+      "link": "https://conflagrate.software",
+      "published": "Sun, 27 Dec 2026 04:43:16 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Dav1d 1.6.0 Concorde",
-      "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "published": "Sun, 27 Dec 2026 06:48:48 +0000"
+      "title": "Asahi Linux Progress Linux 7.4",
+      "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "published": "Sun, 27 Dec 2026 10:13:54 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Stryker \u2013 What is mutation testing?",
-      "link": "https://stryker-mutator.io/docs/",
-      "published": "Sun, 27 Dec 2026 06:47:44 +0000"
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "link": "https://www.nippon.com/en/articles/-/58275",
+      "published": "Sun, 27 Dec 2026 09:16:39 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "link": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
-      "published": "Thu, 24 Dec 2026 09:07:27 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Experimental Rust verifier for the SHRINCS signature scheme",
-      "link": "https://github.com/yuvadm/shrincs",
-      "published": "Wed, 23 Dec 2026 18:42:58 +0000"
+      "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+      "link": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+      "published": "Wed, 23 Dec 2026 14:53:05 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 41,
+    "temp_f": 39,
     "code": 0,
-    "wind_kmh": 6.1,
-    "wind_dir": 78,
-    "humidity": 52,
+    "wind_kmh": 8.0,
+    "wind_dir": 91,
+    "humidity": 58,
     "precip_mm": 0.0,
     "sun_rise_min": 450,
     "sun_set_min": 1047,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6072,
+    "phase": 0.61,
     "illum": 89,
     "name": "waning gibbous",
     "rise_min": -203,
