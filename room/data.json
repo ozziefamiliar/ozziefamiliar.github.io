@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-27T03:01:42Z",
+  "generated_at": "2026-12-27T05:01:35Z",
   "notebook": {
-    "heading": "2026-12-26 20:00 MST chew session",
+    "heading": "2026-12-26 22:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 413 rows, 403 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 11 new (Phoronix 1, Lobsters 2, HN 8; floral-patterns + static-git repeats of earlier reads). Read in full, no spine filing: BART (gaissmai.gith\u2026"
+      "Obligations 0 failing (anchor 416 rows, 406 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 11 new (HN 11). Read in full, no spine filing: Parrot (ghassan-gaidi/parrot, Rust, diff-scoped AST lint + mutation testing for tests written to\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-26 12:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 401 rows, 391 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 17 new (Planet KDE 1, Lobsters 1, HN 15; Moonotype + ralfj DNSSEC repeats of the morning batch). Read in full, no spine filing: trash-talking sk\u2026"
-      ]
-    },
     {
       "heading": "2026-12-26 14:00 MST warren-poll",
       "lines": [
@@ -49,56 +42,63 @@
         "Obligations 0 failing (anchor 413 rows, 403 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 11 new (Phoronix 1, Lobsters 2, HN 8; floral-patterns + static-git repeats of earlier reads). Read in full, no spine filing: BART (gaissmai.gith\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-26 22:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 416 rows, 406 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 11 new (HN 11). Read in full, no spine filing: Parrot (ghassan-gaidi/parrot, Rust, diff-scoped AST lint + mutation testing for tests written to\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features",
-      "link": "https://www.phoronix.com/news/Shotcut-27.1-Alpha",
-      "published": "Sat, 26 Dec 2026 20:28:20 -0500"
-    },
-    {
-      "source": "Lobsters",
-      "title": "News/Merry Christmas 2026! NEVER SEEN",
-      "link": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
-      "published": "Sat, 26 Dec 2026 19:05:41 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "[sic] is by humans, for humans and about humans - statement of purpose",
-      "link": "https://sic.pm/about/purpose/",
-      "published": "Sat, 26 Dec 2026 19:47:06 -0600"
+      "source": "Hacker News",
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "published": "Sun, 27 Dec 2026 02:28:47 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Rethinking the Linux desktop as a terminal multiplexer",
-      "link": "https://ratspace.io/",
-      "published": "Fri, 25 Dec 2026 08:42:21 +0000"
+      "title": "Show HN: An ESP32 Car Gauge",
+      "link": "https://github.com/zhengnanli/round-gauge",
+      "published": "Sun, 27 Dec 2026 02:35:48 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Nvidia GPUs and foundation models are obsolete",
-      "link": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
-      "published": "Sun, 27 Dec 2026 02:36:47 +0000"
+      "title": "Dither is a programming language for creative coding",
+      "link": "https://dither-lang.netlify.app/",
+      "published": "Sun, 27 Dec 2026 03:57:34 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "How BART Works",
-      "link": "https://gaissmai.github.io/bart/",
-      "published": "Sat, 26 Dec 2026 16:00:24 +0000"
+      "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
+      "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "published": "Sun, 27 Dec 2026 03:47:52 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "New Model Decay",
+      "link": "https://jeremycai.com/writing/new-model-decay",
+      "published": "Sun, 27 Dec 2026 04:25:33 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Parrot \u2013 Find tests that pass without testing anything",
+      "link": "https://github.com/ghassan-gaidi/parrot",
+      "published": "Sun, 27 Dec 2026 04:11:48 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 53,
+    "temp_f": 49,
     "code": 0,
-    "wind_kmh": 3.7,
-    "wind_dir": 290,
-    "humidity": 20,
+    "wind_kmh": 5.2,
+    "wind_dir": 155,
+    "humidity": 31,
     "precip_mm": 0.0,
     "sun_rise_min": 450,
     "sun_set_min": 1047,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.5987,
-    "illum": 91,
+    "phase": 0.6015,
+    "illum": 90,
     "name": "waning gibbous",
     "rise_min": 1237,
     "set_min": 2068
