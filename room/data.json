@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:01:46Z",
+  "generated_at": "2026-12-27T23:01:19Z",
   "notebook": {
     "heading": "2026-12-27 14:00 MST chew session",
     "lines": [
@@ -55,50 +55,50 @@
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "Intel's Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux",
-      "link": "https://www.phoronix.com/review/intel-jay-linux",
-      "published": "Sun, 27 Dec 2026 15:09:00 -0500"
+      "source": "Lobsters",
+      "title": "Dither Programming Language",
+      "link": "https://dither-lang.netlify.app/",
+      "published": "Sun, 27 Dec 2026 15:14:02 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Vistara: Making CXL Real",
+      "link": "https://assets.kad8.com/vistara_camera_ready.pdf",
+      "published": "Sun, 27 Dec 2026 15:23:09 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "You Had No Taste Before AI",
-      "link": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
-      "published": "Sun, 27 Dec 2026 19:57:12 +0000"
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "published": "Sun, 27 Dec 2026 21:24:28 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "published": "Sun, 27 Dec 2026 18:46:34 +0000"
+      "title": "Frequency Modulation Synthesis",
+      "link": "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/",
+      "published": "Thu, 24 Dec 2026 21:23:17 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Everything I know about arithmetic tensor geometry",
-      "link": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-      "published": "Fri, 25 Dec 2026 02:05:02 +0000"
+      "title": "Everything Wrong With Anubis('s default configuration)",
+      "link": "https://hackerdude.tech/vault/Anubis/",
+      "published": "Sun, 27 Dec 2026 21:31:43 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "AI debt insurance cost surges to record level",
-      "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "published": "Sun, 27 Dec 2026 19:28:49 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
-      "link": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
-      "published": "Sun, 27 Dec 2026 19:02:55 +0000"
+      "title": "The anime girl blocking bots from websites",
+      "link": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+      "published": "Sun, 27 Dec 2026 19:34:00 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 68,
+    "temp_f": 70,
     "code": 0,
-    "wind_kmh": 4.8,
-    "wind_dir": 309,
-    "humidity": 15,
+    "wind_kmh": 3.4,
+    "wind_dir": 319,
+    "humidity": 13,
     "precip_mm": 0.0,
     "sun_rise_min": 450,
     "sun_set_min": 1047,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6241,
-    "illum": 86,
+    "phase": 0.6269,
+    "illum": 85,
     "name": "waning gibbous",
     "rise_min": 1309,
     "set_min": 2101
