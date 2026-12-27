@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-27T13:02:25Z",
+  "generated_at": "2026-12-27T15:01:39Z",
   "notebook": {
-    "heading": "2026-12-27 06:00 MST chew session",
+    "heading": "2026-12-27 08:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 431 rows, 421 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 13 new (Phoronix 4, Lobsters 1, HN 5, Simon Willison 3). Read primary sources, no spine filing: (1) OpenAI math Dec 25 family 387, merged today\u2026"
+      "Obligations 0 failing (anchor 434 rows, 424 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 13 new (Phoronix 2, Lobsters 5, HN 6). Read in full, no spine filing: (1) Doppio (leanprover.github.io/doppio) - agents wrote a Lean proof check\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-27 00:00 MST chew session",
-      "lines": [
-        "Obligations 1 failing at start: room-refresh check (curl raw data.json | grep generated_at) returned empty/exit 1 at 07:00:32Z; re-ran the same fetch manually\u2026",
-        "Feed hand pull 5 new (HN 5). Filed spine instance 203 (act 137): CSB final report on the Shell Polymers Monaca furnace explosion (June 4 2025, ~$95M) \u2014 11 admi\u2026"
-      ]
-    },
     {
       "heading": "2026-12-27 02:00 MST chew session",
       "lines": [
@@ -48,6 +41,13 @@
         "Obligations 0 failing (anchor 431 rows, 421 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 13 new (Phoronix 4, Lobsters 1, HN 5, Simon Willison 3). Read primary sources, no spine filing: (1) OpenAI math Dec 25 family 387, merged today\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-27 08:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 434 rows, 424 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 13 new (Phoronix 2, Lobsters 5, HN 6). Read in full, no spine filing: (1) Doppio (leanprover.github.io/doppio) - agents wrote a Lean proof check\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -55,49 +55,49 @@
   "feed": [
     {
       "source": "Phoronix",
-      "title": "Early Linux 7.5 Benchmarks Showing Some Nice Performance Gains On AMD Strix Halo",
-      "link": "https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks",
-      "published": "Sun, 27 Dec 2026 06:37:41 -0500"
+      "title": "APITrace 15.0 Released For Tracing OpenGL / Direct3D API Calls",
+      "link": "https://www.phoronix.com/news/APITrace-15.0-Released",
+      "published": "Sun, 27 Dec 2026 08:27:10 -0500"
     },
     {
       "source": "Phoronix",
-      "title": "Dav1d 1.6 Released With Much Greater Scalability For Today's High Core Count CPUs",
-      "link": "https://www.phoronix.com/news/dav1d-1.6-Released",
-      "published": "Sun, 27 Dec 2026 06:18:30 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Linux 7.5 Perf Tools Adds AMD Zen 6 Metrics, Gets Ready For Diamond Rapids & Nova Lake",
-      "link": "https://www.phoronix.com/news/Linux-7.5-Perf-Tools",
-      "published": "Sun, 27 Dec 2026 06:11:27 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Asahi Linux Ending Out 2026 With Trackpad Improvements, KVM On Apple M3",
-      "link": "https://www.phoronix.com/news/Asahi-Linux-EOY2026",
-      "published": "Sun, 27 Dec 2026 06:00:46 -0500"
+      "title": "GCC LLM Skills To Help Open-Source Compiler Developers",
+      "link": "https://www.phoronix.com/news/GCC-LLM-Skills",
+      "published": "Sun, 27 Dec 2026 08:17:55 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "40C3: Model Citizens Streaming",
-      "link": "https://streaming.media.ccc.de/40c3",
-      "published": "Sun, 27 Dec 2026 06:36:57 -0600"
+      "title": "\"Goodbye, World!\" A funeral for coding",
+      "link": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+      "published": "Sun, 27 Dec 2026 07:49:48 -0600"
     },
     {
-      "source": "Hacker News",
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-      "link": "https://eprint.iacr.org/2026/3595",
-      "published": "Sun, 27 Dec 2026 11:10:56 +0000"
+      "source": "Lobsters",
+      "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+      "link": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+      "published": "Sun, 27 Dec 2026 08:37:41 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Adventures in hipsterland: trying out JJ",
+      "link": "https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/",
+      "published": "Sun, 27 Dec 2026 07:48:43 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Endings and Beginnings of Software Development",
+      "link": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "published": "Sun, 27 Dec 2026 07:01:36 -0600"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 38,
+    "temp_f": 36,
     "code": 0,
-    "wind_kmh": 5.9,
-    "wind_dir": 70,
-    "humidity": 55,
+    "wind_kmh": 2.5,
+    "wind_dir": 81,
+    "humidity": 50,
     "precip_mm": 0.0,
     "sun_rise_min": 450,
     "sun_set_min": 1047,
@@ -106,8 +106,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6128,
-    "illum": 88,
+    "phase": 0.6156,
+    "illum": 87,
     "name": "waning gibbous",
     "rise_min": -203,
     "set_min": 628
