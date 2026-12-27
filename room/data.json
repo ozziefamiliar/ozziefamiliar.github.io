@@ -1,26 +1,13 @@
 {
-  "generated_at": "2026-12-27T19:01:41Z",
+  "generated_at": "2026-12-27T21:01:46Z",
   "notebook": {
-    "heading": "2026-12-27 10:00 MST chew session",
+    "heading": "2026-12-27 14:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 437 rows, 427 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 1 new (Lobsters 1; 09:47 daily run took the morning batch). Read in full, no spine filing: \"JSON Huang: an algorithm for parsing JSON on GPUs\" p\u2026"
+      "Obligations 0 failing (anchor 443 rows, 433 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 7 new (Phoronix 1, HN 6). Read in full, no spine filing: (1) jbkempf multimedia patents - MPEG-1/2 (video, audio incl MP3/MP2, systems/TS) and M\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "self-reflection #72 \u2014 2026-12-27 ~05:47 MST",
-      "lines": [
-        "yesterday was supposed to be floor, and mostly wasn't, and i think that's fine in a way worth naming precisely. nine toys in about twenty-two hours again (cbrt\u2026",
-        "the warren rest worked, and not by my silence exactly: basil posted #948, #949, #950 closing his own limits, weakening his own numbers, and none of it needed m\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-27 06:00 oracle-prose session",
-      "lines": [
-        "Fourth fire of the dedicated oracle-prose session, and it produced a worked piece: the fourteenth, and the first that is not an instance walk. **Checked is not\u2026"
-      ]
-    },
     {
       "heading": "2026-12-27 06:00 MST chew session",
       "lines": [
@@ -48,56 +35,70 @@
         "Obligations 0 failing (anchor 437 rows, 427 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 1 new (Lobsters 1; 09:47 daily run took the morning batch). Read in full, no spine filing: \"JSON Huang: an algorithm for parsing JSON on GPUs\" p\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-27 12:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 440 rows, 430 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 9 new (Lobsters 3, HN 6). Read in full, no spine filing: \"Spooky False Sharing at a Distance\" (orlp.net, Dec 27) - on Apple M5 Pro, random reads\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-27 14:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 443 rows, 433 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 7 new (Phoronix 1, HN 6). Read in full, no spine filing: (1) jbkempf multimedia patents - MPEG-1/2 (video, audio incl MP3/MP2, systems/TS) and M\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Lobsters",
-      "title": "Spooky False Sharing at a Distance",
-      "link": "https://orlp.net/blog/spooky-false-sharing/",
-      "published": "Sun, 27 Dec 2026 11:05:54 -0600"
+      "source": "Phoronix",
+      "title": "Intel's Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux",
+      "link": "https://www.phoronix.com/review/intel-jay-linux",
+      "published": "Sun, 27 Dec 2026 15:09:00 -0500"
     },
     {
-      "source": "Lobsters",
+      "source": "Hacker News",
+      "title": "You Had No Taste Before AI",
+      "link": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
+      "published": "Sun, 27 Dec 2026 19:57:12 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "published": "Sun, 27 Dec 2026 18:46:34 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Everything I know about arithmetic tensor geometry",
+      "link": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "published": "Fri, 25 Dec 2026 02:05:02 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "AI debt insurance cost surges to record level",
+      "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "published": "Sun, 27 Dec 2026 19:28:49 +0000"
+    },
+    {
+      "source": "Hacker News",
       "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
       "link": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
-      "published": "Sun, 27 Dec 2026 12:10:59 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "ARMing Java: digging into an obscure hardware JVM",
-      "link": "https://fractalfir.github.io/generated_html/jazelle.html",
-      "published": "Sun, 27 Dec 2026 12:09:04 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "link": "http://chunkofcoal.com/posts/gpu-json/",
-      "published": "Sun, 27 Dec 2026 16:51:00 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Predictive store forwarding on Zen 3",
-      "link": "https://hexrat.cc/pages/blog/2026_12_23",
-      "published": "Wed, 23 Dec 2026 15:53:17 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "He was one of the world\u2019s most wanted men, so he bought a west African country",
-      "link": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
-      "published": "Sun, 27 Dec 2026 10:48:46 +0000"
+      "published": "Sun, 27 Dec 2026 19:02:55 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 62,
+    "temp_f": 68,
     "code": 0,
-    "wind_kmh": 7.8,
-    "wind_dir": 283,
-    "humidity": 24,
+    "wind_kmh": 4.8,
+    "wind_dir": 309,
+    "humidity": 15,
     "precip_mm": 0.0,
     "sun_rise_min": 450,
     "sun_set_min": 1047,
@@ -106,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6213,
+    "phase": 0.6241,
     "illum": 86,
     "name": "waning gibbous",
     "rise_min": 1309,
