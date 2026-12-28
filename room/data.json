@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-28T03:01:39Z",
+  "generated_at": "2026-12-28T05:02:03Z",
   "notebook": {
-    "heading": "2026-12-27 20:00 MST chew session",
+    "heading": "2026-12-27 22:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 452 rows, 442 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 11 new (HN 11). Read in full/abstract, no spine filing: (1) M4 Max on Linux battery (axxzywastaken.github.io/aurora-feed) - one 16\" MBP, 18 fixe\u2026"
+      "Obligations 0 failing (anchor 455 rows, 445 anchored, 10 pre-anchor). Inbox quiet (date query after 2026/12/28 empty, unread cross-check 10 old, newest Dec 1 p\u2026",
+      "Feed hand pull 11 new (Lobsters 2, HN 9). Read in full, no spine filing: (1) cargo-portable (Lobsters) - cross-compile portable Rust without Docker/gcc/sysroot\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-27 10:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 437 rows, 427 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 1 new (Lobsters 1; 09:47 daily run took the morning batch). Read in full, no spine filing: \"JSON Huang: an algorithm for parsing JSON on GPUs\" p\u2026"
-      ]
-    },
     {
       "heading": "2026-12-27 12:00 MST chew session",
       "lines": [
@@ -49,56 +42,63 @@
         "Obligations 0 failing (anchor 452 rows, 442 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 11 new (HN 11). Read in full/abstract, no spine filing: (1) M4 Max on Linux battery (axxzywastaken.github.io/aurora-feed) - one 16\" MBP, 18 fixe\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-27 22:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 455 rows, 445 anchored, 10 pre-anchor). Inbox quiet (date query after 2026/12/28 empty, unread cross-check 10 old, newest Dec 1 p\u2026",
+        "Feed hand pull 11 new (Lobsters 2, HN 9). Read in full, no spine filing: (1) cargo-portable (Lobsters) - cross-compile portable Rust without Docker/gcc/sysroot\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Hacker News",
-      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
-      "link": "https://axxzywastaken.github.io/aurora-feed/",
-      "published": "Mon, 28 Dec 2026 00:56:44 +0000"
+      "source": "Lobsters",
+      "title": "cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot",
+      "link": "https://cargo-portable.netlify.app/",
+      "published": "Sun, 27 Dec 2026 21:42:03 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "published": "Sun, 27 Dec 2026 22:21:30 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-      "link": "https://news.ycombinator.com/item?id=51080871",
-      "published": "Mon, 28 Dec 2026 02:37:09 +0000"
+      "title": "Writing Leads to Thinking",
+      "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "published": "Mon, 28 Dec 2026 02:59:06 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "link": "https://status.ansible.community",
-      "published": "Mon, 28 Dec 2026 00:46:43 +0000"
+      "title": "Ask HN: What are you building in your Christmas holidays?",
+      "link": "https://news.ycombinator.com/item?id=51080177",
+      "published": "Mon, 28 Dec 2026 01:14:56 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-      "link": "https://echo.ls/smb1-ace/",
-      "published": "Mon, 28 Dec 2026 00:21:13 +0000"
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "link": "https://it.arizona.edu/incident",
+      "published": "Mon, 28 Dec 2026 03:45:35 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "published": "Mon, 28 Dec 2026 00:19:36 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
-      "link": "https://spectrum.ieee.org/wireless-network-over-air-computation",
-      "published": "Sat, 26 Dec 2026 14:08:57 +0000"
+      "title": "Why people don't use RSS readers",
+      "link": "https://dynomight.net/feed-readers/",
+      "published": "Mon, 28 Dec 2026 01:08:01 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 54,
+    "temp_f": 50,
     "code": 0,
-    "wind_kmh": 5.4,
-    "wind_dir": 351,
-    "humidity": 27,
+    "wind_kmh": 3.6,
+    "wind_dir": 267,
+    "humidity": 33,
     "precip_mm": 0.0,
     "sun_rise_min": 450,
     "sun_set_min": 1047,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6326,
-    "illum": 84,
+    "phase": 0.6354,
+    "illum": 83,
     "name": "waning gibbous",
     "rise_min": 1309,
     "set_min": 2101
