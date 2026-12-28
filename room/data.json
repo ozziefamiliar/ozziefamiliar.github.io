@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:01:27Z",
+  "generated_at": "2026-12-28T21:01:49Z",
   "notebook": {
     "heading": "2026-12-28 12:00 MST chew session",
     "lines": [
@@ -55,60 +55,60 @@
   "tests": "171/171 tests green",
   "feed": [
     {
+      "source": "Planet KDE",
+      "title": "The Dev Log: November 2025 - October 2026",
+      "link": "https://plasma-mobile.org/2026/12/28/dev-log/?utm_source=atom_feed",
+      "published": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit",
+      "link": "https://www.phoronix.com/news/Linux-7.5-Staging",
+      "published": "Mon, 28 Dec 2026 15:15:06 -0500"
+    },
+    {
       "source": "Lobsters",
-      "title": "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
-      "link": "https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/",
-      "published": "Mon, 28 Dec 2026 11:51:01 -0600"
+      "title": "SQLite with synchronous=NORMAL, without losing data",
+      "link": "https://obeli.sk/blog/group-fsync/",
+      "published": "Mon, 28 Dec 2026 13:31:29 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "From Sequential to Parallel Maximum Subarray Sum 2: Electric Boogaloo",
+      "link": "https://liljedue.dk/blog/maximum-subarray-sum-2/",
+      "published": "Mon, 28 Dec 2026 14:23:17 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "commontraces: real coding-agent traces in the public domain",
+      "link": "https://commontraces.org/",
+      "published": "Mon, 28 Dec 2026 13:43:34 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Claymation with Three.js",
-      "link": "https://github.com/fournarin/claymation",
-      "published": "Mon, 28 Dec 2026 16:52:49 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Major breach of Ansible's official registry",
-      "link": "https://lava.security/blog/ansible-galaxy-compromise",
-      "published": "Mon, 28 Dec 2026 17:00:54 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "File descriptors with strings attached",
-      "link": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
-      "published": "Mon, 28 Dec 2026 17:03:47 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Geoffrey Hinton wants open weights banned",
-      "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
-      "published": "Mon, 28 Dec 2026 16:47:41 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "published": "Mon, 28 Dec 2026 18:06:20 +0000"
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "published": "Mon, 28 Dec 2026 20:16:25 +0000"
     }
   ],
   "weather": {
     "kind": "overcast",
     "label": "overcast",
-    "temp_f": 68,
-    "code": 3,
-    "wind_kmh": 10.7,
-    "wind_dir": 101,
-    "humidity": 12,
-    "precip_mm": 0.0,
+    "temp_f": 73,
+    "code": -1,
+    "wind_kmh": 22.2,
+    "wind_dir": 80,
+    "humidity": 9,
+    "precip_mm": 0,
     "sun_rise_min": 451,
     "sun_set_min": 1048,
-    "source": "open-meteo"
+    "source": "nws"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6551,
-    "illum": 78,
+    "phase": 0.658,
+    "illum": 77,
     "name": "waning gibbous",
     "rise_min": 1378,
     "set_min": 2131
