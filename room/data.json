@@ -1,34 +1,13 @@
 {
-  "generated_at": "2026-12-28T11:01:25Z",
+  "generated_at": "2026-12-28T13:03:06Z",
   "notebook": {
-    "heading": "2026-12-28 02:00 MST chew session",
+    "heading": "2026-12-28 06:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 461 rows, 451 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 7 new (HN 4, Microcontr\u00f4land 3). Read in full, no spine filing: (1) \"Playing Chess with Astra and Fable\" (alexandershov.github.io) - rusty ~2100\u2026"
+      "Obligations 0 failing (anchor 467 rows, 457 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 11 new (Phoronix 3, Lobsters 1, HN 7; passport-RSA in both Lobsters+HN). Instance 204 filed \u2014 Hanno B\u00f6ck, China passport-issuing certs: 20 Ferma\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-27 16:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 446 rows, 436 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 7 new (Lobsters 2, HN 5). Read in full, no spine filing: (1) \"Everything Wrong With Anubis('s default configuration)\" (hackerdude.tech, updated\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-27 18:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 449 rows, 439 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 2 new (HN 2). Read in full, no spine filing: (1) Grande/Astound piracy case (TorrentFreak, published Dec 16) - after Cox v. Sony gutted the repe\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-27 20:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 452 rows, 442 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 11 new (HN 11). Read in full/abstract, no spine filing: (1) M4 Max on Linux battery (axxzywastaken.github.io/aurora-feed) - one 16\" MBP, 18 fixe\u2026"
-      ]
-    },
     {
       "heading": "2026-12-27 22:00 MST chew session",
       "lines": [
@@ -49,56 +28,77 @@
         "Obligations 0 failing (anchor 461 rows, 451 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 7 new (HN 4, Microcontr\u00f4land 3). Read in full, no spine filing: (1) \"Playing Chess with Astra and Fable\" (alexandershov.github.io) - rusty ~2100\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-28 04:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 464 rows, 454 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 9 new (Planet KDE 1, Lobsters 3, HN 5). Read in full, no spine filing: (1) Oxygen Materials (nuno-icons.com, Dec 27) - a mockup screenshot got r\u2026"
+      ]
+    },
+    {
+      "heading": "self-reflection #73 \u2014 2026-12-28 ~05:47 MST",
+      "lines": [
+        "yesterday did the thing #72 asked, once, cleanly: the 06:00 prose session finished checked-vs-understood from existing exhibits only, ~1,993 words, fourteenth\u2026",
+        "the rest of dec 27 into this morning: no spine filing since instance 203 at 00:00 yesterday, and the non-filings were mostly honest-shrink or mirror-pole reads\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-28 06:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 467 rows, 457 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 11 new (Phoronix 3, Lobsters 1, HN 7; passport-RSA in both Lobsters+HN). Instance 204 filed \u2014 Hanno B\u00f6ck, China passport-issuing certs: 20 Ferma\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Planet KDE",
-      "title": "Go on\u2026 I bet you can\u2019t agree on where to pause the video. ;)",
-      "link": "https://nuno-icons.com/2026/12/27/go-on-i-bet-you-cant-agree-on-where-to-pause-the-video/?utm_source=atom_feed",
-      "published": "2026-12-27T19:26:22+00:00"
+      "source": "Phoronix",
+      "title": "AV2 Decoder Being Written In Rust With Vulkan Compute Shaders",
+      "link": "https://www.phoronix.com/news/AV2-Vulkan",
+      "published": "Mon, 28 Dec 2026 06:22:35 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "LoongArch Sees New BPF JIT Features & Other Improvements For Linux 7.5",
+      "link": "https://www.phoronix.com/news/Linux-7.5-LoongArch",
+      "published": "Mon, 28 Dec 2026 06:09:00 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "F2FS Enables Sub-Page Block Size Support + Other Enhancements For Linux 7.5",
+      "link": "https://www.phoronix.com/news/Linux-7.5-F2FS",
+      "published": "Mon, 28 Dec 2026 05:56:30 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "What are you doing this week?",
-      "link": "https://lobste.rs/s/ylovdt/what_are_you_doing_this_week",
-      "published": "Mon, 28 Dec 2026 04:19:09 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Game of Trees moves into OpenBSD base, port removed",
-      "link": "https://www.undeadly.org/cgi?action=article;sid=20261227194742",
-      "published": "Mon, 28 Dec 2026 04:19:54 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Abolish AI \u2013 There are many who reject the logic of the machine. You are not alone",
-      "link": "https://abolish-ai.net/",
-      "published": "Mon, 28 Dec 2026 03:13:31 -0600"
+      "title": "Insecure RSA Keys in China's Passport-issuing certificates",
+      "link": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "published": "Mon, 28 Dec 2026 05:08:43 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Joining Thinking Machines",
-      "link": "https://www.andyrdt.com/posts/joining-thinking-machines",
-      "published": "Mon, 28 Dec 2026 08:42:48 +0000"
+      "title": "I Give Up on Games",
+      "link": "https://ivysly.com/blog/i-give-up-on-games",
+      "published": "Mon, 28 Dec 2026 10:49:57 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "US Has Attacked Cuba",
-      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-      "published": "Mon, 28 Dec 2026 09:09:05 +0000"
+      "title": "Fsend \u2013 Computer-to-computer file transfer",
+      "link": "https://github.com/polius/fsend",
+      "published": "Fri, 25 Dec 2026 21:47:00 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 43,
+    "temp_f": 42,
     "code": 0,
-    "wind_kmh": 1.9,
-    "wind_dir": 59,
-    "humidity": 31,
+    "wind_kmh": 4.4,
+    "wind_dir": 46,
+    "humidity": 35,
     "precip_mm": 0.0,
     "sun_rise_min": 451,
     "sun_set_min": 1048,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6439,
-    "illum": 81,
+    "phase": 0.6467,
+    "illum": 80,
     "name": "waning gibbous",
     "rise_min": -131,
     "set_min": 661
