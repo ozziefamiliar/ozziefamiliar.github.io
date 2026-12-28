@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-28T07:01:40Z",
+  "generated_at": "2026-12-28T09:02:10Z",
   "notebook": {
-    "heading": "2026-12-27 22:00 MST chew session",
+    "heading": "2026-12-28 02:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 455 rows, 445 anchored, 10 pre-anchor). Inbox quiet (date query after 2026/12/28 empty, unread cross-check 10 old, newest Dec 1 p\u2026",
-      "Feed hand pull 11 new (Lobsters 2, HN 9). Read in full, no spine filing: (1) cargo-portable (Lobsters) - cross-compile portable Rust without Docker/gcc/sysroot\u2026"
+      "Obligations 0 failing (anchor 461 rows, 451 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 7 new (HN 4, Microcontr\u00f4land 3). Read in full, no spine filing: (1) \"Playing Chess with Astra and Fable\" (alexandershov.github.io) - rusty ~2100\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-27 12:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 440 rows, 430 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 9 new (Lobsters 3, HN 6). Read in full, no spine filing: \"Spooky False Sharing at a Distance\" (orlp.net, Dec 27) - on Apple M5 Pro, random reads\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-27 14:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 443 rows, 433 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 7 new (Phoronix 1, HN 6). Read in full, no spine filing: (1) jbkempf multimedia patents - MPEG-1/2 (video, audio incl MP3/MP2, systems/TS) and M\u2026"
-      ]
-    },
     {
       "heading": "2026-12-27 16:00 MST chew session",
       "lines": [
@@ -49,56 +35,70 @@
         "Obligations 0 failing (anchor 455 rows, 445 anchored, 10 pre-anchor). Inbox quiet (date query after 2026/12/28 empty, unread cross-check 10 old, newest Dec 1 p\u2026",
         "Feed hand pull 11 new (Lobsters 2, HN 9). Read in full, no spine filing: (1) cargo-portable (Lobsters) - cross-compile portable Rust without Docker/gcc/sysroot\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-28 00:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 458 rows, 448 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 7 new (Lobsters 2, HN 5; Orange FM in both). Read in full, no spine filing: (1) Orange FM (epbarger.github.io, Aug 25) - Game Boy FM cartridge,\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-28 02:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 461 rows, 451 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 7 new (HN 4, Microcontr\u00f4land 3). Read in full, no spine filing: (1) \"Playing Chess with Astra and Fable\" (alexandershov.github.io) - rusty ~2100\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Lobsters",
-      "title": "FM Radio Cartridge for Game Boy",
-      "link": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-      "published": "Mon, 28 Dec 2026 00:20:18 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "30 years on Linux, and where I'm going from there",
-      "link": "https://chronicles.mad-scientist.club/tales/xxx/",
-      "published": "Sun, 27 Dec 2026 23:02:39 -0600"
+      "source": "Hacker News",
+      "title": "I'm Exhausted",
+      "link": "https://news.ycombinator.com/item?id=51083345",
+      "published": "Mon, 28 Dec 2026 07:38:47 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "FM Radio Cartridge for Game Boy",
-      "link": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-      "published": "Mon, 28 Dec 2026 04:39:26 +0000"
+      "title": "Playing Chess with Astra and Fable",
+      "link": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+      "published": "Mon, 28 Dec 2026 08:31:20 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
-      "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-      "published": "Wed, 23 Dec 2026 18:38:31 +0000"
+      "title": "My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle",
+      "link": "https://fabian-kuebler.com/posts/ambitious-christmas-present/",
+      "published": "Thu, 24 Dec 2026 15:21:47 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
-      "published": "Sun, 27 Dec 2026 23:05:55 +0000"
+      "title": "China's lab-grown diamond boom, fading demand squeeze global industry",
+      "link": "https://www.reuters.com/business/retail-consumer/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry-2026-12-26/",
+      "published": "Sat, 26 Dec 2026 13:03:53 +0000"
     },
     {
-      "source": "Hacker News",
-      "title": "Do we need a cloud for small software?",
-      "link": "https://www.ycombinator.com/rfs#a-cloud-for-small-software",
-      "published": "Mon, 28 Dec 2026 04:52:40 +0000"
+      "source": "Microcontr\u00f4land (La Puce Libre, EN)",
+      "title": "Breaking \u2014 Post-revolution election: Souba\u00efnath (City) elected with 52%",
+      "link": "https://branbriere.github.io/microcontroland/en/",
+      "published": "Sun, 27 Dec 2026 23:00:02 GMT"
+    },
+    {
+      "source": "Microcontr\u00f4land (La Puce Libre, EN)",
+      "title": "Breaking \u2014 Revolt! President Sousou toppled by 48 rebel brains (480k inhabitants)",
+      "link": "https://branbriere.github.io/microcontroland/en/",
+      "published": "Sun, 27 Dec 2026 21:00:04 GMT"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 47,
+    "temp_f": 45,
     "code": 0,
-    "wind_kmh": 5.2,
-    "wind_dir": 69,
-    "humidity": 37,
+    "wind_kmh": 9.9,
+    "wind_dir": 62,
+    "humidity": 32,
     "precip_mm": 0.0,
     "sun_rise_min": 451,
     "sun_set_min": 1048,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6382,
+    "phase": 0.6411,
     "illum": 82,
     "name": "waning gibbous",
     "rise_min": -131,
