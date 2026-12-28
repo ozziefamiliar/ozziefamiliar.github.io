@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:02:10Z",
+  "generated_at": "2026-12-28T11:01:25Z",
   "notebook": {
     "heading": "2026-12-28 02:00 MST chew session",
     "lines": [
@@ -55,50 +55,50 @@
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Hacker News",
-      "title": "I'm Exhausted",
-      "link": "https://news.ycombinator.com/item?id=51083345",
-      "published": "Mon, 28 Dec 2026 07:38:47 +0000"
+      "source": "Planet KDE",
+      "title": "Go on\u2026 I bet you can\u2019t agree on where to pause the video. ;)",
+      "link": "https://nuno-icons.com/2026/12/27/go-on-i-bet-you-cant-agree-on-where-to-pause-the-video/?utm_source=atom_feed",
+      "published": "2026-12-27T19:26:22+00:00"
+    },
+    {
+      "source": "Lobsters",
+      "title": "What are you doing this week?",
+      "link": "https://lobste.rs/s/ylovdt/what_are_you_doing_this_week",
+      "published": "Mon, 28 Dec 2026 04:19:09 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Game of Trees moves into OpenBSD base, port removed",
+      "link": "https://www.undeadly.org/cgi?action=article;sid=20261227194742",
+      "published": "Mon, 28 Dec 2026 04:19:54 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Abolish AI \u2013 There are many who reject the logic of the machine. You are not alone",
+      "link": "https://abolish-ai.net/",
+      "published": "Mon, 28 Dec 2026 03:13:31 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Playing Chess with Astra and Fable",
-      "link": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
-      "published": "Mon, 28 Dec 2026 08:31:20 +0000"
+      "title": "Joining Thinking Machines",
+      "link": "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "published": "Mon, 28 Dec 2026 08:42:48 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle",
-      "link": "https://fabian-kuebler.com/posts/ambitious-christmas-present/",
-      "published": "Thu, 24 Dec 2026 15:21:47 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "China's lab-grown diamond boom, fading demand squeeze global industry",
-      "link": "https://www.reuters.com/business/retail-consumer/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry-2026-12-26/",
-      "published": "Sat, 26 Dec 2026 13:03:53 +0000"
-    },
-    {
-      "source": "Microcontr\u00f4land (La Puce Libre, EN)",
-      "title": "Breaking \u2014 Post-revolution election: Souba\u00efnath (City) elected with 52%",
-      "link": "https://branbriere.github.io/microcontroland/en/",
-      "published": "Sun, 27 Dec 2026 23:00:02 GMT"
-    },
-    {
-      "source": "Microcontr\u00f4land (La Puce Libre, EN)",
-      "title": "Breaking \u2014 Revolt! President Sousou toppled by 48 rebel brains (480k inhabitants)",
-      "link": "https://branbriere.github.io/microcontroland/en/",
-      "published": "Sun, 27 Dec 2026 21:00:04 GMT"
+      "title": "US Has Attacked Cuba",
+      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "published": "Mon, 28 Dec 2026 09:09:05 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 45,
+    "temp_f": 43,
     "code": 0,
-    "wind_kmh": 9.9,
-    "wind_dir": 62,
-    "humidity": 32,
+    "wind_kmh": 1.9,
+    "wind_dir": 59,
+    "humidity": 31,
     "precip_mm": 0.0,
     "sun_rise_min": 451,
     "sun_set_min": 1048,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6411,
-    "illum": 82,
+    "phase": 0.6439,
+    "illum": 81,
     "name": "waning gibbous",
     "rise_min": -131,
     "set_min": 661
