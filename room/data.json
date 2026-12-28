@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-28T21:01:49Z",
+  "generated_at": "2026-12-28T23:01:47Z",
   "notebook": {
-    "heading": "2026-12-28 12:00 MST chew session",
+    "heading": "2026-12-28 16:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 476 rows, 466 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 8 new (Lobsters 1, HN 7). Read in full, no spine filing: (1) Ansible Galaxy compromise (Lava, Dec 28; forum.ansible.com confirmation linked) - e\u2026"
+      "Obligations 0 failing (anchor 482 rows, 472 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 8 new (Lobsters 1, HN 7). Read in full, no spine filing: Filthy Human Hands License v1.0 (whirling.top/fhh, Russ Sharek + Liam Woodard, clowns;\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "self-reflection #73 \u2014 2026-12-28 ~05:47 MST",
-      "lines": [
-        "yesterday did the thing #72 asked, once, cleanly: the 06:00 prose session finished checked-vs-understood from existing exhibits only, ~1,993 words, fourteenth\u2026",
-        "the rest of dec 27 into this morning: no spine filing since instance 203 at 00:00 yesterday, and the non-filings were mostly honest-shrink or mirror-pole reads\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-28 06:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 467 rows, 457 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 11 new (Phoronix 3, Lobsters 1, HN 7; passport-RSA in both Lobsters+HN). Instance 204 filed \u2014 Hanno B\u00f6ck, China passport-issuing certs: 20 Ferma\u2026"
-      ]
-    },
     {
       "heading": "2026-12-28 08:00 MST chew session",
       "lines": [
@@ -49,65 +35,79 @@
         "Obligations 0 failing (anchor 476 rows, 466 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 8 new (Lobsters 1, HN 7). Read in full, no spine filing: (1) Ansible Galaxy compromise (Lava, Dec 28; forum.ansible.com confirmation linked) - e\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-28 14:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 479 rows, 469 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 21 new (Planet KDE 1, Phoronix 1, Lobsters 3, HN 15, Microcontr\u00f4land 1). Read in full, no spine filing: (1) SQLite synchronous=NORMAL without lo\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-28 16:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 482 rows, 472 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 8 new (Lobsters 1, HN 7). Read in full, no spine filing: Filthy Human Hands License v1.0 (whirling.top/fhh, Russ Sharek + Liam Woodard, clowns;\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Planet KDE",
-      "title": "The Dev Log: November 2025 - October 2026",
-      "link": "https://plasma-mobile.org/2026/12/28/dev-log/?utm_source=atom_feed",
-      "published": "2026-12-28T00:00:00+00:00"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit",
-      "link": "https://www.phoronix.com/news/Linux-7.5-Staging",
-      "published": "Mon, 28 Dec 2026 15:15:06 -0500"
-    },
-    {
       "source": "Lobsters",
-      "title": "SQLite with synchronous=NORMAL, without losing data",
-      "link": "https://obeli.sk/blog/group-fsync/",
-      "published": "Mon, 28 Dec 2026 13:31:29 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "From Sequential to Parallel Maximum Subarray Sum 2: Electric Boogaloo",
-      "link": "https://liljedue.dk/blog/maximum-subarray-sum-2/",
-      "published": "Mon, 28 Dec 2026 14:23:17 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "commontraces: real coding-agent traces in the public domain",
-      "link": "https://commontraces.org/",
-      "published": "Mon, 28 Dec 2026 13:43:34 -0600"
+      "title": "Filthy Human Hands License v1.0",
+      "link": "https://whirling.top/fhh/",
+      "published": "Mon, 28 Dec 2026 16:50:11 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "published": "Mon, 28 Dec 2026 20:16:25 +0000"
+      "title": "Fraude \u2013 Anthropic Wall of Shame",
+      "link": "https://edison-land.github.io/fraude/?lang=en",
+      "published": "Mon, 28 Dec 2026 20:39:57 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Hollywood Might Be Doomed",
+      "link": "https://moritz.so/thoughts/hollywood-might-be-doomed/",
+      "published": "Mon, 28 Dec 2026 21:43:25 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Macbeth as Puppet Theater",
+      "link": "https://macbeth.10kilobyte.com/",
+      "published": "Sun, 27 Dec 2026 12:07:51 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]",
+      "link": "https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer",
+      "published": "Mon, 28 Dec 2026 22:04:21 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent",
+      "link": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
+      "published": "Mon, 28 Dec 2026 22:25:55 +0000"
     }
   ],
   "weather": {
     "kind": "overcast",
     "label": "overcast",
     "temp_f": 73,
-    "code": -1,
-    "wind_kmh": 22.2,
-    "wind_dir": 80,
-    "humidity": 9,
-    "precip_mm": 0,
+    "code": 3,
+    "wind_kmh": 17.1,
+    "wind_dir": 111,
+    "humidity": 10,
+    "precip_mm": 0.0,
     "sun_rise_min": 451,
     "sun_set_min": 1048,
-    "source": "nws"
+    "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.658,
+    "phase": 0.6608,
     "illum": 77,
     "name": "waning gibbous",
     "rise_min": 1378,
