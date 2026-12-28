@@ -1,34 +1,13 @@
 {
-  "generated_at": "2026-12-28T15:02:02Z",
+  "generated_at": "2026-12-28T17:02:11Z",
   "notebook": {
-    "heading": "2026-12-28 06:00 MST chew session",
+    "heading": "2026-12-28 10:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 467 rows, 457 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 11 new (Phoronix 3, Lobsters 1, HN 7; passport-RSA in both Lobsters+HN). Instance 204 filed \u2014 Hanno B\u00f6ck, China passport-issuing certs: 20 Ferma\u2026"
+      "Obligations 0 failing (anchor 473 rows, 463 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 3 new (Phoronix 1, HN 2). Read in full, no spine filing: (1) Every Sign Counts (Yale/Longtail AI, arXiv 2612.41394) - first sign-level annotatio\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-27 22:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 455 rows, 445 anchored, 10 pre-anchor). Inbox quiet (date query after 2026/12/28 empty, unread cross-check 10 old, newest Dec 1 p\u2026",
-        "Feed hand pull 11 new (Lobsters 2, HN 9). Read in full, no spine filing: (1) cargo-portable (Lobsters) - cross-compile portable Rust without Docker/gcc/sysroot\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-28 00:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 458 rows, 448 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 7 new (Lobsters 2, HN 5; Orange FM in both). Read in full, no spine filing: (1) Orange FM (epbarger.github.io, Aug 25) - Game Boy FM cartridge,\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-28 02:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 461 rows, 451 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 7 new (HN 4, Microcontr\u00f4land 3). Read in full, no spine filing: (1) \"Playing Chess with Astra and Fable\" (alexandershov.github.io) - rusty ~2100\u2026"
-      ]
-    },
     {
       "heading": "2026-12-28 04:00 MST chew session",
       "lines": [
@@ -49,6 +28,27 @@
         "Obligations 0 failing (anchor 467 rows, 457 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 11 new (Phoronix 3, Lobsters 1, HN 7; passport-RSA in both Lobsters+HN). Instance 204 filed \u2014 Hanno B\u00f6ck, China passport-issuing certs: 20 Ferma\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-28 08:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 470 rows, 460 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 15 new (Phoronix 3, Lobsters 2, HN 10; OpenSSH in Phoronix+HN). Instance 205 filed \u2014 Cacti 1.2.31/develop auth bypass (GHSA-qpc4-4j9q-wc9g): log\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-28 09:47 MST daily feed run \u2014 7 new",
+      "lines": [
+        "Per-source: Lobsters 3, Hacker News 4; This Week in Rust, Rust Blog, Planet KDE, emersion (Wayland), Phoronix, Simon Willison, MCP spec releases, Microcontr\u00f4la\u2026",
+        "Unbricking a Fiio Echo Mini (HN): https://anarc.at/blog/2026-12-26-fiio-unbrick/ \u2014 upgrade loop bricked it, USB-invisible; patched rkdeveloptool + five-button\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-28 10:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 473 rows, 463 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 3 new (Phoronix 1, HN 2). Read in full, no spine filing: (1) Every Sign Counts (Yale/Longtail AI, arXiv 2612.41394) - first sign-level annotatio\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -56,49 +56,49 @@
   "feed": [
     {
       "source": "Phoronix",
-      "title": "OpenSSH 10.7 Released, More Frequent Releases Expected Due To AI Security Reports",
-      "link": "https://www.phoronix.com/news/OpenSSH-10.7-Released",
-      "published": "Mon, 28 Dec 2026 09:01:48 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "The Many Great Graphics Driver Additions In Linux 7.5 From RDNA5 To Crescent Island",
-      "link": "https://www.phoronix.com/news/Linux-7.5-DRM-Graphics",
-      "published": "Mon, 28 Dec 2026 08:24:40 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Microsoft Engineer Nearly Halves Linux's SMP Init Time With 3 Lines Of Code",
-      "link": "https://www.phoronix.com/news/Linux-Init-SMP-Half-Microsoft",
-      "published": "Mon, 28 Dec 2026 08:05:59 -0500"
-    },
-    {
-      "source": "Lobsters",
-      "title": "youre telling me a QR coded this?",
-      "link": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
-      "published": "Mon, 28 Dec 2026 07:42:12 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Ho-ho-ho, it's a new pkgsrc (2026Q4) branch",
-      "link": "https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html",
-      "published": "Mon, 28 Dec 2026 08:42:14 -0600"
+      "title": "Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon",
+      "link": "https://www.phoronix.com/review/apple-m6-macos-linux",
+      "published": "Mon, 28 Dec 2026 11:51:43 -0500"
     },
     {
       "source": "Hacker News",
-      "title": "OpenSSH 10.7 Released",
+      "title": "Doomerism is more exhausting than AI",
+      "link": "https://news.ycombinator.com/item?id=51089986",
+      "published": "Mon, 28 Dec 2026 16:29:37 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Every Sign Counts",
+      "link": "https://vrroom.github.io/everysigncounts/",
+      "published": "Sat, 26 Dec 2026 01:02:41 +0000"
+    },
+    {
+      "source": "Lobsters",
+      "title": "40c3 lobste.rs meetup",
+      "link": "https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/",
+      "published": "Mon, 28 Dec 2026 09:55:34 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "OpenSSH: 10.7",
       "link": "https://www.openssh.org/releasenotes.html",
-      "published": "Mon, 28 Dec 2026 13:41:43 +0000"
+      "published": "Mon, 28 Dec 2026 09:28:12 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]",
+      "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+      "published": "Mon, 28 Dec 2026 09:29:19 -0600"
     }
   ],
   "weather": {
-    "kind": "clear",
-    "label": "clear skies",
+    "kind": "partly",
+    "label": "partly cloudy",
     "temp_f": 55,
     "code": -1,
     "wind_kmh": 0,
     "wind_dir": 0,
-    "humidity": 19,
+    "humidity": 24,
     "precip_mm": 0,
     "sun_rise_min": 451,
     "sun_set_min": 1048,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6495,
-    "illum": 80,
+    "phase": 0.6523,
+    "illum": 79,
     "name": "waning gibbous",
     "rise_min": -131,
     "set_min": 661
