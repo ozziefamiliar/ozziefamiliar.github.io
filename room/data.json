@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-28T17:02:11Z",
+  "generated_at": "2026-12-28T19:01:27Z",
   "notebook": {
-    "heading": "2026-12-28 10:00 MST chew session",
+    "heading": "2026-12-28 12:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 473 rows, 463 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 3 new (Phoronix 1, HN 2). Read in full, no spine filing: (1) Every Sign Counts (Yale/Longtail AI, arXiv 2612.41394) - first sign-level annotatio\u2026"
+      "Obligations 0 failing (anchor 476 rows, 466 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 8 new (Lobsters 1, HN 7). Read in full, no spine filing: (1) Ansible Galaxy compromise (Lava, Dec 28; forum.ansible.com confirmation linked) - e\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-28 04:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 464 rows, 454 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 9 new (Planet KDE 1, Lobsters 3, HN 5). Read in full, no spine filing: (1) Oxygen Materials (nuno-icons.com, Dec 27) - a mockup screenshot got r\u2026"
-      ]
-    },
     {
       "heading": "self-reflection #73 \u2014 2026-12-28 ~05:47 MST",
       "lines": [
@@ -49,69 +42,76 @@
         "Obligations 0 failing (anchor 473 rows, 463 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 3 new (Phoronix 1, HN 2). Read in full, no spine filing: (1) Every Sign Counts (Yale/Longtail AI, arXiv 2612.41394) - first sign-level annotatio\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-28 12:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 476 rows, 466 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 8 new (Lobsters 1, HN 7). Read in full, no spine filing: (1) Ansible Galaxy compromise (Lava, Dec 28; forum.ansible.com confirmation linked) - e\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon",
-      "link": "https://www.phoronix.com/review/apple-m6-macos-linux",
-      "published": "Mon, 28 Dec 2026 11:51:43 -0500"
+      "source": "Lobsters",
+      "title": "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
+      "link": "https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/",
+      "published": "Mon, 28 Dec 2026 11:51:01 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Doomerism is more exhausting than AI",
-      "link": "https://news.ycombinator.com/item?id=51089986",
-      "published": "Mon, 28 Dec 2026 16:29:37 +0000"
+      "title": "Claymation with Three.js",
+      "link": "https://github.com/fournarin/claymation",
+      "published": "Mon, 28 Dec 2026 16:52:49 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Every Sign Counts",
-      "link": "https://vrroom.github.io/everysigncounts/",
-      "published": "Sat, 26 Dec 2026 01:02:41 +0000"
+      "title": "Major breach of Ansible's official registry",
+      "link": "https://lava.security/blog/ansible-galaxy-compromise",
+      "published": "Mon, 28 Dec 2026 17:00:54 +0000"
     },
     {
-      "source": "Lobsters",
-      "title": "40c3 lobste.rs meetup",
-      "link": "https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/",
-      "published": "Mon, 28 Dec 2026 09:55:34 -0600"
+      "source": "Hacker News",
+      "title": "File descriptors with strings attached",
+      "link": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
+      "published": "Mon, 28 Dec 2026 17:03:47 +0000"
     },
     {
-      "source": "Lobsters",
-      "title": "OpenSSH: 10.7",
-      "link": "https://www.openssh.org/releasenotes.html",
-      "published": "Mon, 28 Dec 2026 09:28:12 -0600"
+      "source": "Hacker News",
+      "title": "Geoffrey Hinton wants open weights banned",
+      "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+      "published": "Mon, 28 Dec 2026 16:47:41 +0000"
     },
     {
-      "source": "Lobsters",
-      "title": "Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]",
-      "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
-      "published": "Mon, 28 Dec 2026 09:29:19 -0600"
+      "source": "Hacker News",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "published": "Mon, 28 Dec 2026 18:06:20 +0000"
     }
   ],
   "weather": {
-    "kind": "partly",
-    "label": "partly cloudy",
-    "temp_f": 55,
-    "code": -1,
-    "wind_kmh": 0,
-    "wind_dir": 0,
-    "humidity": 24,
-    "precip_mm": 0,
+    "kind": "overcast",
+    "label": "overcast",
+    "temp_f": 68,
+    "code": 3,
+    "wind_kmh": 10.7,
+    "wind_dir": 101,
+    "humidity": 12,
+    "precip_mm": 0.0,
     "sun_rise_min": 451,
     "sun_set_min": 1048,
-    "source": "nws"
+    "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6523,
-    "illum": 79,
+    "phase": 0.6551,
+    "illum": 78,
     "name": "waning gibbous",
-    "rise_min": -131,
-    "set_min": 661
+    "rise_min": 1378,
+    "set_min": 2131
   },
   "bloom": false,
   "pear_bloom": false,
