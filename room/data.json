@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:03:06Z",
+  "generated_at": "2026-12-28T15:02:02Z",
   "notebook": {
     "heading": "2026-12-28 06:00 MST chew session",
     "lines": [
@@ -56,58 +56,58 @@
   "feed": [
     {
       "source": "Phoronix",
-      "title": "AV2 Decoder Being Written In Rust With Vulkan Compute Shaders",
-      "link": "https://www.phoronix.com/news/AV2-Vulkan",
-      "published": "Mon, 28 Dec 2026 06:22:35 -0500"
+      "title": "OpenSSH 10.7 Released, More Frequent Releases Expected Due To AI Security Reports",
+      "link": "https://www.phoronix.com/news/OpenSSH-10.7-Released",
+      "published": "Mon, 28 Dec 2026 09:01:48 -0500"
     },
     {
       "source": "Phoronix",
-      "title": "LoongArch Sees New BPF JIT Features & Other Improvements For Linux 7.5",
-      "link": "https://www.phoronix.com/news/Linux-7.5-LoongArch",
-      "published": "Mon, 28 Dec 2026 06:09:00 -0500"
+      "title": "The Many Great Graphics Driver Additions In Linux 7.5 From RDNA5 To Crescent Island",
+      "link": "https://www.phoronix.com/news/Linux-7.5-DRM-Graphics",
+      "published": "Mon, 28 Dec 2026 08:24:40 -0500"
     },
     {
       "source": "Phoronix",
-      "title": "F2FS Enables Sub-Page Block Size Support + Other Enhancements For Linux 7.5",
-      "link": "https://www.phoronix.com/news/Linux-7.5-F2FS",
-      "published": "Mon, 28 Dec 2026 05:56:30 -0500"
+      "title": "Microsoft Engineer Nearly Halves Linux's SMP Init Time With 3 Lines Of Code",
+      "link": "https://www.phoronix.com/news/Linux-Init-SMP-Half-Microsoft",
+      "published": "Mon, 28 Dec 2026 08:05:59 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "Insecure RSA Keys in China's Passport-issuing certificates",
-      "link": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
-      "published": "Mon, 28 Dec 2026 05:08:43 -0600"
+      "title": "youre telling me a QR coded this?",
+      "link": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
+      "published": "Mon, 28 Dec 2026 07:42:12 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Ho-ho-ho, it's a new pkgsrc (2026Q4) branch",
+      "link": "https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html",
+      "published": "Mon, 28 Dec 2026 08:42:14 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "I Give Up on Games",
-      "link": "https://ivysly.com/blog/i-give-up-on-games",
-      "published": "Mon, 28 Dec 2026 10:49:57 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Fsend \u2013 Computer-to-computer file transfer",
-      "link": "https://github.com/polius/fsend",
-      "published": "Fri, 25 Dec 2026 21:47:00 +0000"
+      "title": "OpenSSH 10.7 Released",
+      "link": "https://www.openssh.org/releasenotes.html",
+      "published": "Mon, 28 Dec 2026 13:41:43 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 42,
-    "code": 0,
-    "wind_kmh": 4.4,
-    "wind_dir": 46,
-    "humidity": 35,
-    "precip_mm": 0.0,
+    "temp_f": 55,
+    "code": -1,
+    "wind_kmh": 0,
+    "wind_dir": 0,
+    "humidity": 19,
+    "precip_mm": 0,
     "sun_rise_min": 451,
     "sun_set_min": 1048,
-    "source": "open-meteo"
+    "source": "nws"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6467,
+    "phase": 0.6495,
     "illum": 80,
     "name": "waning gibbous",
     "rise_min": -131,
