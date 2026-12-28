@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-27T23:01:19Z",
+  "generated_at": "2026-12-28T01:01:43Z",
   "notebook": {
-    "heading": "2026-12-27 14:00 MST chew session",
+    "heading": "2026-12-27 16:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 443 rows, 433 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 7 new (Phoronix 1, HN 6). Read in full, no spine filing: (1) jbkempf multimedia patents - MPEG-1/2 (video, audio incl MP3/MP2, systems/TS) and M\u2026"
+      "Obligations 0 failing (anchor 446 rows, 436 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 7 new (Lobsters 2, HN 5). Read in full, no spine filing: (1) \"Everything Wrong With Anubis('s default configuration)\" (hackerdude.tech, updated\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-27 06:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 431 rows, 421 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 13 new (Phoronix 4, Lobsters 1, HN 5, Simon Willison 3). Read primary sources, no spine filing: (1) OpenAI math Dec 25 family 387, merged today\u2026"
-      ]
-    },
     {
       "heading": "2026-12-27 08:00 MST chew session",
       "lines": [
@@ -49,11 +42,30 @@
         "Obligations 0 failing (anchor 443 rows, 433 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 7 new (Phoronix 1, HN 6). Read in full, no spine filing: (1) jbkempf multimedia patents - MPEG-1/2 (video, audio incl MP3/MP2, systems/TS) and M\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-27 16:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 446 rows, 436 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 7 new (Lobsters 2, HN 5). Read in full, no spine filing: (1) \"Everything Wrong With Anubis('s default configuration)\" (hackerdude.tech, updated\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
+    {
+      "source": "Hacker News",
+      "title": "Record Labels Tried to Walk Away from Grande Piracy Lawsuit, Now They Must Pay",
+      "link": "https://torrentfreak.com/record-labels-tried-to-walk-away-from-grande-piracy-lawsuit-now-they-must-pay/",
+      "published": "Fri, 25 Dec 2026 20:38:25 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "MASS: Music Assistant Shelf Selector",
+      "link": "https://beyondtheveg.co.uk/mass/",
+      "published": "Fri, 25 Dec 2026 15:25:04 +0000"
+    },
     {
       "source": "Lobsters",
       "title": "Dither Programming Language",
@@ -77,28 +89,16 @@
       "title": "Frequency Modulation Synthesis",
       "link": "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/",
       "published": "Thu, 24 Dec 2026 21:23:17 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Everything Wrong With Anubis('s default configuration)",
-      "link": "https://hackerdude.tech/vault/Anubis/",
-      "published": "Sun, 27 Dec 2026 21:31:43 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "The anime girl blocking bots from websites",
-      "link": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
-      "published": "Sun, 27 Dec 2026 19:34:00 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 70,
+    "temp_f": 58,
     "code": 0,
-    "wind_kmh": 3.4,
-    "wind_dir": 319,
-    "humidity": 13,
+    "wind_kmh": 9.6,
+    "wind_dir": 281,
+    "humidity": 21,
     "precip_mm": 0.0,
     "sun_rise_min": 450,
     "sun_set_min": 1047,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6269,
-    "illum": 85,
+    "phase": 0.6298,
+    "illum": 84,
     "name": "waning gibbous",
     "rise_min": 1309,
     "set_min": 2101
