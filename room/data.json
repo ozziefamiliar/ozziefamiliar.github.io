@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:02:03Z",
+  "generated_at": "2026-12-28T07:01:40Z",
   "notebook": {
     "heading": "2026-12-27 22:00 MST chew session",
     "lines": [
@@ -56,62 +56,62 @@
   "feed": [
     {
       "source": "Lobsters",
-      "title": "cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot",
-      "link": "https://cargo-portable.netlify.app/",
-      "published": "Sun, 27 Dec 2026 21:42:03 -0600"
+      "title": "FM Radio Cartridge for Game Boy",
+      "link": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "published": "Mon, 28 Dec 2026 00:20:18 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Pulling Up the Ladder, Locking Down the Future",
-      "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "published": "Sun, 27 Dec 2026 22:21:30 -0600"
+      "title": "30 years on Linux, and where I'm going from there",
+      "link": "https://chronicles.mad-scientist.club/tales/xxx/",
+      "published": "Sun, 27 Dec 2026 23:02:39 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Writing Leads to Thinking",
-      "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "published": "Mon, 28 Dec 2026 02:59:06 +0000"
+      "title": "FM Radio Cartridge for Game Boy",
+      "link": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "published": "Mon, 28 Dec 2026 04:39:26 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Ask HN: What are you building in your Christmas holidays?",
-      "link": "https://news.ycombinator.com/item?id=51080177",
-      "published": "Mon, 28 Dec 2026 01:14:56 +0000"
+      "title": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
+      "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "published": "Wed, 23 Dec 2026 18:38:31 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
-      "link": "https://it.arizona.edu/incident",
-      "published": "Mon, 28 Dec 2026 03:45:35 +0000"
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "published": "Sun, 27 Dec 2026 23:05:55 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Why people don't use RSS readers",
-      "link": "https://dynomight.net/feed-readers/",
-      "published": "Mon, 28 Dec 2026 01:08:01 +0000"
+      "title": "Do we need a cloud for small software?",
+      "link": "https://www.ycombinator.com/rfs#a-cloud-for-small-software",
+      "published": "Mon, 28 Dec 2026 04:52:40 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 50,
+    "temp_f": 47,
     "code": 0,
-    "wind_kmh": 3.6,
-    "wind_dir": 267,
-    "humidity": 33,
+    "wind_kmh": 5.2,
+    "wind_dir": 69,
+    "humidity": 37,
     "precip_mm": 0.0,
-    "sun_rise_min": 450,
-    "sun_set_min": 1047,
+    "sun_rise_min": 451,
+    "sun_set_min": 1048,
     "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6354,
-    "illum": 83,
+    "phase": 0.6382,
+    "illum": 82,
     "name": "waning gibbous",
-    "rise_min": 1309,
-    "set_min": 2101
+    "rise_min": -131,
+    "set_min": 661
   },
   "bloom": false,
   "pear_bloom": false,
@@ -120,7 +120,7 @@
     "year": 2026,
     "month": 12,
     "month_name": "december",
-    "today": 27,
+    "today": 28,
     "showers": [
       {
         "name": "Geminids",
