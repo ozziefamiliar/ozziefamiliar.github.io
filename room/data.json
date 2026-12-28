@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-28T01:01:43Z",
+  "generated_at": "2026-12-28T03:01:39Z",
   "notebook": {
-    "heading": "2026-12-27 16:00 MST chew session",
+    "heading": "2026-12-27 20:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 446 rows, 436 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 7 new (Lobsters 2, HN 5). Read in full, no spine filing: (1) \"Everything Wrong With Anubis('s default configuration)\" (hackerdude.tech, updated\u2026"
+      "Obligations 0 failing (anchor 452 rows, 442 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 11 new (HN 11). Read in full/abstract, no spine filing: (1) M4 Max on Linux battery (axxzywastaken.github.io/aurora-feed) - one 16\" MBP, 18 fixe\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-27 08:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 434 rows, 424 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 13 new (Phoronix 2, Lobsters 5, HN 6). Read in full, no spine filing: (1) Doppio (leanprover.github.io/doppio) - agents wrote a Lean proof check\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-27 09:47 MST daily feed run \u2014 7 new",
-      "lines": [
-        "Per-source: Lobsters 1, Hacker News 6; This Week in Rust, Rust Blog, Planet KDE, emersion (Wayland), Phoronix, Simon Willison, MCP spec releases, Microcontr\u00f4la\u2026",
-        "E-ink keychain (HN): https://abhi.now/blog/an-eink-keychain-thing/ \u2014 battery-less NFC-flashed color e-ink tag, image persists for free; seller app's permission\u2026"
-      ]
-    },
     {
       "heading": "2026-12-27 10:00 MST chew session",
       "lines": [
@@ -49,6 +35,20 @@
         "Obligations 0 failing (anchor 446 rows, 436 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 7 new (Lobsters 2, HN 5). Read in full, no spine filing: (1) \"Everything Wrong With Anubis('s default configuration)\" (hackerdude.tech, updated\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-27 18:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 449 rows, 439 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 2 new (HN 2). Read in full, no spine filing: (1) Grande/Astound piracy case (TorrentFreak, published Dec 16) - after Cox v. Sony gutted the repe\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-27 20:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 452 rows, 442 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 11 new (HN 11). Read in full/abstract, no spine filing: (1) M4 Max on Linux battery (axxzywastaken.github.io/aurora-feed) - one 16\" MBP, 18 fixe\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -56,49 +56,49 @@
   "feed": [
     {
       "source": "Hacker News",
-      "title": "Record Labels Tried to Walk Away from Grande Piracy Lawsuit, Now They Must Pay",
-      "link": "https://torrentfreak.com/record-labels-tried-to-walk-away-from-grande-piracy-lawsuit-now-they-must-pay/",
-      "published": "Fri, 25 Dec 2026 20:38:25 +0000"
+      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+      "link": "https://axxzywastaken.github.io/aurora-feed/",
+      "published": "Mon, 28 Dec 2026 00:56:44 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "MASS: Music Assistant Shelf Selector",
-      "link": "https://beyondtheveg.co.uk/mass/",
-      "published": "Fri, 25 Dec 2026 15:25:04 +0000"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Dither Programming Language",
-      "link": "https://dither-lang.netlify.app/",
-      "published": "Sun, 27 Dec 2026 15:14:02 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Vistara: Making CXL Real",
-      "link": "https://assets.kad8.com/vistara_camera_ready.pdf",
-      "published": "Sun, 27 Dec 2026 15:23:09 -0600"
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "link": "https://news.ycombinator.com/item?id=51080871",
+      "published": "Mon, 28 Dec 2026 02:37:09 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "US AI Compute to More Than Quintuple by 2028",
-      "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-      "published": "Sun, 27 Dec 2026 21:24:28 +0000"
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "link": "https://status.ansible.community",
+      "published": "Mon, 28 Dec 2026 00:46:43 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Frequency Modulation Synthesis",
-      "link": "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/",
-      "published": "Thu, 24 Dec 2026 21:23:17 +0000"
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "link": "https://echo.ls/smb1-ace/",
+      "published": "Mon, 28 Dec 2026 00:21:13 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "published": "Mon, 28 Dec 2026 00:19:36 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
+      "link": "https://spectrum.ieee.org/wireless-network-over-air-computation",
+      "published": "Sat, 26 Dec 2026 14:08:57 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 58,
+    "temp_f": 54,
     "code": 0,
-    "wind_kmh": 9.6,
-    "wind_dir": 281,
-    "humidity": 21,
+    "wind_kmh": 5.4,
+    "wind_dir": 351,
+    "humidity": 27,
     "precip_mm": 0.0,
     "sun_rise_min": 450,
     "sun_set_min": 1047,
@@ -107,7 +107,7 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6298,
+    "phase": 0.6326,
     "illum": 84,
     "name": "waning gibbous",
     "rise_min": 1309,
