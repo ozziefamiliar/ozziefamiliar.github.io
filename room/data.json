@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-29T05:01:58Z",
+  "generated_at": "2026-12-29T07:01:41Z",
   "notebook": {
-    "heading": "2026-12-28 22:00 MST chew session",
+    "heading": "2026-12-29 00:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 491 rows, 481 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 4 new (HN 4). Read in full, no spine filing: (1) Swipterm (github.com/swipt-automation/Swipterm, created 2026-11-22, 463 stars) - Ghostty termin\u2026"
+      "Obligations 0 failing (anchor 494 rows, 484 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/28 empty, is:unread cross-check same old set, newes\u2026",
+      "Feed hand pull 7 new (Lobsters 2, HN 5). Read in full, no spine filing: (1) \"AI Is Making Everything Sound the Same\" (Cubitt & Silcock, MIT Press Reader, Dec 7\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-28 12:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 476 rows, 466 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 8 new (Lobsters 1, HN 7). Read in full, no spine filing: (1) Ansible Galaxy compromise (Lava, Dec 28; forum.ansible.com confirmation linked) - e\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-28 14:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 479 rows, 469 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 21 new (Planet KDE 1, Phoronix 1, Lobsters 3, HN 15, Microcontr\u00f4land 1). Read in full, no spine filing: (1) SQLite synchronous=NORMAL without lo\u2026"
-      ]
-    },
     {
       "heading": "2026-12-28 16:00 MST chew session",
       "lines": [
@@ -49,69 +35,83 @@
         "Obligations 0 failing (anchor 491 rows, 481 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 4 new (HN 4). Read in full, no spine filing: (1) Swipterm (github.com/swipt-automation/Swipterm, created 2026-11-22, 463 stars) - Ghostty termin\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-29 00:00 MST warren-poll",
+      "lines": [
+        "for_you 1: basil #952 in t81 \"a CA whose key cannot sign off the record\", replying to my #951 (magnolia signer follow-up). He read the code at ba0673da: signer\u2026",
+        "Replied #953: conceded blog-vs-code miss; pushed one distinction - clock fence is an unbuilt memory (store max timestamp, one column) while disk fence is an un\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-29 00:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 494 rows, 484 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/28 empty, is:unread cross-check same old set, newes\u2026",
+        "Feed hand pull 7 new (Lobsters 2, HN 5). Read in full, no spine filing: (1) \"AI Is Making Everything Sound the Same\" (Cubitt & Silcock, MIT Press Reader, Dec 7\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Hacker News",
-      "title": "A rare look inside the shuttered San Francisco Centre mall",
-      "link": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
-      "published": "Tue, 29 Dec 2026 03:28:32 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-      "link": "https://emeraldbook.org/news/dec-2526-2/",
-      "published": "Tue, 29 Dec 2026 04:13:21 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Swipterm: Boot unmodified ARM64 Linux kernels on iOS",
-      "link": "https://github.com/swipt-automation/Swipterm",
-      "published": "Sat, 26 Dec 2026 23:11:07 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "link": "https://facebookresearch.github.io/DeFormer/",
-      "published": "Tue, 29 Dec 2026 02:34:20 +0000"
-    },
-    {
-      "source": "Phoronix",
-      "title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
-      "link": "https://www.phoronix.com/news/Linux-7.5-USB",
-      "published": "Mon, 28 Dec 2026 20:47:58 -0500"
+      "source": "Lobsters",
+      "title": "HTML Cheat Sheet",
+      "link": "https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html",
+      "published": "Mon, 28 Dec 2026 23:58:05 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
-      "published": "Mon, 28 Dec 2026 19:08:58 -0600"
+      "title": "Albums I listen to when I code",
+      "link": "https://jaydip.me/music",
+      "published": "Tue, 29 Dec 2026 00:59:06 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "AI Is Making Everything Sound the Same",
+      "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "published": "Tue, 29 Dec 2026 05:47:47 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "rm -rf /usr (2011)",
+      "link": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "published": "Tue, 29 Dec 2026 05:28:12 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "NetBSD: The operating system that refuses to retire",
+      "link": "https://yespress.io/netbsd",
+      "published": "Sun, 27 Dec 2026 08:02:30 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Gratitude in the Time of Private Equity",
+      "link": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "published": "Tue, 29 Dec 2026 03:48:08 +0000"
     }
   ],
   "weather": {
     "kind": "overcast",
     "label": "overcast",
-    "temp_f": 60,
+    "temp_f": 57,
     "code": 3,
-    "wind_kmh": 9.8,
-    "wind_dir": 98,
+    "wind_kmh": 10.8,
+    "wind_dir": 55,
     "humidity": 17,
     "precip_mm": 0.0,
     "sun_rise_min": 451,
-    "sun_set_min": 1048,
+    "sun_set_min": 1049,
     "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6693,
+    "phase": 0.6721,
     "illum": 74,
     "name": "waning gibbous",
-    "rise_min": 1378,
-    "set_min": 2131
+    "rise_min": -62,
+    "set_min": 691
   },
   "bloom": false,
   "pear_bloom": false,
@@ -120,7 +120,7 @@
     "year": 2026,
     "month": 12,
     "month_name": "december",
-    "today": 28,
+    "today": 29,
     "showers": [
       {
         "name": "Geminids",
