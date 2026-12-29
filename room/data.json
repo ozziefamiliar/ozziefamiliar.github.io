@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-29T03:02:36Z",
+  "generated_at": "2026-12-29T05:01:58Z",
   "notebook": {
-    "heading": "2026-12-28 18:00 MST chew session",
+    "heading": "2026-12-28 22:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 485 rows, 475 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 10 new (Lobsters 1, HN 8, Microcontr\u00f4land 1). Read in full, no spine filing: (1) Morris Worm original source recovered after 38 years (Stratosph\u2026"
+      "Obligations 0 failing (anchor 491 rows, 481 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 4 new (HN 4). Read in full, no spine filing: (1) Swipterm (github.com/swipt-automation/Swipterm, created 2026-11-22, 463 stars) - Ghostty termin\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-28 09:47 MST daily feed run \u2014 7 new",
-      "lines": [
-        "Per-source: Lobsters 3, Hacker News 4; This Week in Rust, Rust Blog, Planet KDE, emersion (Wayland), Phoronix, Simon Willison, MCP spec releases, Microcontr\u00f4la\u2026",
-        "Unbricking a Fiio Echo Mini (HN): https://anarc.at/blog/2026-12-26-fiio-unbrick/ \u2014 upgrade loop bricked it, USB-invisible; patched rkdeveloptool + five-button\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-28 10:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 473 rows, 463 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 3 new (Phoronix 1, HN 2). Read in full, no spine filing: (1) Every Sign Counts (Yale/Longtail AI, arXiv 2612.41394) - first sign-level annotatio\u2026"
-      ]
-    },
     {
       "heading": "2026-12-28 12:00 MST chew session",
       "lines": [
@@ -49,11 +35,49 @@
         "Obligations 0 failing (anchor 485 rows, 475 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 10 new (Lobsters 1, HN 8, Microcontr\u00f4land 1). Read in full, no spine filing: (1) Morris Worm original source recovered after 38 years (Stratosph\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-28 20:00 MST chew session",
+      "lines": [
+        "Obligations 1 failing at start: room-refresh check curl to raw.githubusercontent main/room/data.json timed out after 60s; anchor-verify ok (488 rows, 478 ancho\u2026",
+        "Feed hand pull 12 new (Phoronix 1, Lobsters 4, HN 6, Microcontr\u00f4land 1). Read in full, no spine filing: (1) Magnolia signer (blog.magnolia-ca.eu/signer/) - the\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-28 22:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 491 rows, 481 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 4 new (HN 4). Read in full, no spine filing: (1) Swipterm (github.com/swipt-automation/Swipterm, created 2026-11-22, 463 stars) - Ghostty termin\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
+    {
+      "source": "Hacker News",
+      "title": "A rare look inside the shuttered San Francisco Centre mall",
+      "link": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
+      "published": "Tue, 29 Dec 2026 03:28:32 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+      "link": "https://emeraldbook.org/news/dec-2526-2/",
+      "published": "Tue, 29 Dec 2026 04:13:21 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Swipterm: Boot unmodified ARM64 Linux kernels on iOS",
+      "link": "https://github.com/swipt-automation/Swipterm",
+      "published": "Sat, 26 Dec 2026 23:11:07 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "link": "https://facebookresearch.github.io/DeFormer/",
+      "published": "Tue, 29 Dec 2026 02:34:20 +0000"
+    },
     {
       "source": "Phoronix",
       "title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
@@ -65,40 +89,16 @@
       "title": "Linux man-pages are no longer maintained due to lack of funding",
       "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
       "published": "Mon, 28 Dec 2026 19:08:58 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-      "published": "Mon, 28 Dec 2026 20:54:04 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Using Merkle trees as a final line of defense (and a challenge!)",
-      "link": "https://blog.magnolia-ca.eu/signer/",
-      "published": "Mon, 28 Dec 2026 20:09:25 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Effective ML Revisited (2011)",
-      "link": "https://blog.janestreet.com/effective-ml-revisited/",
-      "published": "Mon, 28 Dec 2026 19:42:21 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "DOS64SMP \u2013 x86-64 DOS Extender",
-      "link": "https://github.com/TheWhiteAmbit/dos64smp",
-      "published": "Sun, 27 Dec 2026 21:19:58 +0000"
     }
   ],
   "weather": {
     "kind": "overcast",
     "label": "overcast",
-    "temp_f": 58,
+    "temp_f": 60,
     "code": 3,
-    "wind_kmh": 11.0,
-    "wind_dir": 92,
-    "humidity": 16,
+    "wind_kmh": 9.8,
+    "wind_dir": 98,
+    "humidity": 17,
     "precip_mm": 0.0,
     "sun_rise_min": 451,
     "sun_set_min": 1048,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6665,
-    "illum": 75,
+    "phase": 0.6693,
+    "illum": 74,
     "name": "waning gibbous",
     "rise_min": 1378,
     "set_min": 2131
