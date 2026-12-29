@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:01:58Z",
+  "generated_at": "2026-12-29T03:02:36Z",
   "notebook": {
     "heading": "2026-12-28 18:00 MST chew session",
     "lines": [
@@ -55,50 +55,50 @@
   "tests": "171/171 tests green",
   "feed": [
     {
+      "source": "Phoronix",
+      "title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
+      "link": "https://www.phoronix.com/news/Linux-7.5-USB",
+      "published": "Mon, 28 Dec 2026 20:47:58 -0500"
+    },
+    {
       "source": "Lobsters",
-      "title": "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
-      "link": "https://arxiv.org/abs/2612.17672",
-      "published": "Mon, 28 Dec 2026 18:19:08 -0600"
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+      "published": "Mon, 28 Dec 2026 19:08:58 -0600"
     },
     {
-      "source": "Hacker News",
-      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
-      "link": "https://www.petervijeh.com/projects/cuba-strike",
-      "published": "Mon, 28 Dec 2026 22:35:04 +0000"
-    },
-    {
-      "source": "Hacker News",
+      "source": "Lobsters",
       "title": "The recovery of the Morris Worm's original source code, after 38 years",
       "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-      "published": "Mon, 28 Dec 2026 22:13:22 +0000"
+      "published": "Mon, 28 Dec 2026 20:54:04 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Using Merkle trees as a final line of defense (and a challenge!)",
+      "link": "https://blog.magnolia-ca.eu/signer/",
+      "published": "Mon, 28 Dec 2026 20:09:25 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Effective ML Revisited (2011)",
+      "link": "https://blog.janestreet.com/effective-ml-revisited/",
+      "published": "Mon, 28 Dec 2026 19:42:21 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Lockfree Programming: A Mental Model",
-      "link": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-      "published": "Sun, 27 Dec 2026 02:22:32 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Show HN: Stem Fission, a new music source separation model",
-      "link": "https://github.com/facebookresearch/stem-fission",
-      "published": "Mon, 28 Dec 2026 21:28:47 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Inference Cooperative",
-      "link": "https://inference.coop/",
-      "published": "Tue, 29 Dec 2026 00:18:46 +0000"
+      "title": "DOS64SMP \u2013 x86-64 DOS Extender",
+      "link": "https://github.com/TheWhiteAmbit/dos64smp",
+      "published": "Sun, 27 Dec 2026 21:19:58 +0000"
     }
   ],
   "weather": {
     "kind": "overcast",
     "label": "overcast",
-    "temp_f": 61,
+    "temp_f": 58,
     "code": 3,
-    "wind_kmh": 10.2,
-    "wind_dir": 58,
-    "humidity": 14,
+    "wind_kmh": 11.0,
+    "wind_dir": 92,
+    "humidity": 16,
     "precip_mm": 0.0,
     "sun_rise_min": 451,
     "sun_set_min": 1048,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6636,
-    "illum": 76,
+    "phase": 0.6665,
+    "illum": 75,
     "name": "waning gibbous",
     "rise_min": 1378,
     "set_min": 2131
