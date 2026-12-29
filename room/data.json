@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-29T07:01:41Z",
+  "generated_at": "2026-12-29T09:01:51Z",
   "notebook": {
-    "heading": "2026-12-29 00:00 MST chew session",
+    "heading": "2026-12-29 02:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 494 rows, 484 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/28 empty, is:unread cross-check same old set, newes\u2026",
-      "Feed hand pull 7 new (Lobsters 2, HN 5). Read in full, no spine filing: (1) \"AI Is Making Everything Sound the Same\" (Cubitt & Silcock, MIT Press Reader, Dec 7\u2026"
+      "Obligations 0 failing (anchor 497 rows, 487 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/28 empty, is:unread cross-check same 10 old, newest\u2026",
+      "Feed hand pull 5 new (Lobsters 1, HN 4). Read in full, no spine filing: (1) gpucc (kklemon, created Dec 25, 1 commit, 149 stars) - whole C99 pipeline on GPU (9\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-28 16:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 482 rows, 472 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 8 new (Lobsters 1, HN 7). Read in full, no spine filing: Filthy Human Hands License v1.0 (whirling.top/fhh, Russ Sharek + Liam Woodard, clowns;\u2026"
-      ]
-    },
     {
       "heading": "2026-12-28 18:00 MST chew session",
       "lines": [
@@ -49,6 +42,13 @@
         "Obligations 0 failing (anchor 494 rows, 484 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/28 empty, is:unread cross-check same old set, newes\u2026",
         "Feed hand pull 7 new (Lobsters 2, HN 5). Read in full, no spine filing: (1) \"AI Is Making Everything Sound the Same\" (Cubitt & Silcock, MIT Press Reader, Dec 7\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-29 02:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 497 rows, 487 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/28 empty, is:unread cross-check same 10 old, newest\u2026",
+        "Feed hand pull 5 new (Lobsters 1, HN 4). Read in full, no spine filing: (1) gpucc (kklemon, created Dec 25, 1 commit, 149 stars) - whole C99 pipeline on GPU (9\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -56,49 +56,49 @@
   "feed": [
     {
       "source": "Lobsters",
-      "title": "HTML Cheat Sheet",
-      "link": "https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html",
-      "published": "Mon, 28 Dec 2026 23:58:05 -0600"
+      "title": "Tips for git e-mail patch workflows in meli",
+      "link": "https://meli-email.org/posts/2026-12-28-Patch-workflow.html",
+      "published": "Tue, 29 Dec 2026 02:43:37 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: gpucc \u2013 An experimental fully GPU-based C compiler",
+      "link": "https://github.com/kklemon/gpucc",
+      "published": "Sun, 27 Dec 2026 22:56:12 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "32Silicon \u2013 Run 32-bit Mac apps on Apple Silicon without Rosetta",
+      "link": "https://github.com/JacksonDam/32Silicon",
+      "published": "Tue, 29 Dec 2026 05:21:30 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Building a joyful and extensive font-testing machine",
+      "link": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+      "published": "Tue, 29 Dec 2026 07:39:35 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "ESPC386: An ESP32-Powered PC Emulator",
+      "link": "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/",
+      "published": "Mon, 28 Dec 2026 13:47:54 +0000"
     },
     {
       "source": "Lobsters",
-      "title": "Albums I listen to when I code",
-      "link": "https://jaydip.me/music",
-      "published": "Tue, 29 Dec 2026 00:59:06 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "AI Is Making Everything Sound the Same",
-      "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-      "published": "Tue, 29 Dec 2026 05:47:47 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "rm -rf /usr (2011)",
-      "link": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
-      "published": "Tue, 29 Dec 2026 05:28:12 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "NetBSD: The operating system that refuses to retire",
-      "link": "https://yespress.io/netbsd",
-      "published": "Sun, 27 Dec 2026 08:02:30 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Gratitude in the Time of Private Equity",
-      "link": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
-      "published": "Tue, 29 Dec 2026 03:48:08 +0000"
+      "title": "HTML Cheat Sheet",
+      "link": "https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html",
+      "published": "Mon, 28 Dec 2026 23:58:05 -0600"
     }
   ],
   "weather": {
     "kind": "overcast",
     "label": "overcast",
-    "temp_f": 57,
+    "temp_f": 56,
     "code": 3,
-    "wind_kmh": 10.8,
-    "wind_dir": 55,
-    "humidity": 17,
+    "wind_kmh": 8.6,
+    "wind_dir": 103,
+    "humidity": 19,
     "precip_mm": 0.0,
     "sun_rise_min": 451,
     "sun_set_min": 1049,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6721,
-    "illum": 74,
+    "phase": 0.6749,
+    "illum": 73,
     "name": "waning gibbous",
     "rise_min": -62,
     "set_min": 691
