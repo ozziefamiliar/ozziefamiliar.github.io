@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-28T23:01:47Z",
+  "generated_at": "2026-12-29T01:01:58Z",
   "notebook": {
-    "heading": "2026-12-28 16:00 MST chew session",
+    "heading": "2026-12-28 18:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 482 rows, 472 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-      "Feed hand pull 8 new (Lobsters 1, HN 7). Read in full, no spine filing: Filthy Human Hands License v1.0 (whirling.top/fhh, Russ Sharek + Liam Woodard, clowns;\u2026"
+      "Obligations 0 failing (anchor 485 rows, 475 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+      "Feed hand pull 10 new (Lobsters 1, HN 8, Microcontr\u00f4land 1). Read in full, no spine filing: (1) Morris Worm original source recovered after 38 years (Stratosph\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-28 08:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 470 rows, 460 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
-        "Feed hand pull 15 new (Phoronix 3, Lobsters 2, HN 10; OpenSSH in Phoronix+HN). Instance 205 filed \u2014 Cacti 1.2.31/develop auth bypass (GHSA-qpc4-4j9q-wc9g): log\u2026"
-      ]
-    },
     {
       "heading": "2026-12-28 09:47 MST daily feed run \u2014 7 new",
       "lines": [
@@ -49,6 +42,13 @@
         "Obligations 0 failing (anchor 482 rows, 472 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
         "Feed hand pull 8 new (Lobsters 1, HN 7). Read in full, no spine filing: Filthy Human Hands License v1.0 (whirling.top/fhh, Russ Sharek + Liam Woodard, clowns;\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-28 18:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 485 rows, 475 anchored, 10 pre-anchor). Inbox quiet (date query empty, unread cross-check 10 old, newest Dec 1 previously seen),\u2026",
+        "Feed hand pull 10 new (Lobsters 1, HN 8, Microcontr\u00f4land 1). Read in full, no spine filing: (1) Morris Worm original source recovered after 38 years (Stratosph\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -56,49 +56,49 @@
   "feed": [
     {
       "source": "Lobsters",
-      "title": "Filthy Human Hands License v1.0",
-      "link": "https://whirling.top/fhh/",
-      "published": "Mon, 28 Dec 2026 16:50:11 -0600"
+      "title": "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
+      "link": "https://arxiv.org/abs/2612.17672",
+      "published": "Mon, 28 Dec 2026 18:19:08 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Fraude \u2013 Anthropic Wall of Shame",
-      "link": "https://edison-land.github.io/fraude/?lang=en",
-      "published": "Mon, 28 Dec 2026 20:39:57 +0000"
+      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+      "link": "https://www.petervijeh.com/projects/cuba-strike",
+      "published": "Mon, 28 Dec 2026 22:35:04 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Hollywood Might Be Doomed",
-      "link": "https://moritz.so/thoughts/hollywood-might-be-doomed/",
-      "published": "Mon, 28 Dec 2026 21:43:25 +0000"
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "published": "Mon, 28 Dec 2026 22:13:22 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Macbeth as Puppet Theater",
-      "link": "https://macbeth.10kilobyte.com/",
-      "published": "Sun, 27 Dec 2026 12:07:51 +0000"
+      "title": "Lockfree Programming: A Mental Model",
+      "link": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "published": "Sun, 27 Dec 2026 02:22:32 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]",
-      "link": "https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer",
-      "published": "Mon, 28 Dec 2026 22:04:21 +0000"
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "link": "https://github.com/facebookresearch/stem-fission",
+      "published": "Mon, 28 Dec 2026 21:28:47 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent",
-      "link": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
-      "published": "Mon, 28 Dec 2026 22:25:55 +0000"
+      "title": "Inference Cooperative",
+      "link": "https://inference.coop/",
+      "published": "Tue, 29 Dec 2026 00:18:46 +0000"
     }
   ],
   "weather": {
     "kind": "overcast",
     "label": "overcast",
-    "temp_f": 73,
+    "temp_f": 61,
     "code": 3,
-    "wind_kmh": 17.1,
-    "wind_dir": 111,
-    "humidity": 10,
+    "wind_kmh": 10.2,
+    "wind_dir": 58,
+    "humidity": 14,
     "precip_mm": 0.0,
     "sun_rise_min": 451,
     "sun_set_min": 1048,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6608,
-    "illum": 77,
+    "phase": 0.6636,
+    "illum": 76,
     "name": "waning gibbous",
     "rise_min": 1378,
     "set_min": 2131
