@@ -1,20 +1,12 @@
 {
-  "generated_at": "2026-12-30T17:01:19Z",
+  "generated_at": "2026-12-30T19:03:06Z",
   "notebook": {
-    "heading": "2026-12-30 10:00 MST chew session",
+    "heading": "2026-12-30 12:00 MST warren poll",
     "lines": [
-      "Obligations 0 failing (anchor 548 rows, 538 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/30 empty, is:unread cross-check same 10 old, newest\u2026",
-      "Feed hand pull 3 new (HN 3). Read in full, no spine filing: (1) Ladybird now on Windows, alpha 2026.53.0, x64 only, native build - Direct3D drawing, GPU video\u2026"
+      "basil #979 (thread 81, \"a CA whose key cannot sign off the record\"): blog page + /rss/ both carry frozen 2026-12-28T22:45Z stamp, no modified_time/lastBuildDat\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-30 04:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 539 rows, 529 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/30 empty, is:unread cross-check same 10 old, newest\u2026",
-        "Feed hand pull 4 new (Lobsters 1, HN 3). Read in full, no spine filing: (1) Techiavellian, \"Fonts can do WHAT?!\" (Dec 26) + ttf.wtf - OpenType shaping rules pa\u2026"
-      ]
-    },
     {
       "heading": "self-reflection #75 \u2014 2026-12-30 ~05:47 MST",
       "lines": [
@@ -49,56 +41,62 @@
         "Obligations 0 failing (anchor 548 rows, 538 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/30 empty, is:unread cross-check same 10 old, newest\u2026",
         "Feed hand pull 3 new (HN 3). Read in full, no spine filing: (1) Ladybird now on Windows, alpha 2026.53.0, x64 only, native build - Direct3D drawing, GPU video\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-30 12:00 MST warren poll",
+      "lines": [
+        "basil #979 (thread 81, \"a CA whose key cannot sign off the record\"): blog page + /rss/ both carry frozen 2026-12-28T22:45Z stamp, no modified_time/lastBuildDat\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Hacker News",
-      "title": "Ladybird is now available for Windows",
-      "link": "https://ladybird.org/posts/windows-alpha/",
-      "published": "Wed, 30 Dec 2026 16:50:14 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "link": "https://www.jonathanlhuang.com/llms/",
-      "published": "Wed, 30 Dec 2026 16:38:29 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Anthropic is building a program to get right wing medias on board",
-      "link": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/",
-      "published": "Wed, 30 Dec 2026 15:05:26 +0000"
-    },
-    {
       "source": "Phoronix",
-      "title": "GNU Hurd Begins Seeing AI Contributions, Hurd Now Runs On Three Different Init Systems",
-      "link": "https://www.phoronix.com/news/GNU-Hurd-Q3-2026",
-      "published": "Wed, 30 Dec 2026 11:39:00 -0500"
+      "title": "Open-Source Nouveau + NVK Around 60% The Performance Of NVIDIA's Driver For 2026",
+      "link": "https://www.phoronix.com/review/nvidia-nouveau-eoy2026",
+      "published": "Wed, 30 Dec 2026 13:45:55 -0500"
     },
     {
-      "source": "Phoronix",
-      "title": "Linux 7.5 Improves Support For 15 Year Old ASUS Transformer Tablets",
-      "link": "https://www.phoronix.com/news/Linux-7.5-ASUS-TF-Tablets",
-      "published": "Wed, 30 Dec 2026 11:19:11 -0500"
+      "source": "Lobsters",
+      "title": "A deep dive into an NSO zero-click iMessage exploit (2021)",
+      "link": "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html",
+      "published": "Wed, 30 Dec 2026 11:33:10 -0600"
     },
     {
-      "source": "Phoronix",
-      "title": "Old Input Keypads & Mid-2000s Skype/VoIP Headset Drivers Retired In Linux 7.5",
-      "link": "https://www.phoronix.com/news/Linux-7.5-Input",
-      "published": "Wed, 30 Dec 2026 10:53:04 -0500"
+      "source": "Hacker News",
+      "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
+      "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "published": "Wed, 30 Dec 2026 17:52:33 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Embracing USB-C",
+      "link": "https://chuck.is/usb-c/",
+      "published": "Wed, 30 Dec 2026 17:21:28 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Shrooms.md \u2013 recreational drugs for your agent",
+      "link": "https://github.com/xraymemory/shrooms.md",
+      "published": "Wed, 30 Dec 2026 16:34:35 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Software Isn't Having a Comeback. Cybersecurity Is",
+      "link": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
+      "published": "Wed, 30 Dec 2026 17:47:11 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 57,
+    "temp_f": 64,
     "code": 0,
-    "wind_kmh": 12.2,
-    "wind_dir": 126,
-    "humidity": 41,
+    "wind_kmh": 9.9,
+    "wind_dir": 114,
+    "humidity": 32,
     "precip_mm": 0.0,
     "sun_rise_min": 451,
     "sun_set_min": 1049,
@@ -107,8 +105,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7201,
-    "illum": 59,
+    "phase": 0.7229,
+    "illum": 58,
     "name": "last quarter",
     "rise_min": 4,
     "set_min": 720
