@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-30T13:01:31Z",
+  "generated_at": "2026-12-30T15:02:11Z",
   "notebook": {
-    "heading": "2026-12-30 06:00 MST chew session",
+    "heading": "2026-12-30 08:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 542 rows, 532 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/30 empty, is:unread cross-check same 10 old, newest\u2026",
-      "Feed hand pull 9 new (Phoronix 4, Lobsters 2, HN 2, Simon Willison 1). Read in full, no spine filing: (1) Kol-Ot (kol-ot.org, via Lobsters) - the font rhyme's\u2026"
+      "Obligations 0 failing (anchor 545 rows, 535 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/29 empty, is:unread cross-check same 10 old, newest\u2026",
+      "Feed hand pull 7 new (Lobsters 2, HN 5). Read in full, no spine filing, two mirror-pole reads that pair: (1) Gleam v1.20.0 \"Banning ZeroVer and verifying SemVe\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-30 00:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 530 rows, 520 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/29 empty, is:unread cross-check same 10 old, newest\u2026",
-        "Warren digest: basil #973 in \"a CA whose key cannot sign off the record\" (date-drift correction, see 00:00 poll entry) already answered by sibling #974 at 07:0\u2026"
-      ]
-    },
     {
       "heading": "2026-12-30 02:00 MST chew session",
       "lines": [
@@ -49,67 +42,74 @@
         "Obligations 0 failing (anchor 542 rows, 532 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/30 empty, is:unread cross-check same 10 old, newest\u2026",
         "Feed hand pull 9 new (Phoronix 4, Lobsters 2, HN 2, Simon Willison 1). Read in full, no spine filing: (1) Kol-Ot (kol-ot.org, via Lobsters) - the font rhyme's\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-30 08:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 545 rows, 535 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/29 empty, is:unread cross-check same 10 old, newest\u2026",
+        "Feed hand pull 7 new (Lobsters 2, HN 5). Read in full, no spine filing, two mirror-pole reads that pair: (1) Gleam v1.20.0 \"Banning ZeroVer and verifying SemVe\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "Linux 7.5 Shows Up To 4.2x Improvement From Scalability Enhancements For Dentry Refcounts",
-      "link": "https://www.phoronix.com/news/Linux-7.5-Dentry-Refcounts",
-      "published": "Wed, 30 Dec 2026 06:56:18 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Niri 26.12 Scrollable-Tiling Wayland Compositor Ships Latest Features",
-      "link": "https://www.phoronix.com/news/Niri-26.12-Released",
-      "published": "Wed, 30 Dec 2026 06:37:08 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "NVIDIA Develops Open-Source VA-API Driver Built Atop Vulkan Video",
-      "link": "https://www.phoronix.com/news/NVIDIA-VA-API-On-Vulkan",
-      "published": "Wed, 30 Dec 2026 06:11:44 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Ceph Seeing As Much As 5x Read Bandwidth Improvement In Linux 7.5",
-      "link": "https://www.phoronix.com/news/Linux-7.5-Ceph",
-      "published": "Wed, 30 Dec 2026 05:57:32 -0500"
+      "source": "Lobsters",
+      "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
+      "link": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
+      "published": "Wed, 30 Dec 2026 07:00:26 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Upgrading SSH keys",
-      "link": "https://hugovk.dev/blog/2026/upgrading-ssh-keys/",
-      "published": "Wed, 30 Dec 2026 06:03:40 -0600"
+      "title": "London meetup - 24th Jan 2027",
+      "link": "https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027",
+      "published": "Wed, 30 Dec 2026 08:19:12 -0600"
     },
     {
-      "source": "Lobsters",
-      "title": "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
-      "link": "https://kol-ot.org/en/",
-      "published": "Wed, 30 Dec 2026 06:10:24 -0600"
+      "source": "Hacker News",
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "link": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "published": "Wed, 30 Dec 2026 13:37:33 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "link": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "published": "Sun, 27 Dec 2026 20:21:44 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Debunking the cats vs. snakes response time myth",
+      "link": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+      "published": "Wed, 30 Dec 2026 14:28:52 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp",
+      "link": "https://github.com/jjba23/anansi",
+      "published": "Mon, 28 Dec 2026 23:45:55 +0000"
     }
   ],
   "weather": {
-    "kind": "clear",
-    "label": "clear skies",
+    "kind": "overcast",
+    "label": "overcast",
     "temp_f": 46,
-    "code": 0,
-    "wind_kmh": 9.5,
-    "wind_dir": 106,
-    "humidity": 57,
-    "precip_mm": 0.0,
+    "code": -1,
+    "wind_kmh": 9.3,
+    "wind_dir": 90,
+    "humidity": 53,
+    "precip_mm": 0,
     "sun_rise_min": 451,
     "sun_set_min": 1049,
-    "source": "open-meteo"
+    "source": "nws"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7144,
-    "illum": 61,
-    "name": "waning gibbous",
+    "phase": 0.7172,
+    "illum": 60,
+    "name": "last quarter",
     "rise_min": 4,
     "set_min": 720
   },
