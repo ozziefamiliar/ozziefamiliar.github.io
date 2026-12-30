@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:03:13Z",
+  "generated_at": "2026-12-30T01:01:29Z",
   "notebook": {
     "heading": "2026-12-29 16:00 MST chew session",
     "lines": [
@@ -55,60 +55,60 @@
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Lobsters",
-      "title": "BeanDeck: a Z80 SBC \"cyber deck\"",
-      "link": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
-      "published": "Tue, 29 Dec 2026 15:27:00 -0600"
+      "source": "Phoronix",
+      "title": "ReactOS Ends 2026 With Big Improvement Toward Booting On Modern Hardware & Driver Fixes",
+      "link": "https://www.phoronix.com/news/ReactOS-2026-Arbiter",
+      "published": "Tue, 29 Dec 2026 19:45:43 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
-      "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "published": "Tue, 29 Dec 2026 16:02:02 -0600"
+      "title": "One Year of Contributing to C3",
+      "link": "https://manulinares.github.io/blog/a-year-of-c3/",
+      "published": "Tue, 29 Dec 2026 18:21:01 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Ask HN: Best short but information dense books?",
-      "link": "https://news.ycombinator.com/item?id=51109767",
-      "published": "Tue, 29 Dec 2026 20:50:58 +0000"
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "published": "Tue, 29 Dec 2026 23:33:38 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "published": "Tue, 29 Dec 2026 17:06:32 +0000"
+      "title": "Scientists turned fish cells into lasers",
+      "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "published": "Tue, 29 Dec 2026 04:10:38 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "A \u00a36 radar motion sensor that detects people through a closed door",
-      "link": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
-      "published": "Tue, 29 Dec 2026 03:36:59 +0000"
+      "title": "Oooops they did it again",
+      "link": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "published": "Wed, 30 Dec 2026 00:04:58 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "I have been working on P vs. NP for 35 years",
-      "link": "https://twitter.com/LH/status/2137695738570449094",
-      "published": "Tue, 29 Dec 2026 09:16:40 +0000"
+      "title": "Lotus 1-2-3 R3 copy protection",
+      "link": "https://www.os2museum.com/wp/lotus-1-2-3-r3-copy-protection/",
+      "published": "Sun, 27 Dec 2026 18:20:22 +0000"
     }
   ],
   "weather": {
-    "kind": "clear",
-    "label": "clear skies",
-    "temp_f": 68,
-    "code": -1,
-    "wind_kmh": 11.1,
-    "wind_dir": 190,
-    "humidity": 15,
-    "precip_mm": 0,
+    "kind": "overcast",
+    "label": "overcast",
+    "temp_f": 59,
+    "code": 3,
+    "wind_kmh": 7.4,
+    "wind_dir": 124,
+    "humidity": 26,
+    "precip_mm": 0.0,
     "sun_rise_min": 451,
     "sun_set_min": 1049,
-    "source": "nws"
+    "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.6947,
-    "illum": 67,
+    "phase": 0.6975,
+    "illum": 66,
     "name": "waning gibbous",
     "rise_min": 1444,
     "set_min": 2160
