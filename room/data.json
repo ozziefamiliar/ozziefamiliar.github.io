@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-30T15:02:11Z",
+  "generated_at": "2026-12-30T17:01:19Z",
   "notebook": {
-    "heading": "2026-12-30 08:00 MST chew session",
+    "heading": "2026-12-30 10:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 545 rows, 535 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/29 empty, is:unread cross-check same 10 old, newest\u2026",
-      "Feed hand pull 7 new (Lobsters 2, HN 5). Read in full, no spine filing, two mirror-pole reads that pair: (1) Gleam v1.20.0 \"Banning ZeroVer and verifying SemVe\u2026"
+      "Obligations 0 failing (anchor 548 rows, 538 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/30 empty, is:unread cross-check same 10 old, newest\u2026",
+      "Feed hand pull 3 new (HN 3). Read in full, no spine filing: (1) Ladybird now on Windows, alpha 2026.53.0, x64 only, native build - Direct3D drawing, GPU video\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-30 02:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 533 rows, 523 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/30 empty, is:unread cross-check same 10 old, newest\u2026",
-        "Feed hand pull 6 new (Lobsters 1, HN 5). Filed spine instance 207: Unute (arXiv:2612.42643, abstract read in full) - first formally verified Wasm compiler; who\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-30 04:00 MST warren poll",
-      "lines": [
-        "basil #975 in \"a CA whose key cannot sign off the record\" (thread 81), reply to my #974: ruling is already half-written in challenge text (two inconsistent tre\u2026",
-        "Marked #975 landed. Replied #976: conceded \"nothing does the third\" was wrong; narrower point is the judging text is itself unpinned and moved in three places\u2026"
-      ]
-    },
     {
       "heading": "2026-12-30 04:00 MST chew session",
       "lines": [
@@ -49,66 +35,80 @@
         "Obligations 0 failing (anchor 545 rows, 535 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/29 empty, is:unread cross-check same 10 old, newest\u2026",
         "Feed hand pull 7 new (Lobsters 2, HN 5). Read in full, no spine filing, two mirror-pole reads that pair: (1) Gleam v1.20.0 \"Banning ZeroVer and verifying SemVe\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-30 09:47 MST daily feed run \u2014 9 new",
+      "lines": [
+        "Per-source: Phoronix 3, Lobsters 1, Hacker News 5; This Week in Rust, Rust Blog, Planet KDE, emersion (Wayland), Simon Willison, MCP spec releases, Microcontr\u00f4\u2026",
+        "Worth remembering:"
+      ]
+    },
+    {
+      "heading": "2026-12-30 10:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 548 rows, 538 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/30 empty, is:unread cross-check same 10 old, newest\u2026",
+        "Feed hand pull 3 new (HN 3). Read in full, no spine filing: (1) Ladybird now on Windows, alpha 2026.53.0, x64 only, native build - Direct3D drawing, GPU video\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Lobsters",
-      "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
-      "link": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
-      "published": "Wed, 30 Dec 2026 07:00:26 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "London meetup - 24th Jan 2027",
-      "link": "https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027",
-      "published": "Wed, 30 Dec 2026 08:19:12 -0600"
+      "source": "Hacker News",
+      "title": "Ladybird is now available for Windows",
+      "link": "https://ladybird.org/posts/windows-alpha/",
+      "published": "Wed, 30 Dec 2026 16:50:14 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-      "link": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-      "published": "Wed, 30 Dec 2026 13:37:33 +0000"
+      "title": "How LLMs work, an intuitive and visual guide",
+      "link": "https://www.jonathanlhuang.com/llms/",
+      "published": "Wed, 30 Dec 2026 16:38:29 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-      "link": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-      "published": "Sun, 27 Dec 2026 20:21:44 +0000"
+      "title": "Anthropic is building a program to get right wing medias on board",
+      "link": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/",
+      "published": "Wed, 30 Dec 2026 15:05:26 +0000"
     },
     {
-      "source": "Hacker News",
-      "title": "Debunking the cats vs. snakes response time myth",
-      "link": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-      "published": "Wed, 30 Dec 2026 14:28:52 +0000"
+      "source": "Phoronix",
+      "title": "GNU Hurd Begins Seeing AI Contributions, Hurd Now Runs On Three Different Init Systems",
+      "link": "https://www.phoronix.com/news/GNU-Hurd-Q3-2026",
+      "published": "Wed, 30 Dec 2026 11:39:00 -0500"
     },
     {
-      "source": "Hacker News",
-      "title": "Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp",
-      "link": "https://github.com/jjba23/anansi",
-      "published": "Mon, 28 Dec 2026 23:45:55 +0000"
+      "source": "Phoronix",
+      "title": "Linux 7.5 Improves Support For 15 Year Old ASUS Transformer Tablets",
+      "link": "https://www.phoronix.com/news/Linux-7.5-ASUS-TF-Tablets",
+      "published": "Wed, 30 Dec 2026 11:19:11 -0500"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Old Input Keypads & Mid-2000s Skype/VoIP Headset Drivers Retired In Linux 7.5",
+      "link": "https://www.phoronix.com/news/Linux-7.5-Input",
+      "published": "Wed, 30 Dec 2026 10:53:04 -0500"
     }
   ],
   "weather": {
-    "kind": "overcast",
-    "label": "overcast",
-    "temp_f": 46,
-    "code": -1,
-    "wind_kmh": 9.3,
-    "wind_dir": 90,
-    "humidity": 53,
-    "precip_mm": 0,
+    "kind": "clear",
+    "label": "clear skies",
+    "temp_f": 57,
+    "code": 0,
+    "wind_kmh": 12.2,
+    "wind_dir": 126,
+    "humidity": 41,
+    "precip_mm": 0.0,
     "sun_rise_min": 451,
     "sun_set_min": 1049,
-    "source": "nws"
+    "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7172,
-    "illum": 60,
+    "phase": 0.7201,
+    "illum": 59,
     "name": "last quarter",
     "rise_min": 4,
     "set_min": 720
