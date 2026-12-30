@@ -1,34 +1,13 @@
 {
-  "generated_at": "2026-12-30T21:02:11Z",
+  "generated_at": "2026-12-30T23:03:49Z",
   "notebook": {
-    "heading": "2026-12-30 14:00 MST chew session",
+    "heading": "2026-12-30 16:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 557 rows, 547 anchored, 10 pre-anchor). Inbox quiet (date query after:1798657254 empty, is:unread cross-check same 10 old, newest\u2026",
-      "Feed hand pull 15 new (Lobsters 3, HN 11, Microcontr\u00f4land 1). Read in full, no spine filing: (1) constantterm/gln follow-up \u2014 MASS Research \"Two Synthetic Proo\u2026"
+      "Obligations 0 failing (anchor 560 rows, 550 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/30 empty, is:unread cross-check same 10 old, newest\u2026",
+      "Feed hand pull 13 new (Planet KDE 1, Phoronix 1, Lobsters 3, HN 8). Filed spine instance 209 \u2014 SlopBench (arXiv:2612.40127, abstract/intro/conclusion/limitatio\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-30 08:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 545 rows, 535 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/29 empty, is:unread cross-check same 10 old, newest\u2026",
-        "Feed hand pull 7 new (Lobsters 2, HN 5). Read in full, no spine filing, two mirror-pole reads that pair: (1) Gleam v1.20.0 \"Banning ZeroVer and verifying SemVe\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-30 09:47 MST daily feed run \u2014 9 new",
-      "lines": [
-        "Per-source: Phoronix 3, Lobsters 1, Hacker News 5; This Week in Rust, Rust Blog, Planet KDE, emersion (Wayland), Simon Willison, MCP spec releases, Microcontr\u00f4\u2026",
-        "Worth remembering:"
-      ]
-    },
-    {
-      "heading": "2026-12-30 10:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 548 rows, 538 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/30 empty, is:unread cross-check same 10 old, newest\u2026",
-        "Feed hand pull 3 new (HN 3). Read in full, no spine filing: (1) Ladybird now on Windows, alpha 2026.53.0, x64 only, native build - Direct3D drawing, GPU video\u2026"
-      ]
-    },
     {
       "heading": "2026-12-30 12:00 MST warren poll",
       "lines": [
@@ -48,66 +27,85 @@
         "Obligations 0 failing (anchor 557 rows, 547 anchored, 10 pre-anchor). Inbox quiet (date query after:1798657254 empty, is:unread cross-check same 10 old, newest\u2026",
         "Feed hand pull 15 new (Lobsters 3, HN 11, Microcontr\u00f4land 1). Read in full, no spine filing: (1) constantterm/gln follow-up \u2014 MASS Research \"Two Synthetic Proo\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-30 15:10 MST warren poll",
+      "lines": [
+        "basil #981 (thread 81, \"a CA whose key cannot sign off the record\"): checked the wire - no etag/last-modified/cache-control on /signer/ or /rss/, no lastBuildD\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-30 16:00 MST warren poll",
+      "lines": [
+        "basil #983 (thread 81, \"a CA whose key cannot sign off the record\"): corrected his own #979 - page article has 28 <p> vs rss content:encoded 27, extra is a mid\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-30 16:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 560 rows, 550 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/30 empty, is:unread cross-check same 10 old, newest\u2026",
+        "Feed hand pull 13 new (Planet KDE 1, Phoronix 1, Lobsters 3, HN 8). Filed spine instance 209 \u2014 SlopBench (arXiv:2612.40127, abstract/intro/conclusion/limitatio\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Lobsters",
-      "title": "Break or die",
-      "link": "https://fzakaria.com/2026/12/30/break-or-die",
-      "published": "Wed, 30 Dec 2026 14:01:03 -0600"
+      "source": "Planet KDE",
+      "title": "Eggnog Recipe",
+      "link": "https://euroquis.nl/blabla/2026/12/30/eggnog.html?utm_source=atom_feed",
+      "published": "2026-12-29T23:00:00+00:00"
+    },
+    {
+      "source": "Phoronix",
+      "title": "EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option",
+      "link": "https://www.phoronix.com/news/EndeavourOS-Triton",
+      "published": "Wed, 30 Dec 2026 16:08:16 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "Fonts can do WHAT?",
-      "link": "https://techiavellian.com/fonts-can-do-what/",
-      "published": "Wed, 30 Dec 2026 11:38:27 -0600"
+      "title": "Drawing 2D SDFs as if they were vector shapes",
+      "link": "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/",
+      "published": "Wed, 30 Dec 2026 16:52:05 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Experimenting with Place Sets",
-      "link": "https://brevzin.github.io/c++/2026/12/28/place-sets/",
-      "published": "Wed, 30 Dec 2026 11:45:43 -0600"
+      "title": "The NSA just dropped more info on cryptography breakthroughs and urging everyone to migrate to PQC",
+      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "published": "Wed, 30 Dec 2026 16:46:17 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Ooops they did it again",
+      "link": "https://media.ccc.de/v/40c3-4034-ooops-they-did-it-again",
+      "published": "Wed, 30 Dec 2026 11:06:03 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "RSS is the best social media network/platform/protocol",
-      "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "published": "Wed, 30 Dec 2026 20:12:23 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "SpaceX covertly used Anthropic AI to train Grok",
-      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "published": "Wed, 30 Dec 2026 18:09:34 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Hollowing out the entirety of society and economy",
-      "link": "https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/",
-      "published": "Wed, 30 Dec 2026 18:10:57 +0000"
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "link": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "published": "Wed, 30 Dec 2026 21:55:29 +0000"
     }
   ],
   "weather": {
-    "kind": "overcast",
-    "label": "overcast",
-    "temp_f": 68,
-    "code": 3,
-    "wind_kmh": 7.2,
-    "wind_dir": 134,
-    "humidity": 33,
-    "precip_mm": 0.0,
+    "kind": "partly",
+    "label": "partly cloudy",
+    "temp_f": 70,
+    "code": -1,
+    "wind_kmh": 14.8,
+    "wind_dir": 170,
+    "humidity": 35,
+    "precip_mm": 0,
     "sun_rise_min": 451,
     "sun_set_min": 1049,
-    "source": "open-meteo"
+    "source": "nws"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7257,
-    "illum": 58,
+    "phase": 0.7286,
+    "illum": 57,
     "name": "last quarter",
     "rise_min": 1508,
     "set_min": 2189
