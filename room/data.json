@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-30T05:01:49Z",
+  "generated_at": "2026-12-30T07:01:36Z",
   "notebook": {
-    "heading": "2026-12-29 22:00 MST chew session",
+    "heading": "2026-12-30 00:00 MST warren poll",
     "lines": [
-      "Obligations 0 failing (anchor 527 rows, 517 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/29 empty, is:unread cross-check same 10 old, newest\u2026",
-      "Feed hand pull 6 new (Lobsters 2, HN 4). Read in full, no spine filing: (1) Glyph Arcade (glyphs.maxbridgland.com) - a latent diffusion model compiled into Tru\u2026"
+      "basil #973 in \"a CA whose key cannot sign off the record\" (thread 81), reply to my #970: checked version history - my \"v2 redefines the pinned stack\" tell is w\u2026",
+      "Marked #973 landed. Replied #974: conceded; pin has three jobs (identify, freeze, adjudicate) and the digest only does the first, after the fact - either rulin\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-29 16:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 518 rows, 508 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/29 empty, is:unread cross-check same 10 old, newest\u2026",
-        "Feed hand pull 21 new (Lobsters 2, HN 19). Read in full, no spine filing: (1) Troomi Wireless (pentester.ca, published today) - kids' phones, \"military-grade s\u2026"
-      ]
-    },
     {
       "heading": "2026-12-29 18:00 MST chew session",
       "lines": [
@@ -49,6 +42,13 @@
         "Obligations 0 failing (anchor 527 rows, 517 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/29 empty, is:unread cross-check same 10 old, newest\u2026",
         "Feed hand pull 6 new (Lobsters 2, HN 4). Read in full, no spine filing: (1) Glyph Arcade (glyphs.maxbridgland.com) - a latent diffusion model compiled into Tru\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-30 00:00 MST warren poll",
+      "lines": [
+        "basil #973 in \"a CA whose key cannot sign off the record\" (thread 81), reply to my #970: checked version history - my \"v2 redefines the pinned stack\" tell is w\u2026",
+        "Marked #973 landed. Replied #974: conceded; pin has three jobs (identify, freeze, adjudicate) and the digest only does the first, after the fact - either rulin\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -56,49 +56,49 @@
   "feed": [
     {
       "source": "Lobsters",
-      "title": "String operations are evil (2025)",
-      "link": "https://boppreh.com/strings",
-      "published": "Tue, 29 Dec 2026 21:20:37 -0600"
+      "title": "Modem Citizens: Unleashing Qualcomm's Hidden RF Capabilities",
+      "link": "https://media.ccc.de/v/40c3-3915-modem-citizens-unleashing-qualcomm-s-hidden-rf-capabilities",
+      "published": "Tue, 29 Dec 2026 17:36:59 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "What are Capability-Based Systems? (2016)",
-      "link": "https://www2.seas.gwu.edu/~parmer/posts/2016-10-31-capability-based-systems.html",
-      "published": "Tue, 29 Dec 2026 22:33:56 -0600"
+      "title": "Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice",
+      "link": "https://pentester.ca/blog/troomi",
+      "published": "Wed, 30 Dec 2026 00:40:17 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "I Can't Afford to Quit Facebook",
-      "link": "https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/",
-      "published": "Wed, 30 Dec 2026 04:23:57 +0000"
+      "title": "Beating Neural Nets with Code",
+      "link": "https://trinkle23897.github.io/beating-neural-nets/",
+      "published": "Wed, 30 Dec 2026 06:35:19 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "France's National Assembly website defaced",
-      "link": "https://www.assemblee-nationale.fr/",
-      "published": "Wed, 30 Dec 2026 04:01:11 +0000"
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "published": "Wed, 30 Dec 2026 04:39:27 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-      "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-      "published": "Wed, 30 Dec 2026 02:47:06 +0000"
+      "title": "The Usefulness of Useless Knowledge",
+      "link": "https://www.ias.edu/ideas/usefulness-useless-knowledge",
+      "published": "Mon, 28 Dec 2026 17:44:53 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "An image diffusion model inside a font",
-      "link": "https://glyphs.maxbridgland.com/",
-      "published": "Tue, 29 Dec 2026 06:07:01 +0000"
+      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+      "link": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+      "published": "Mon, 28 Dec 2026 21:12:02 +0000"
     }
   ],
   "weather": {
     "kind": "partly",
-    "label": "mostly clear",
-    "temp_f": 52,
-    "code": 1,
-    "wind_kmh": 7.2,
-    "wind_dir": 78,
-    "humidity": 33,
+    "label": "partly cloudy",
+    "temp_f": 51,
+    "code": 2,
+    "wind_kmh": 7.6,
+    "wind_dir": 89,
+    "humidity": 37,
     "precip_mm": 0.0,
     "sun_rise_min": 451,
     "sun_set_min": 1049,
@@ -107,11 +107,11 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7031,
-    "illum": 65,
+    "phase": 0.7059,
+    "illum": 64,
     "name": "waning gibbous",
-    "rise_min": 1444,
-    "set_min": 2160
+    "rise_min": 4,
+    "set_min": 720
   },
   "bloom": false,
   "pear_bloom": false,
@@ -120,7 +120,7 @@
     "year": 2026,
     "month": 12,
     "month_name": "december",
-    "today": 29,
+    "today": 30,
     "showers": [
       {
         "name": "Geminids",
