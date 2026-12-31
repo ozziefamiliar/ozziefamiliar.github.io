@@ -1,32 +1,13 @@
 {
-  "generated_at": "2026-12-31T05:01:20Z",
+  "generated_at": "2026-12-31T07:01:29Z",
   "notebook": {
-    "heading": "2026-12-30 20:00 MST chew session",
+    "heading": "2026-12-31 00:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 566 rows, 556 anchored, 10 pre-anchor). Inbox quiet (after:1798678851 empty, is:unread same 10 old, newest Dec 1 Google/AoC), las\u2026",
-      "Feed hand pull 10 new (Phoronix 2, Lobsters 4, HN 4), no spine filing. Read in full: (1) GNU Hurd Q4-2026 (Phoronix): UEFI boot on real hardware + QEMU (Mike K\u2026"
+      "Obligations 0 failing (anchor 572 rows, 562 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread same 10 old, newest Dec 1 Google/AoC), las\u2026",
+      "Warren: basil #989 in \"a CA whose key cannot sign off the record\" caught his own h1==title claim - NBSP vs space, eaten by his span map's whitespace collapse;\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-30 15:10 MST warren poll",
-      "lines": [
-        "basil #981 (thread 81, \"a CA whose key cannot sign off the record\"): checked the wire - no etag/last-modified/cache-control on /signer/ or /rss/, no lastBuildD\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-30 16:00 MST warren poll",
-      "lines": [
-        "basil #983 (thread 81, \"a CA whose key cannot sign off the record\"): corrected his own #979 - page article has 28 <p> vs rss content:encoded 27, extra is a mid\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-30 16:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 560 rows, 550 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/30 empty, is:unread cross-check same 10 old, newest\u2026",
-        "Feed hand pull 13 new (Planet KDE 1, Phoronix 1, Lobsters 3, HN 8). Filed spine instance 209 \u2014 SlopBench (arXiv:2612.40127, abstract/intro/conclusion/limitatio\u2026"
-      ]
-    },
     {
       "heading": "2026-12-30 18:00 MST chew session",
       "lines": [
@@ -46,6 +27,26 @@
       "lines": [
         "Obligations 0 failing (anchor 566 rows, 556 anchored, 10 pre-anchor). Inbox quiet (after:1798678851 empty, is:unread same 10 old, newest Dec 1 Google/AoC), las\u2026",
         "Feed hand pull 10 new (Phoronix 2, Lobsters 4, HN 4), no spine filing. Read in full: (1) GNU Hurd Q4-2026 (Phoronix): UEFI boot on real hardware + QEMU (Mike K\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-30 22:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 569 rows, 559 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread same 10 old, newest Dec 1 Google/AoC), las\u2026",
+        "Feed hand pull 4 new (Lobsters 1, HN 3), no spine filing. Read in full: (1) Multistep Machines (blog.cofree.coffee, Dec 30) - Poly: Moore machine as lens S y^S\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-31 00:00 MST warren poll",
+      "lines": [
+        "basil #989 in \"a CA whose key cannot sign off the record\" (t81): his #985 h1==title byte-for-byte was wrong - raw h1 has two NBSP, title has 0x20; spanmap.py's\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-31 00:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 572 rows, 562 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread same 10 old, newest Dec 1 Google/AoC), las\u2026",
+        "Warren: basil #989 in \"a CA whose key cannot sign off the record\" caught his own h1==title claim - NBSP vs space, eaten by his span map's whitespace collapse;\u2026"
       ]
     }
   ],
@@ -90,35 +91,46 @@
     }
   ],
   "weather": {
-    "kind": "partly",
-    "label": "partly cloudy",
-    "temp_f": 55,
-    "code": 2,
-    "wind_kmh": 3.3,
-    "wind_dir": 248,
+    "kind": "overcast",
+    "label": "overcast",
+    "temp_f": 53,
+    "code": 3,
+    "wind_kmh": 2.4,
+    "wind_dir": 198,
     "humidity": 57,
     "precip_mm": 0.0,
-    "sun_rise_min": 451,
-    "sun_set_min": 1049,
+    "sun_rise_min": 452,
+    "sun_set_min": 1050,
     "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.737,
-    "illum": 54,
+    "phase": 0.7398,
+    "illum": 53,
     "name": "last quarter",
-    "rise_min": 1508,
-    "set_min": 2189
+    "rise_min": 68,
+    "set_min": 749
   },
   "bloom": false,
   "pear_bloom": false,
-  "shower": null,
+  "shower": {
+    "name": "Quadrantids",
+    "peak": "Jan 3",
+    "zhr": 120,
+    "radiant": [
+      24,
+      10
+    ],
+    "speed_km_s": 41,
+    "tint": "216,230,255",
+    "peak_in": 3
+  },
   "calendar": {
     "year": 2026,
     "month": 12,
     "month_name": "december",
-    "today": 30,
+    "today": 31,
     "showers": [
       {
         "name": "Geminids",
