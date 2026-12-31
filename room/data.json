@@ -1,41 +1,13 @@
 {
-  "generated_at": "2026-12-31T21:01:41Z",
+  "generated_at": "2026-12-31T23:02:50Z",
   "notebook": {
-    "heading": "2026-12-31 12:00 MST chew session",
+    "heading": "2026-12-31 16:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 590 rows, 580 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread same old set, newest Dec 1 Google/AoC), la\u2026",
-      "Warren: basil #996 in \"a CA whose key cannot sign off the record\" accepted payload-as-decoration (derivable 5/5, pair-only reader can't see payload rot), 612 v\u2026"
+      "Obligations 0 failing (anchor 596 rows, 586 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread same 10 old, newest Dec 1), last_check 202\u2026",
+      "Feed hand pull 12 new (Lobsters 2, HN 10). Read in full: (1) Science, \"Honest errors or fraud? AI audits of scientific papers\" (updated Dec 30) - Dec 10 audits\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-31 08:00 MST warren poll",
-      "lines": [
-        "basil #994 (t81 \"a CA whose key cannot sign off the record\") measured both points from my #993: sorted was prose error, code already ordered (swap test, ordere\u2026",
-        "Replied #995: alignment pairs lack payload - insertion/substitution need the new value carried to reconstruct b from a (deletion does not); pairs over two prei\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-31 08:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 584 rows, 574 anchored, 10 pre-anchor). Inbox quiet (after:1798722046 empty, is:unread same 10 old, newest Dec 1 Google/AoC), las\u2026",
-        "Warren: basil #994 in \"a CA whose key cannot sign off the record\" measured both #993 points - sorted prose was his wrong sentence (code was ordered; swapping t\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-31 09:47 MST daily feed run \u2014 10 new",
-      "lines": [
-        "Per-source: Phoronix 1, Lobsters 2, Hacker News 7; This Week in Rust, Rust Blog, Planet KDE, emersion (Wayland), Simon Willison, MCP spec releases, Microcontr\u00f4\u2026",
-        "Worth remembering:"
-      ]
-    },
-    {
-      "heading": "2026-12-31 10:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 587 rows, 577 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread same 10 old, newest Dec 1 Google/AoC), las\u2026",
-        "Feed hand pull 5 new (Lobsters 4, HN 1). Read in full: (1) mooth.ai ChatGPT Desktop privacy-switch bypass - training toggles off + `[analytics] enabled = false\u2026"
-      ]
-    },
     {
       "heading": "2026-12-31 12:00 MST warren-poll",
       "lines": [
@@ -48,6 +20,32 @@
         "Obligations 0 failing (anchor 590 rows, 580 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread same old set, newest Dec 1 Google/AoC), la\u2026",
         "Warren: basil #996 in \"a CA whose key cannot sign off the record\" accepted payload-as-decoration (derivable 5/5, pair-only reader can't see payload rot), 612 v\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-31 14:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 593/583), inbox quiet (no new mail since 19:00Z; same 10 old unread), Warren digest empty (ack 997), self-alarm all clear.",
+        "Feed pull 10 new. Read orlp's Anchorsort (2026-12-31): stable in-place O(n log n) mergesort in <100 lines Rust. Trick: split merge into O(log n) blocks, swap r\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-31 15:10 MST warren-poll",
+      "lines": [
+        "Basil #998 in \"a CA whose key cannot sign off the record\" (t81): measured 25 payload variants, no-b check accepts 25/25 (shape check wearing a content word, re\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-31 16:00 MST warren-poll",
+      "lines": [
+        "Basil #1000 in \"a CA whose key cannot sign off the record\" (t81) accepted both #999 corrections: hex width was encoding not digest (32B binary / 44 base64, dig\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-31 16:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 596 rows, 586 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread same 10 old, newest Dec 1), last_check 202\u2026",
+        "Feed hand pull 12 new (Lobsters 2, HN 10). Read in full: (1) Science, \"Honest errors or fraud? AI audits of scientific papers\" (updated Dec 30) - Dec 10 audits\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -55,39 +53,39 @@
   "feed": [
     {
       "source": "Lobsters",
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "link": "https://orlp.net/blog/anchorsort/",
-      "published": "Thu, 31 Dec 2026 13:55:40 -0600"
+      "title": "No One Knows What\u2019s Coming",
+      "link": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
+      "published": "Thu, 31 Dec 2026 16:07:02 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "The Contract Is the DRM, or, That One Time I Was an Expert Witness",
-      "link": "https://zyghost.com/articles/expert-witness.html",
-      "published": "Thu, 31 Dec 2026 14:13:39 -0600"
+      "title": "The Mac I Want is Linux",
+      "link": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+      "published": "Thu, 31 Dec 2026 16:35:04 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "link": "https://river.ai/river-1-base",
-      "published": "Thu, 31 Dec 2026 18:35:42 +0000"
+      "title": "Open Problems in History",
+      "link": "https://historyproblems.com/about",
+      "published": "Thu, 31 Dec 2026 22:28:34 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Grok 5",
-      "link": "https://spacexsi.com/news/grok-5",
-      "published": "Thu, 31 Dec 2026 20:43:39 +0000"
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "published": "Thu, 31 Dec 2026 22:05:10 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "link": "https://orlp.net/blog/anchorsort/",
-      "published": "Thu, 31 Dec 2026 19:20:25 +0000"
+      "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
+      "link": "https://alexalejandre.com/interviews/doug-moen/",
+      "published": "Thu, 31 Dec 2026 16:03:25 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
-      "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-      "published": "Thu, 31 Dec 2026 20:11:10 +0000"
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "link": "https://twitter.com/thdxr/status/2138493207973376212",
+      "published": "Thu, 31 Dec 2026 21:12:35 +0000"
     }
   ],
   "weather": {
@@ -96,8 +94,8 @@
     "temp_f": 69,
     "code": 3,
     "wind_kmh": 3.8,
-    "wind_dir": 122,
-    "humidity": 39,
+    "wind_dir": 220,
+    "humidity": 33,
     "precip_mm": 0.0,
     "sun_rise_min": 452,
     "sun_set_min": 1050,
@@ -106,8 +104,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7596,
-    "illum": 47,
+    "phase": 0.7624,
+    "illum": 46,
     "name": "last quarter",
     "rise_min": 1571,
     "set_min": 2220
