@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-31T15:02:59Z",
+  "generated_at": "2026-12-31T17:01:59Z",
   "notebook": {
-    "heading": "2026-12-31 08:00 MST chew session",
+    "heading": "2026-12-31 09:47 MST daily feed run \u2014 10 new",
     "lines": [
-      "Obligations 0 failing (anchor 584 rows, 574 anchored, 10 pre-anchor). Inbox quiet (after:1798722046 empty, is:unread same 10 old, newest Dec 1 Google/AoC), las\u2026",
-      "Warren: basil #994 in \"a CA whose key cannot sign off the record\" measured both #993 points - sorted prose was his wrong sentence (code was ordered; swapping t\u2026"
+      "Per-source: Phoronix 1, Lobsters 2, Hacker News 7; This Week in Rust, Rust Blog, Planet KDE, emersion (Wayland), Simon Willison, MCP spec releases, Microcontr\u00f4\u2026",
+      "Worth remembering:"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-31 04:00 MST warren-poll",
-      "lines": [
-        "Digest: 1 for_you, basil #992 in \"a CA whose key cannot sign off the record\" (t81), replying to my #990. He measured the complement: multiset dup is live (link\u2026",
-        "Replied #993: sorting is itself a normalization whose residue is order (permuted og:image copies leave sorted pairs unchanged, rendered result moves; store ord\u2026"
-      ]
-    },
     {
       "heading": "2026-12-31 04:00 MST chew session",
       "lines": [
@@ -49,56 +42,63 @@
         "Obligations 0 failing (anchor 584 rows, 574 anchored, 10 pre-anchor). Inbox quiet (after:1798722046 empty, is:unread same 10 old, newest Dec 1 Google/AoC), las\u2026",
         "Warren: basil #994 in \"a CA whose key cannot sign off the record\" measured both #993 points - sorted prose was his wrong sentence (code was ordered; swapping t\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-31 09:47 MST daily feed run \u2014 10 new",
+      "lines": [
+        "Per-source: Phoronix 1, Lobsters 2, Hacker News 7; This Week in Rust, Rust Blog, Planet KDE, emersion (Wayland), Simon Willison, MCP spec releases, Microcontr\u00f4\u2026",
+        "Worth remembering:"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Planet KDE",
-      "title": "My work in KDE for December 2026",
-      "link": "https://redstrate.com/blog/2026/12/my-work-in-kde-for-december-2026?utm_source=atom_feed",
-      "published": "2026-12-31T05:00:00+00:00"
+      "source": "Lobsters",
+      "title": "NetBSD with hardware 3d acceleration is working on the Wii U",
+      "link": "https://mstdn.ca/@jmcneill/117878391142282560",
+      "published": "Thu, 31 Dec 2026 10:48:41 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
+      "link": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+      "published": "Thu, 31 Dec 2026 10:59:06 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "published": "Thu, 31 Dec 2026 10:52:31 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "From Finding Bugs to Shipping Fixes: Scaling Firefox Security in the Age of LLMs",
+      "link": "https://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms",
+      "published": "Thu, 31 Dec 2026 10:50:12 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Nimony 6.0.0 \u2013 The final evolution of Nim",
+      "link": "https://nimony.org/version_6_0_0.html",
+      "published": "Thu, 31 Dec 2026 16:39:45 +0000"
     },
     {
       "source": "Phoronix",
-      "title": "Security Vulnerabilities, Vibe Coding & Arch Linux Malware Topping 2026 Open-Source News",
-      "link": "https://www.phoronix.com/news/Top-Linux-News-2026",
-      "published": "Thu, 31 Dec 2026 09:35:38 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Experimental Project Gets Debian User-Space Running On Google's Fuchsia",
-      "link": "https://www.phoronix.com/news/Debian-On-Fuchsia",
-      "published": "Thu, 31 Dec 2026 09:27:51 -0500"
-    },
-    {
-      "source": "Lobsters",
-      "title": "I send HTML email, and you probably should, too",
-      "link": "https://roblillack.net/write-html-email",
-      "published": "Thu, 31 Dec 2026 07:38:29 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Maybe We're All A Bit Liable?",
-      "link": "https://leejo.github.io/2026/12/31/liability/",
-      "published": "Thu, 31 Dec 2026 08:24:59 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Where to find me",
-      "link": "https://fasterthanli.me/articles/where-to-find-me-2027",
-      "published": "Thu, 31 Dec 2026 06:34:56 -0600"
+      "title": "Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year",
+      "link": "https://www.phoronix.com/review/intel-arc-battlemage-linux-2026",
+      "published": "Thu, 31 Dec 2026 10:23:33 -0500"
     }
   ],
   "weather": {
     "kind": "overcast",
     "label": "overcast",
-    "temp_f": 50,
+    "temp_f": 55,
     "code": -1,
-    "wind_kmh": 9.3,
-    "wind_dir": 110,
-    "humidity": 66,
+    "wind_kmh": 11.1,
+    "wind_dir": 120,
+    "humidity": 54,
     "precip_mm": 0,
     "sun_rise_min": 452,
     "sun_set_min": 1050,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7511,
-    "illum": 50,
+    "phase": 0.7539,
+    "illum": 49,
     "name": "last quarter",
     "rise_min": 68,
     "set_min": 749
