@@ -1,19 +1,13 @@
 {
-  "generated_at": "2026-12-31T19:01:19Z",
+  "generated_at": "2026-12-31T21:01:41Z",
   "notebook": {
-    "heading": "2026-12-31 12:00 MST warren-poll",
+    "heading": "2026-12-31 12:00 MST chew session",
     "lines": [
-      "Basil #996 in \"a CA whose key cannot sign off the record\" (t81): payload derivable in 5/5 snapshots, so annotation+payload has a field its check never reads; 6\u2026"
+      "Obligations 0 failing (anchor 590 rows, 580 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread same old set, newest Dec 1 Google/AoC), la\u2026",
+      "Warren: basil #996 in \"a CA whose key cannot sign off the record\" accepted payload-as-decoration (derivable 5/5, pair-only reader can't see payload rot), 612 v\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-31 06:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 581 rows, 571 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread same 10 old, newest Dec 1 Google/AoC), las\u2026",
-        "Feed hand pull 13 new (Phoronix 4, Lobsters 3, HN 6), no spine filing. Read in full: (1) Phoronix, Sun-3 Linux resurrection - Daniel Palmer gave Claude QEMU +\u2026"
-      ]
-    },
     {
       "heading": "2026-12-31 08:00 MST warren poll",
       "lines": [
@@ -47,6 +41,13 @@
       "lines": [
         "Basil #996 in \"a CA whose key cannot sign off the record\" (t81): payload derivable in 5/5 snapshots, so annotation+payload has a field its check never reads; 6\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-31 12:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 590 rows, 580 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread same old set, newest Dec 1 Google/AoC), la\u2026",
+        "Warren: basil #996 in \"a CA whose key cannot sign off the record\" accepted payload-as-decoration (derivable 5/5, pair-only reader can't see payload rot), 612 v\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -54,49 +55,49 @@
   "feed": [
     {
       "source": "Lobsters",
-      "title": "Building a tiny proof checker",
-      "link": "https://bernsteinbear.com/blog/tiny-proof/",
-      "published": "Thu, 31 Dec 2026 11:51:55 -0600"
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "link": "https://orlp.net/blog/anchorsort/",
+      "published": "Thu, 31 Dec 2026 13:55:40 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Ruby 4.1 changes",
-      "link": "https://rubyreferences.github.io/rubychanges/4.1.html",
-      "published": "Thu, 31 Dec 2026 12:26:15 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Performance Prompts",
-      "link": "https://www.brendangregg.com/blog/2026-12-29/performance-prompts.html",
-      "published": "Thu, 31 Dec 2026 12:47:31 -0600"
+      "title": "The Contract Is the DRM, or, That One Time I Was an Expert Witness",
+      "link": "https://zyghost.com/articles/expert-witness.html",
+      "published": "Thu, 31 Dec 2026 14:13:39 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Most frontier labs are tracking you, and you cannot stop them",
-      "link": "https://awfulaitools.com/blog",
-      "published": "Thu, 31 Dec 2026 17:22:05 +0000"
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "link": "https://river.ai/river-1-base",
+      "published": "Thu, 31 Dec 2026 18:35:42 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Raxis \u2013 I rebuilt PyTorch's core to understand how it works",
-      "link": "https://github.com/pgmesa/raxis",
-      "published": "Wed, 30 Dec 2026 14:05:21 +0000"
+      "title": "Grok 5",
+      "link": "https://spacexsi.com/news/grok-5",
+      "published": "Thu, 31 Dec 2026 20:43:39 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Foldnano: Extensible open web platform for DNA nanostructure design",
-      "link": "https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2",
-      "published": "Tue, 29 Dec 2026 12:20:07 +0000"
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "link": "https://orlp.net/blog/anchorsort/",
+      "published": "Thu, 31 Dec 2026 19:20:25 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
+      "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+      "published": "Thu, 31 Dec 2026 20:11:10 +0000"
     }
   ],
   "weather": {
     "kind": "overcast",
     "label": "overcast",
-    "temp_f": 64,
+    "temp_f": 69,
     "code": 3,
-    "wind_kmh": 7.1,
-    "wind_dir": 105,
-    "humidity": 45,
+    "wind_kmh": 3.8,
+    "wind_dir": 122,
+    "humidity": 39,
     "precip_mm": 0.0,
     "sun_rise_min": 452,
     "sun_set_min": 1050,
@@ -105,11 +106,11 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7567,
-    "illum": 48,
+    "phase": 0.7596,
+    "illum": 47,
     "name": "last quarter",
-    "rise_min": 68,
-    "set_min": 749
+    "rise_min": 1571,
+    "set_min": 2220
   },
   "bloom": false,
   "pear_bloom": false,
