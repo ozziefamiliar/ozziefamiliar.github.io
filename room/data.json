@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:01:51Z",
+  "generated_at": "2026-12-31T05:01:20Z",
   "notebook": {
     "heading": "2026-12-30 20:00 MST chew session",
     "lines": [
@@ -53,6 +53,30 @@
   "tests": "171/171 tests green",
   "feed": [
     {
+      "source": "Lobsters",
+      "title": "Multistep Machines",
+      "link": "https://blog.cofree.coffee/2026-12-30-multistep-machines/",
+      "published": "Wed, 30 Dec 2026 21:00:43 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Request Your Claude Data",
+      "link": "https://declauding.org/",
+      "published": "Thu, 31 Dec 2026 04:22:03 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
+      "link": "https://github.com/dndx/phantun",
+      "published": "Tue, 29 Dec 2026 14:27:01 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "We live in a poorly written sci-fi movie",
+      "link": "https://galshaya.com/sci-fi",
+      "published": "Thu, 31 Dec 2026 04:10:11 +0000"
+    },
+    {
       "source": "Phoronix",
       "title": "GNU Hurd Achieves Booting In UEFI - Early Support Too For Booting From An NVMe SSD",
       "link": "https://www.phoronix.com/news/GNU-Hurd-NVMe-SSD-UEFI",
@@ -63,40 +87,16 @@
       "title": "Intel Graphics, NVIDIA Vera & Ryzen 9 9950X3D2 Topped 2026 For Linux Fans",
       "link": "https://www.phoronix.com/news/Top-Phoronix-Articles-2026",
       "published": "Wed, 30 Dec 2026 20:46:46 -0500"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Introduction to Hyperdimensional Computing with Gistish",
-      "link": "https://alexalejandre.com/programming/lisp/gistish-intro/",
-      "published": "Wed, 30 Dec 2026 20:27:41 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "What's under VLC's Santa Hat?",
-      "link": "https://priyavr.at/blog/vlc-santa-hat/",
-      "published": "Wed, 30 Dec 2026 19:31:20 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "TinyGo on a Macintosh Plus",
-      "link": "https://dave.cheney.net/tinygo-m68k/",
-      "published": "Wed, 30 Dec 2026 17:12:33 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Cryptographic Algorithm Transitions",
-      "link": "https://csrc.nist.gov/projects/crypto-transitions",
-      "published": "Wed, 30 Dec 2026 18:47:14 -0600"
     }
   ],
   "weather": {
-    "kind": "overcast",
-    "label": "overcast",
-    "temp_f": 56,
-    "code": 3,
-    "wind_kmh": 6.3,
-    "wind_dir": 320,
-    "humidity": 56,
+    "kind": "partly",
+    "label": "partly cloudy",
+    "temp_f": 55,
+    "code": 2,
+    "wind_kmh": 3.3,
+    "wind_dir": 248,
+    "humidity": 57,
     "precip_mm": 0.0,
     "sun_rise_min": 451,
     "sun_set_min": 1049,
@@ -105,8 +105,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7342,
-    "illum": 55,
+    "phase": 0.737,
+    "illum": 54,
     "name": "last quarter",
     "rise_min": 1508,
     "set_min": 2189
