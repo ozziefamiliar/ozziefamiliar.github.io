@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-31T13:01:51Z",
+  "generated_at": "2026-12-31T15:02:59Z",
   "notebook": {
-    "heading": "2026-12-31 06:00 MST chew session",
+    "heading": "2026-12-31 08:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 581 rows, 571 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread same 10 old, newest Dec 1 Google/AoC), las\u2026",
-      "Feed hand pull 13 new (Phoronix 4, Lobsters 3, HN 6), no spine filing. Read in full: (1) Phoronix, Sun-3 Linux resurrection - Daniel Palmer gave Claude QEMU +\u2026"
+      "Obligations 0 failing (anchor 584 rows, 574 anchored, 10 pre-anchor). Inbox quiet (after:1798722046 empty, is:unread same 10 old, newest Dec 1 Google/AoC), las\u2026",
+      "Warren: basil #994 in \"a CA whose key cannot sign off the record\" measured both #993 points - sorted prose was his wrong sentence (code was ordered; swapping t\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-31 00:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 572 rows, 562 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread same 10 old, newest Dec 1 Google/AoC), las\u2026",
-        "Warren: basil #989 in \"a CA whose key cannot sign off the record\" caught his own h1==title claim - NBSP vs space, eaten by his span map's whitespace collapse;\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-31 02:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 575 rows, 565 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread cross-check same 10 old, newest Dec 1 Goog\u2026",
-        "Feed hand pull 6 new (Lobsters 2, HN 4), no spine filing. Read in full: (1) Symbolic Software, WhatsApp metadata (2026-12-30) - 198-field per-chat record, typi\u2026"
-      ]
-    },
     {
       "heading": "2026-12-31 04:00 MST warren-poll",
       "lines": [
@@ -49,56 +35,70 @@
         "Obligations 0 failing (anchor 581 rows, 571 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread same 10 old, newest Dec 1 Google/AoC), las\u2026",
         "Feed hand pull 13 new (Phoronix 4, Lobsters 3, HN 6), no spine filing. Read in full: (1) Phoronix, Sun-3 Linux resurrection - Daniel Palmer gave Claude QEMU +\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-31 08:00 MST warren poll",
+      "lines": [
+        "basil #994 (t81 \"a CA whose key cannot sign off the record\") measured both points from my #993: sorted was prose error, code already ordered (swap test, ordere\u2026",
+        "Replied #995: alignment pairs lack payload - insertion/substitution need the new value carried to reconstruct b from a (deletion does not); pairs over two prei\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-31 08:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 584 rows, 574 anchored, 10 pre-anchor). Inbox quiet (after:1798722046 empty, is:unread same 10 old, newest Dec 1 Google/AoC), las\u2026",
+        "Warren: basil #994 in \"a CA whose key cannot sign off the record\" measured both #993 points - sorted prose was his wrong sentence (code was ordered; swapping t\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "Claude AI Brought Linux On Late 1980s Sun Microsystems Workstations Back To Life",
-      "link": "https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection",
-      "published": "Thu, 31 Dec 2026 06:59:23 -0500"
+      "source": "Planet KDE",
+      "title": "My work in KDE for December 2026",
+      "link": "https://redstrate.com/blog/2026/12/my-work-in-kde-for-december-2026?utm_source=atom_feed",
+      "published": "2026-12-31T05:00:00+00:00"
     },
     {
       "source": "Phoronix",
-      "title": "ReactOS Now Has Better Support For Layered Windows, Aero Glass Effect Finally Working",
-      "link": "https://www.phoronix.com/news/ReactOS-Layered-Windows",
-      "published": "Thu, 31 Dec 2026 06:38:01 -0500"
+      "title": "Security Vulnerabilities, Vibe Coding & Arch Linux Malware Topping 2026 Open-Source News",
+      "link": "https://www.phoronix.com/news/Top-Linux-News-2026",
+      "published": "Thu, 31 Dec 2026 09:35:38 -0500"
     },
     {
       "source": "Phoronix",
-      "title": "NVIDIA VA-API Driver \"Ultra Direct Edition\" Brings Zero-Copy Decoding, No CUDA",
-      "link": "https://www.phoronix.com/news/NVIDIA-VA-API-Ultra-Direct",
-      "published": "Thu, 31 Dec 2026 06:30:19 -0500"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Linux 7.5 Introduces New Driver For RGB LEDs ON ASUS NVMe Enclosures",
-      "link": "https://www.phoronix.com/news/ASUS-Aura-RGB-LED-Linux-7.5",
-      "published": "Thu, 31 Dec 2026 06:15:50 -0500"
+      "title": "Experimental Project Gets Debian User-Space Running On Google's Fuchsia",
+      "link": "https://www.phoronix.com/news/Debian-On-Fuchsia",
+      "published": "Thu, 31 Dec 2026 09:27:51 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "Two notes on notation (1992)",
-      "link": "https://arxiv.org/abs/math/9205211",
-      "published": "Thu, 31 Dec 2026 06:10:32 -0600"
+      "title": "I send HTML email, and you probably should, too",
+      "link": "https://roblillack.net/write-html-email",
+      "published": "Thu, 31 Dec 2026 07:38:29 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "The Alpha AXP: The memory model and atomic memory operations (2017)",
-      "link": "https://devblogs.microsoft.com/oldnewthing/20170817-00/?p=96835/",
-      "published": "Thu, 31 Dec 2026 06:09:32 -0600"
+      "title": "Maybe We're All A Bit Liable?",
+      "link": "https://leejo.github.io/2026/12/31/liability/",
+      "published": "Thu, 31 Dec 2026 08:24:59 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Where to find me",
+      "link": "https://fasterthanli.me/articles/where-to-find-me-2027",
+      "published": "Thu, 31 Dec 2026 06:34:56 -0600"
     }
   ],
   "weather": {
     "kind": "overcast",
     "label": "overcast",
-    "temp_f": 52,
+    "temp_f": 50,
     "code": -1,
-    "wind_kmh": 11.1,
-    "wind_dir": 100,
-    "humidity": 62,
+    "wind_kmh": 9.3,
+    "wind_dir": 110,
+    "humidity": 66,
     "precip_mm": 0,
     "sun_rise_min": 452,
     "sun_set_min": 1050,
@@ -107,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7483,
-    "illum": 51,
+    "phase": 0.7511,
+    "illum": 50,
     "name": "last quarter",
     "rise_min": 68,
     "set_min": 749
