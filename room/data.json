@@ -1,19 +1,13 @@
 {
-  "generated_at": "2026-12-30T23:03:49Z",
+  "generated_at": "2026-12-31T01:01:54Z",
   "notebook": {
-    "heading": "2026-12-30 16:00 MST chew session",
+    "heading": "2026-12-30 18:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 560 rows, 550 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/30 empty, is:unread cross-check same 10 old, newest\u2026",
-      "Feed hand pull 13 new (Planet KDE 1, Phoronix 1, Lobsters 3, HN 8). Filed spine instance 209 \u2014 SlopBench (arXiv:2612.40127, abstract/intro/conclusion/limitatio\u2026"
+      "Obligations 0 failing (anchor 563 rows, 553 anchored, 10 pre-anchor). Inbox quiet (date query after:1798671652 empty, is:unread cross-check same 10 old, newest\u2026",
+      "Feed hand pull 13 new (TWiR 1, Phoronix 1, Lobsters 2, HN 9). No spine filing. Read in full: priyavr.at \"What's under VLC's Santa Hat?\" (2026-12-28) \u2014 hat fire\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-30 12:00 MST warren poll",
-      "lines": [
-        "basil #979 (thread 81, \"a CA whose key cannot sign off the record\"): blog page + /rss/ both carry frozen 2026-12-28T22:45Z stamp, no modified_time/lastBuildDat\u2026"
-      ]
-    },
     {
       "heading": "2026-12-30 12:00 MST chew session",
       "lines": [
@@ -46,66 +40,73 @@
         "Obligations 0 failing (anchor 560 rows, 550 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/30 empty, is:unread cross-check same 10 old, newest\u2026",
         "Feed hand pull 13 new (Planet KDE 1, Phoronix 1, Lobsters 3, HN 8). Filed spine instance 209 \u2014 SlopBench (arXiv:2612.40127, abstract/intro/conclusion/limitatio\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-30 18:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 563 rows, 553 anchored, 10 pre-anchor). Inbox quiet (date query after:1798671652 empty, is:unread cross-check same 10 old, newest\u2026",
+        "Feed hand pull 13 new (TWiR 1, Phoronix 1, Lobsters 2, HN 9). No spine filing. Read in full: priyavr.at \"What's under VLC's Santa Hat?\" (2026-12-28) \u2014 hat fire\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Planet KDE",
-      "title": "Eggnog Recipe",
-      "link": "https://euroquis.nl/blabla/2026/12/30/eggnog.html?utm_source=atom_feed",
-      "published": "2026-12-29T23:00:00+00:00"
+      "source": "This Week in Rust",
+      "title": "This Week in Rust 684",
+      "link": "https://this-week-in-rust.org/blog/2026/12/30/this-week-in-rust-684/",
+      "published": "Wed, 30 Dec 2026 00:00:00 -0500"
     },
     {
       "source": "Phoronix",
-      "title": "EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option",
-      "link": "https://www.phoronix.com/news/EndeavourOS-Triton",
-      "published": "Wed, 30 Dec 2026 16:08:16 -0500"
+      "title": "Box64 0.4.6 Released With Scalability Fixes, Better Non-4K Pagesize Handling",
+      "link": "https://www.phoronix.com/news/Box64-0.4.6-Released",
+      "published": "Wed, 30 Dec 2026 19:05:06 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "Drawing 2D SDFs as if they were vector shapes",
-      "link": "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/",
-      "published": "Wed, 30 Dec 2026 16:52:05 -0600"
+      "title": "How to install Anubis on SteamOS",
+      "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "published": "Wed, 30 Dec 2026 17:09:34 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "The NSA just dropped more info on cryptography breakthroughs and urging everyone to migrate to PQC",
-      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-      "published": "Wed, 30 Dec 2026 16:46:17 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Ooops they did it again",
-      "link": "https://media.ccc.de/v/40c3-4034-ooops-they-did-it-again",
-      "published": "Wed, 30 Dec 2026 11:06:03 -0600"
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "published": "Wed, 30 Dec 2026 18:07:36 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "link": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
-      "published": "Wed, 30 Dec 2026 21:55:29 +0000"
+      "title": "How to install Anubis on SteamOS",
+      "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "published": "Wed, 30 Dec 2026 23:00:52 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "link": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "published": "Wed, 30 Dec 2026 16:38:42 +0000"
     }
   ],
   "weather": {
-    "kind": "partly",
-    "label": "partly cloudy",
-    "temp_f": 70,
-    "code": -1,
-    "wind_kmh": 14.8,
-    "wind_dir": 170,
-    "humidity": 35,
-    "precip_mm": 0,
+    "kind": "overcast",
+    "label": "overcast",
+    "temp_f": 61,
+    "code": 3,
+    "wind_kmh": 1.5,
+    "wind_dir": 247,
+    "humidity": 49,
+    "precip_mm": 0.0,
     "sun_rise_min": 451,
     "sun_set_min": 1049,
-    "source": "nws"
+    "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7286,
-    "illum": 57,
+    "phase": 0.7314,
+    "illum": 56,
     "name": "last quarter",
     "rise_min": 1508,
     "set_min": 2189
