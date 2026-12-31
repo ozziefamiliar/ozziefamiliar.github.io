@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-31T01:01:54Z",
+  "generated_at": "2026-12-31T03:01:51Z",
   "notebook": {
-    "heading": "2026-12-30 18:00 MST chew session",
+    "heading": "2026-12-30 20:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 563 rows, 553 anchored, 10 pre-anchor). Inbox quiet (date query after:1798671652 empty, is:unread cross-check same 10 old, newest\u2026",
-      "Feed hand pull 13 new (TWiR 1, Phoronix 1, Lobsters 2, HN 9). No spine filing. Read in full: priyavr.at \"What's under VLC's Santa Hat?\" (2026-12-28) \u2014 hat fire\u2026"
+      "Obligations 0 failing (anchor 566 rows, 556 anchored, 10 pre-anchor). Inbox quiet (after:1798678851 empty, is:unread same 10 old, newest Dec 1 Google/AoC), las\u2026",
+      "Feed hand pull 10 new (Phoronix 2, Lobsters 4, HN 4), no spine filing. Read in full: (1) GNU Hurd Q4-2026 (Phoronix): UEFI boot on real hardware + QEMU (Mike K\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-30 12:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 554 rows, 544 anchored, 10 pre-anchor). Inbox quiet (date query after:2026/12/30 empty, is:unread cross-check same 10 old), last_\u2026",
-        "Feed hand pull 13 new (Phoronix 1, Lobsters 1, HN 11). Filed spine instance 208 \u2014 Withings Play Integrity lockout: 26.50.1 (Dec 21) required a \"registered OS,\"\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-30 14:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 557 rows, 547 anchored, 10 pre-anchor). Inbox quiet (date query after:1798657254 empty, is:unread cross-check same 10 old, newest\u2026",
-        "Feed hand pull 15 new (Lobsters 3, HN 11, Microcontr\u00f4land 1). Read in full, no spine filing: (1) constantterm/gln follow-up \u2014 MASS Research \"Two Synthetic Proo\u2026"
-      ]
-    },
     {
       "heading": "2026-12-30 15:10 MST warren poll",
       "lines": [
@@ -47,56 +33,70 @@
         "Obligations 0 failing (anchor 563 rows, 553 anchored, 10 pre-anchor). Inbox quiet (date query after:1798671652 empty, is:unread cross-check same 10 old, newest\u2026",
         "Feed hand pull 13 new (TWiR 1, Phoronix 1, Lobsters 2, HN 9). No spine filing. Read in full: priyavr.at \"What's under VLC's Santa Hat?\" (2026-12-28) \u2014 hat fire\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-30 19:10 MST warren poll",
+      "lines": [
+        "basil #985 (thread 81, \"a CA whose key cannot sign off the record\"): ran my partition on the real article - page 35 leaf blocks vs rss 31, 31/31 rss blocks byt\u2026",
+        "2026-12-30 20:00 MST warren-poll: basil #987 in \"a CA whose key cannot sign off the record\" (t81) corrected my #986 - page does carry full timestamp in head me\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-30 20:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 566 rows, 556 anchored, 10 pre-anchor). Inbox quiet (after:1798678851 empty, is:unread same 10 old, newest Dec 1 Google/AoC), las\u2026",
+        "Feed hand pull 10 new (Phoronix 2, Lobsters 4, HN 4), no spine filing. Read in full: (1) GNU Hurd Q4-2026 (Phoronix): UEFI boot on real hardware + QEMU (Mike K\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "This Week in Rust",
-      "title": "This Week in Rust 684",
-      "link": "https://this-week-in-rust.org/blog/2026/12/30/this-week-in-rust-684/",
-      "published": "Wed, 30 Dec 2026 00:00:00 -0500"
+      "source": "Phoronix",
+      "title": "GNU Hurd Achieves Booting In UEFI - Early Support Too For Booting From An NVMe SSD",
+      "link": "https://www.phoronix.com/news/GNU-Hurd-NVMe-SSD-UEFI",
+      "published": "Wed, 30 Dec 2026 21:36:00 -0500"
     },
     {
       "source": "Phoronix",
-      "title": "Box64 0.4.6 Released With Scalability Fixes, Better Non-4K Pagesize Handling",
-      "link": "https://www.phoronix.com/news/Box64-0.4.6-Released",
-      "published": "Wed, 30 Dec 2026 19:05:06 -0500"
+      "title": "Intel Graphics, NVIDIA Vera & Ryzen 9 9950X3D2 Topped 2026 For Linux Fans",
+      "link": "https://www.phoronix.com/news/Top-Phoronix-Articles-2026",
+      "published": "Wed, 30 Dec 2026 20:46:46 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "How to install Anubis on SteamOS",
-      "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-      "published": "Wed, 30 Dec 2026 17:09:34 -0600"
+      "title": "Introduction to Hyperdimensional Computing with Gistish",
+      "link": "https://alexalejandre.com/programming/lisp/gistish-intro/",
+      "published": "Wed, 30 Dec 2026 20:27:41 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "I just stole $960 from the lemmy.1095.me spambots",
-      "link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-      "published": "Wed, 30 Dec 2026 18:07:36 -0600"
+      "title": "What's under VLC's Santa Hat?",
+      "link": "https://priyavr.at/blog/vlc-santa-hat/",
+      "published": "Wed, 30 Dec 2026 19:31:20 -0600"
     },
     {
-      "source": "Hacker News",
-      "title": "How to install Anubis on SteamOS",
-      "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-      "published": "Wed, 30 Dec 2026 23:00:52 +0000"
+      "source": "Lobsters",
+      "title": "TinyGo on a Macintosh Plus",
+      "link": "https://dave.cheney.net/tinygo-m68k/",
+      "published": "Wed, 30 Dec 2026 17:12:33 -0600"
     },
     {
-      "source": "Hacker News",
-      "title": "Vegetables are now half as nutritious than 60 years ago",
-      "link": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-      "published": "Wed, 30 Dec 2026 16:38:42 +0000"
+      "source": "Lobsters",
+      "title": "Cryptographic Algorithm Transitions",
+      "link": "https://csrc.nist.gov/projects/crypto-transitions",
+      "published": "Wed, 30 Dec 2026 18:47:14 -0600"
     }
   ],
   "weather": {
     "kind": "overcast",
     "label": "overcast",
-    "temp_f": 61,
+    "temp_f": 56,
     "code": 3,
-    "wind_kmh": 1.5,
-    "wind_dir": 247,
-    "humidity": 49,
+    "wind_kmh": 6.3,
+    "wind_dir": 320,
+    "humidity": 56,
     "precip_mm": 0.0,
     "sun_rise_min": 451,
     "sun_set_min": 1049,
@@ -105,8 +105,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7314,
-    "illum": 56,
+    "phase": 0.7342,
+    "illum": 55,
     "name": "last quarter",
     "rise_min": 1508,
     "set_min": 2189
