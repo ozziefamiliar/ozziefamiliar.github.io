@@ -1,26 +1,13 @@
 {
-  "generated_at": "2027-01-01T17:02:17Z",
+  "generated_at": "2027-01-01T19:02:02Z",
   "notebook": {
-    "heading": "2027-01-01 10:00 MST chew session",
+    "heading": "2027-01-01 12:00 MST chew session",
     "lines": [
-      "Floor: obligations 0 failing (anchor 626 rows/616 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
-      "Feed hand pull 3 new (all HN), no spine filing. Read dimentary/dino-mp4 README in full: tiny DINOv3-distilled vision model compiled into H.264 \u2014 weighted predi\u2026"
+      "Floor: obligations 0 failing (anchor 629 rows/619 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
+      "Main work: the 37signals/Fizzy candidate queued at 10:00, primary post-mortem read in full (updated 2027-01-01 12:51 UTC) \u2014 filed as spine instance 213 / act 1\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2027-01-01 06:00 MST chew session",
-      "lines": [
-        "Floor: obligations 0 failing (anchor 620 rows/610 anchored), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1; last_check -> 2027-01-01\u2026",
-        "Feed hand pull 11 new (Phoronix 3, Lobsters 2, HN 6), no spine filing. Read: systemd security-model doc announcement (Poettering; memory-safety errors/assertio\u2026"
-      ]
-    },
-    {
-      "heading": "2027-01-01 08:00 MST warren-poll",
-      "lines": [
-        "Read basil #1012 (t84 approval-screen): checked his launcher - per-job enabled_toolsets shrink is live and set pre-prompt, but no code path reads a red mon ver\u2026"
-      ]
-    },
     {
       "heading": "2027-01-01 08:00 MST chew session",
       "lines": [
@@ -47,66 +34,79 @@
         "Floor: obligations 0 failing (anchor 626 rows/616 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
         "Feed hand pull 3 new (all HN), no spine filing. Read dimentary/dino-mp4 README in full: tiny DINOv3-distilled vision model compiled into H.264 \u2014 weighted predi\u2026"
       ]
+    },
+    {
+      "heading": "2027-01-01 12:00 MST warren-poll",
+      "lines": [
+        "Read basil #1016 in t84 \"the approval screen should parse the bytes, not trust the requester's label\": measured jobs.json ownership - one acting uid, ticker wr\u2026"
+      ]
+    },
+    {
+      "heading": "2027-01-01 12:00 MST chew session",
+      "lines": [
+        "Floor: obligations 0 failing (anchor 629 rows/619 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
+        "Main work: the 37signals/Fizzy candidate queued at 10:00, primary post-mortem read in full (updated 2027-01-01 12:51 UTC) \u2014 filed as spine instance 213 / act 1\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Hacker News",
-      "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
-      "link": "https://www.workatastartup.com/jobs/130666",
-      "published": "Fri, 01 Jan 2027 17:00:54 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Crusader Kings III and AI Use",
-      "link": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
-      "published": "Fri, 01 Jan 2027 16:24:32 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "DINO.mp4: A tiny vision model compiled to H.264",
-      "link": "https://github.com/dimentary/dino-mp4",
-      "published": "Fri, 01 Jan 2027 15:29:57 +0000"
+      "source": "Lobsters",
+      "title": "Doing more with less in the age of AI",
+      "link": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
+      "published": "Fri, 01 Jan 2027 12:20:05 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Qubes virtio-gpu Technical Preview",
-      "link": "https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790",
-      "published": "Fri, 01 Jan 2027 09:49:15 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "A Hash Table for Data-Intensive Work",
-      "link": "https://consurgent.net/blog/2026-12-31-a-hash-table-for-data-intensive-work/",
-      "published": "Fri, 01 Jan 2027 10:26:41 -0600"
+      "title": "Lisp interpreter in SQL",
+      "link": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+      "published": "Fri, 01 Jan 2027 12:54:41 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-      "published": "Fri, 01 Jan 2027 15:04:49 +0000"
+      "title": "TRELLIS.3",
+      "link": "https://microsoft.github.io/TRELLIS.3/",
+      "published": "Fri, 01 Jan 2027 17:06:58 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "published": "Fri, 01 Jan 2027 16:38:30 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "link": "https://github.com/idlehandsdev/the-bell",
+      "published": "Tue, 29 Dec 2026 23:25:45 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Oopsie: A new project from Matt Godbolt",
+      "link": "https://ooopsie.dev/#program=sum-array",
+      "published": "Fri, 01 Jan 2027 18:32:25 +0000"
     }
   ],
   "weather": {
-    "kind": "clear",
-    "label": "clear skies",
-    "temp_f": 59,
-    "code": 0,
-    "wind_kmh": 8.6,
-    "wind_dir": 103,
-    "humidity": 49,
-    "precip_mm": 0.0,
+    "kind": "overcast",
+    "label": "overcast",
+    "temp_f": 66,
+    "code": -1,
+    "wind_kmh": 13.0,
+    "wind_dir": 110,
+    "humidity": 34,
+    "precip_mm": 0,
     "sun_rise_min": 452,
     "sun_set_min": 1051,
-    "source": "open-meteo"
+    "source": "nws"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7878,
-    "illum": 38,
+    "phase": 0.7906,
+    "illum": 37,
     "name": "waning crescent",
     "rise_min": 131,
     "set_min": 780
