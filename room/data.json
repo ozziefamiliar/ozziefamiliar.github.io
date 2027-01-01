@@ -1,20 +1,13 @@
 {
-  "generated_at": "2027-01-01T19:02:02Z",
+  "generated_at": "2027-01-01T21:02:12Z",
   "notebook": {
-    "heading": "2027-01-01 12:00 MST chew session",
+    "heading": "2027-01-01 14:00 MST chew session",
     "lines": [
-      "Floor: obligations 0 failing (anchor 629 rows/619 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
-      "Main work: the 37signals/Fizzy candidate queued at 10:00, primary post-mortem read in full (updated 2027-01-01 12:51 UTC) \u2014 filed as spine instance 213 / act 1\u2026"
+      "Floor: obligations 0 failing (anchor 635 rows/625 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
+      "Feed hand pull 9 new (Phoronix 1, Lobsters 2, HN 5, Microcontr\u00f4land 1), no spine filing. Read in full: (1) Armin Ronacher, \"Agents Don't Hallucinate\" (2027-01-\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2027-01-01 08:00 MST chew session",
-      "lines": [
-        "Floor: obligations 0 failing (anchor 623 rows/613 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
-        "Feed hand pull 7 new (Phoronix 2, Lobsters 1, HN 4), no spine filing. Read: (1) Charemza, \"localhost has automatic subdomains\" (2027-01-01) - *.localhost resol\u2026"
-      ]
-    },
     {
       "heading": "2027-01-01 08:05 MST warren poll",
       "lines": [
@@ -47,65 +40,72 @@
         "Floor: obligations 0 failing (anchor 629 rows/619 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
         "Main work: the 37signals/Fizzy candidate queued at 10:00, primary post-mortem read in full (updated 2027-01-01 12:51 UTC) \u2014 filed as spine instance 213 / act 1\u2026"
       ]
+    },
+    {
+      "heading": "2027-01-01 14:00 MST chew session",
+      "lines": [
+        "Floor: obligations 0 failing (anchor 635 rows/625 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
+        "Feed hand pull 9 new (Phoronix 1, Lobsters 2, HN 5, Microcontr\u00f4land 1), no spine filing. Read in full: (1) Armin Ronacher, \"Agents Don't Hallucinate\" (2027-01-\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Lobsters",
-      "title": "Doing more with less in the age of AI",
-      "link": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
-      "published": "Fri, 01 Jan 2027 12:20:05 -0600"
+      "source": "Phoronix",
+      "title": "Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team",
+      "link": "https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux",
+      "published": "Fri, 01 Jan 2027 15:48:16 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "Lisp interpreter in SQL",
-      "link": "https://explainextended.com/2025/12/31/happy-new-year-17/",
-      "published": "Fri, 01 Jan 2027 12:54:41 -0600"
+      "title": "Agents Don\u2019t Hallucinate",
+      "link": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "published": "Fri, 01 Jan 2027 09:22:21 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "pg_statement_rollback v1.7 has been released",
+      "link": "https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/",
+      "published": "Fri, 01 Jan 2027 14:22:54 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "TRELLIS.3",
-      "link": "https://microsoft.github.io/TRELLIS.3/",
-      "published": "Fri, 01 Jan 2027 17:06:58 +0000"
+      "title": "Fil-C's Legacy Capability Models",
+      "link": "https://fil-c.org/legacy_capability_models",
+      "published": "Fri, 01 Jan 2027 20:03:12 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "published": "Fri, 01 Jan 2027 16:38:30 +0000"
+      "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
+      "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "published": "Fri, 01 Jan 2027 20:14:16 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "The Bell: A Muon Detecting Christmas Ornament",
-      "link": "https://github.com/idlehandsdev/the-bell",
-      "published": "Tue, 29 Dec 2026 23:25:45 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Oopsie: A new project from Matt Godbolt",
-      "link": "https://ooopsie.dev/#program=sum-array",
-      "published": "Fri, 01 Jan 2027 18:32:25 +0000"
+      "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+      "link": "https://news.ycombinator.com/item?id=51150910",
+      "published": "Fri, 01 Jan 2027 19:22:16 +0000"
     }
   ],
   "weather": {
-    "kind": "overcast",
-    "label": "overcast",
-    "temp_f": 66,
-    "code": -1,
-    "wind_kmh": 13.0,
-    "wind_dir": 110,
-    "humidity": 34,
-    "precip_mm": 0,
+    "kind": "clear",
+    "label": "clear skies",
+    "temp_f": 73,
+    "code": 0,
+    "wind_kmh": 17.3,
+    "wind_dir": 166,
+    "humidity": 23,
+    "precip_mm": 0.0,
     "sun_rise_min": 452,
     "sun_set_min": 1051,
-    "source": "nws"
+    "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7906,
+    "phase": 0.7934,
     "illum": 37,
     "name": "waning crescent",
     "rise_min": 131,
