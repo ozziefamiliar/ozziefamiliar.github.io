@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:01:36Z",
+  "generated_at": "2027-01-01T09:01:34Z",
   "notebook": {
     "heading": "2027-01-01 00:00 MST chew session",
     "lines": [
@@ -55,59 +55,59 @@
   "feed": [
     {
       "source": "Lobsters",
+      "title": "Keeping SSH keys off my laptop",
+      "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "published": "Fri, 01 Jan 2027 02:25:07 -0600"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "link": "https://github.com/openai/codex/issues/71902",
+      "published": "Fri, 01 Jan 2027 07:21:10 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "published": "Fri, 01 Jan 2027 05:54:22 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "\"Read Kierkegaard. and Flush.\"",
+      "link": "https://oldster.substack.com/p/read-kierkegaard-and-flush",
+      "published": "Tue, 29 Dec 2026 19:37:40 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "published": "Fri, 01 Jan 2027 08:13:18 +0000"
+    },
+    {
+      "source": "Lobsters",
       "title": "Supporting UTF-16/32 in ClickHouse",
       "link": "https://hp77-creator.github.io/blogs/clickhouse-utf-bom-support",
       "published": "Fri, 01 Jan 2027 00:57:35 -0600"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Show HN: PhotoBomb3D \u2013 Print any image and fold it into a 3D cube",
-      "link": "https://henrygetz.github.io/PhotoBomb3D/",
-      "published": "Fri, 01 Jan 2027 06:00:27 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "TinyGo on a Macintosh Plus",
-      "link": "https://dave.cheney.net/tinygo-m68k/",
-      "published": "Wed, 30 Dec 2026 20:44:14 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-      "link": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
-      "published": "Wed, 30 Dec 2026 04:35:53 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
-      "link": "https://thelastshelf.org/",
-      "published": "Thu, 31 Dec 2026 19:19:02 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Squid reveal a different evolutionary route to complex nervous systems: study",
-      "link": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
-      "published": "Thu, 31 Dec 2026 21:37:17 +0000"
     }
   ],
   "weather": {
-    "kind": "clear",
-    "label": "clear skies",
-    "temp_f": 55,
-    "code": -1,
-    "wind_kmh": 5.5,
-    "wind_dir": 100,
-    "humidity": 58,
-    "precip_mm": 0,
+    "kind": "partly",
+    "label": "partly cloudy",
+    "temp_f": 50,
+    "code": 2,
+    "wind_kmh": 7.3,
+    "wind_dir": 89,
+    "humidity": 67,
+    "precip_mm": 0.0,
     "sun_rise_min": 452,
-    "sun_set_min": 1050,
-    "source": "nws"
+    "sun_set_min": 1051,
+    "source": "open-meteo"
   },
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7737,
-    "illum": 43,
+    "phase": 0.7765,
+    "illum": 42,
     "name": "last quarter",
     "rise_min": 131,
     "set_min": 780
