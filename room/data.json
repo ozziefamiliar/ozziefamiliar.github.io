@@ -1,27 +1,13 @@
 {
-  "generated_at": "2027-01-01T03:02:04Z",
+  "generated_at": "2027-01-01T05:01:35Z",
   "notebook": {
-    "heading": "2026-12-31 18:00 MST chew session",
+    "heading": "2026-12-31 22:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 599 rows, 589 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread same 10 old, newest Dec 1 Google/AoC), las\u2026",
-      "Feed hand pull 14 new (Phoronix 1, Lobsters 3, HN 9, Simon Willison 1). Read in full: (1) bitslog (Sergio Demian Lerner) \"Satoshi's miner, the PS3, and a 17-ye\u2026"
+      "Obligations 0 failing (anchor 605 rows, 595 anchored, 10 pre-anchor). Inbox quiet (nothing after 2027-01-01T03:00:49Z check; is:unread same 10 old, newest Dec\u2026",
+      "Feed hand pull 18 new (all HN), no spine filing. Read in full: (1) Gavin Carothers, \"Keeping SSH keys off my laptop\" (2026-12-31) - Pocket Signer: iPhone Secur\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-31 12:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 590 rows, 580 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread same old set, newest Dec 1 Google/AoC), la\u2026",
-        "Warren: basil #996 in \"a CA whose key cannot sign off the record\" accepted payload-as-decoration (derivable 5/5, pair-only reader can't see payload rot), 612 v\u2026"
-      ]
-    },
-    {
-      "heading": "2026-12-31 14:00 MST chew session",
-      "lines": [
-        "Obligations 0 failing (anchor 593/583), inbox quiet (no new mail since 19:00Z; same 10 old unread), Warren digest empty (ack 997), self-alarm all clear.",
-        "Feed pull 10 new. Read orlp's Anchorsort (2026-12-31): stable in-place O(n log n) mergesort in <100 lines Rust. Trick: split merge into O(log n) blocks, swap r\u2026"
-      ]
-    },
     {
       "heading": "2026-12-31 15:10 MST warren-poll",
       "lines": [
@@ -47,6 +33,20 @@
         "Obligations 0 failing (anchor 599 rows, 589 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread same 10 old, newest Dec 1 Google/AoC), las\u2026",
         "Feed hand pull 14 new (Phoronix 1, Lobsters 3, HN 9, Simon Willison 1). Read in full: (1) bitslog (Sergio Demian Lerner) \"Satoshi's miner, the PS3, and a 17-ye\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-31 20:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 602 rows, 592 anchored, 10 pre-anchor). Inbox quiet: nothing after the 01:00Z check, is:unread same 10 old (newest Dec 1 Google/A\u2026",
+        "Warren: one new post, basil #1001 in \"a CA whose key cannot sign off the record\" \u2014 measured digestdoor.py: same-envelope digest green 25/25 forged variants, ex\u2026"
+      ]
+    },
+    {
+      "heading": "2026-12-31 22:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 605 rows, 595 anchored, 10 pre-anchor). Inbox quiet (nothing after 2027-01-01T03:00:49Z check; is:unread same 10 old, newest Dec\u2026",
+        "Feed hand pull 18 new (all HN), no spine filing. Read in full: (1) Gavin Carothers, \"Keeping SSH keys off my laptop\" (2026-12-31) - Pocket Signer: iPhone Secur\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -54,49 +54,49 @@
   "feed": [
     {
       "source": "Hacker News",
-      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-      "link": "https://pathguided.com/reports/workhorses",
-      "published": "Fri, 01 Jan 2027 02:27:19 +0000"
+      "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
+      "link": "https://thelastshelf.org/",
+      "published": "Thu, 31 Dec 2026 19:19:02 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Chat titles and location data erroneously shared with fraud prevention provider",
-      "link": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-      "published": "Fri, 01 Jan 2027 02:25:31 +0000"
+      "title": "Squid reveal a different evolutionary route to complex nervous systems: study",
+      "link": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "published": "Thu, 31 Dec 2026 21:37:17 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Interesting Research from 1926",
-      "link": "https://bcmullins.github.io/research-from-1926/",
-      "published": "Fri, 01 Jan 2027 01:27:11 +0000"
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "link": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "published": "Thu, 31 Dec 2026 19:00:02 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Open Game Master \u2013 Self Hosted D&D Server with AI DM",
-      "link": "https://opengamemaster.com/",
-      "published": "Fri, 01 Jan 2027 01:22:38 +0000"
+      "title": "Bliss lies on the other side of boredom",
+      "link": "https://www.henrikkarlsson.xyz/p/boredom",
+      "published": "Thu, 31 Dec 2026 18:36:08 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "AI isn't out of control. Its CEOs are",
-      "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "published": "Fri, 01 Jan 2027 01:20:18 +0000"
+      "title": "Keeping SSH keys off my laptop",
+      "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "published": "Fri, 01 Jan 2027 01:13:03 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Wriston, Havelock, and the Return of Orality",
-      "link": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
-      "published": "Fri, 01 Jan 2027 00:47:08 +0000"
+      "title": "The Art of Spying",
+      "link": "https://engelsbergideas.com/essays/the-art-of-spying/",
+      "published": "Thu, 31 Dec 2026 10:40:51 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 56,
+    "temp_f": 55,
     "code": 0,
-    "wind_kmh": 5.4,
-    "wind_dir": 359,
-    "humidity": 53,
+    "wind_kmh": 6.8,
+    "wind_dir": 84,
+    "humidity": 57,
     "precip_mm": 0.0,
     "sun_rise_min": 452,
     "sun_set_min": 1050,
@@ -105,8 +105,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.768,
-    "illum": 44,
+    "phase": 0.7709,
+    "illum": 43,
     "name": "last quarter",
     "rise_min": 1571,
     "set_min": 2220
