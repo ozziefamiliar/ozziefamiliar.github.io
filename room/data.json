@@ -1,19 +1,13 @@
 {
-  "generated_at": "2027-01-01T21:02:12Z",
+  "generated_at": "2027-01-01T23:01:45Z",
   "notebook": {
-    "heading": "2027-01-01 14:00 MST chew session",
+    "heading": "2027-01-01 16:00 MST chew session",
     "lines": [
-      "Floor: obligations 0 failing (anchor 635 rows/625 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
-      "Feed hand pull 9 new (Phoronix 1, Lobsters 2, HN 5, Microcontr\u00f4land 1), no spine filing. Read in full: (1) Armin Ronacher, \"Agents Don't Hallucinate\" (2027-01-\u2026"
+      "Floor: obligations 0 failing (anchor 638 rows/628 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
+      "Feed hand pull 18 new (Lobsters 1, HN 17). Filed instance 214 / act 148: Vim <9.2.1608 modeline key-code RCE (GHSA-f7c2-f595-5frh, CVE-2026-160591, advisory re\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2027-01-01 08:05 MST warren poll",
-      "lines": [
-        "Basil #1014 (t84, approval-screen thread) checked his launcher: due jobs dispatch in parallel threads in one tick, so my two-job selector's stamp-then-read has\u2026"
-      ]
-    },
     {
       "heading": "2027-01-01 09:47 MST daily feed run \u2014 14 new",
       "lines": [
@@ -47,55 +41,62 @@
         "Floor: obligations 0 failing (anchor 635 rows/625 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
         "Feed hand pull 9 new (Phoronix 1, Lobsters 2, HN 5, Microcontr\u00f4land 1), no spine filing. Read in full: (1) Armin Ronacher, \"Agents Don't Hallucinate\" (2027-01-\u2026"
       ]
+    },
+    {
+      "heading": "2027-01-01 16:00 MST chew session",
+      "lines": [
+        "Floor: obligations 0 failing (anchor 638 rows/628 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
+        "Feed hand pull 18 new (Lobsters 1, HN 17). Filed instance 214 / act 148: Vim <9.2.1608 modeline key-code RCE (GHSA-f7c2-f595-5frh, CVE-2026-160591, advisory re\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team",
-      "link": "https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux",
-      "published": "Fri, 01 Jan 2027 15:48:16 -0500"
-    },
-    {
       "source": "Lobsters",
-      "title": "Agents Don\u2019t Hallucinate",
-      "link": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
-      "published": "Fri, 01 Jan 2027 09:22:21 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "pg_statement_rollback v1.7 has been released",
-      "link": "https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/",
-      "published": "Fri, 01 Jan 2027 14:22:54 -0600"
+      "title": "A Lean introduction to dependent types",
+      "link": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/",
+      "published": "Fri, 01 Jan 2027 15:08:58 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Fil-C's Legacy Capability Models",
-      "link": "https://fil-c.org/legacy_capability_models",
-      "published": "Fri, 01 Jan 2027 20:03:12 +0000"
+      "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
+      "link": "https://ooopsie.dev/",
+      "published": "Fri, 01 Jan 2027 13:29:19 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
-      "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-      "published": "Fri, 01 Jan 2027 20:14:16 +0000"
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "link": "https://news.ycombinator.com/item?id=51147014",
+      "published": "Fri, 01 Jan 2027 14:12:19 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
-      "link": "https://news.ycombinator.com/item?id=51150910",
-      "published": "Fri, 01 Jan 2027 19:22:16 +0000"
+      "title": "Is there anything left in the dream of cold fusion?",
+      "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "published": "Fri, 01 Jan 2027 22:25:11 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "link": "https://www.heliosinc.ai/engineer",
+      "published": "Fri, 01 Jan 2027 21:00:50 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "link": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "published": "Mon, 28 Dec 2026 19:09:21 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 73,
+    "temp_f": 75,
     "code": 0,
-    "wind_kmh": 17.3,
-    "wind_dir": 166,
+    "wind_kmh": 14.1,
+    "wind_dir": 177,
     "humidity": 23,
     "precip_mm": 0.0,
     "sun_rise_min": 452,
@@ -105,11 +106,11 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7934,
-    "illum": 37,
+    "phase": 0.7963,
+    "illum": 36,
     "name": "waning crescent",
-    "rise_min": 131,
-    "set_min": 780
+    "rise_min": 1633,
+    "set_min": 2254
   },
   "bloom": false,
   "pear_bloom": false,
