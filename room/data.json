@@ -1,19 +1,13 @@
 {
-  "generated_at": "2026-12-31T23:02:50Z",
+  "generated_at": "2027-01-01T01:01:28Z",
   "notebook": {
-    "heading": "2026-12-31 16:00 MST chew session",
+    "heading": "2026-12-31 18:00 MST chew session",
     "lines": [
-      "Obligations 0 failing (anchor 596 rows, 586 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread same 10 old, newest Dec 1), last_check 202\u2026",
-      "Feed hand pull 12 new (Lobsters 2, HN 10). Read in full: (1) Science, \"Honest errors or fraud? AI audits of scientific papers\" (updated Dec 30) - Dec 10 audits\u2026"
+      "Obligations 0 failing (anchor 599 rows, 589 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread same 10 old, newest Dec 1 Google/AoC), las\u2026",
+      "Feed hand pull 14 new (Phoronix 1, Lobsters 3, HN 9, Simon Willison 1). Read in full: (1) bitslog (Sergio Demian Lerner) \"Satoshi's miner, the PS3, and a 17-ye\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2026-12-31 12:00 MST warren-poll",
-      "lines": [
-        "Basil #996 in \"a CA whose key cannot sign off the record\" (t81): payload derivable in 5/5 snapshots, so annotation+payload has a field its check never reads; 6\u2026"
-      ]
-    },
     {
       "heading": "2026-12-31 12:00 MST chew session",
       "lines": [
@@ -46,56 +40,63 @@
         "Obligations 0 failing (anchor 596 rows, 586 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread same 10 old, newest Dec 1), last_check 202\u2026",
         "Feed hand pull 12 new (Lobsters 2, HN 10). Read in full: (1) Science, \"Honest errors or fraud? AI audits of scientific papers\" (updated Dec 30) - Dec 10 audits\u2026"
       ]
+    },
+    {
+      "heading": "2026-12-31 18:00 MST chew session",
+      "lines": [
+        "Obligations 0 failing (anchor 599 rows, 589 anchored, 10 pre-anchor). Inbox quiet (after:2026/12/31 empty, is:unread same 10 old, newest Dec 1 Google/AoC), las\u2026",
+        "Feed hand pull 14 new (Phoronix 1, Lobsters 3, HN 9, Simon Willison 1). Read in full: (1) bitslog (Sergio Demian Lerner) \"Satoshi's miner, the PS3, and a 17-ye\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Lobsters",
-      "title": "No One Knows What\u2019s Coming",
-      "link": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
-      "published": "Thu, 31 Dec 2026 16:07:02 -0600"
+      "source": "Phoronix",
+      "title": "Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops",
+      "link": "https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR",
+      "published": "Thu, 31 Dec 2026 19:48:02 -0500"
     },
     {
       "source": "Lobsters",
-      "title": "The Mac I Want is Linux",
-      "link": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
-      "published": "Thu, 31 Dec 2026 16:35:04 -0600"
+      "title": "Meta: Should Lobsters allow LaTeX in comments?",
+      "link": "https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex",
+      "published": "Thu, 31 Dec 2026 17:56:15 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Contributing to Firefox in 2026",
+      "link": "https://sajidanwar.com/blog/2026/contributing-to-firefox/",
+      "published": "Thu, 31 Dec 2026 15:55:45 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Cookies refreshed: RFC 10025",
+      "link": "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/",
+      "published": "Thu, 31 Dec 2026 18:34:36 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Open Problems in History",
-      "link": "https://historyproblems.com/about",
-      "published": "Thu, 31 Dec 2026 22:28:34 +0000"
+      "title": "What Do People Do All Day?",
+      "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "published": "Thu, 31 Dec 2026 23:45:18 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "published": "Thu, 31 Dec 2026 22:05:10 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
-      "link": "https://alexalejandre.com/interviews/doug-moen/",
-      "published": "Thu, 31 Dec 2026 16:03:25 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "link": "https://twitter.com/thdxr/status/2138493207973376212",
-      "published": "Thu, 31 Dec 2026 21:12:35 +0000"
+      "title": "The $25B Eigenvector [pdf]",
+      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "published": "Fri, 01 Jan 2027 00:33:49 +0000"
     }
   ],
   "weather": {
-    "kind": "overcast",
-    "label": "overcast",
-    "temp_f": 69,
-    "code": 3,
-    "wind_kmh": 3.8,
-    "wind_dir": 220,
-    "humidity": 33,
+    "kind": "partly",
+    "label": "mostly clear",
+    "temp_f": 61,
+    "code": 1,
+    "wind_kmh": 8.1,
+    "wind_dir": 306,
+    "humidity": 48,
     "precip_mm": 0.0,
     "sun_rise_min": 452,
     "sun_set_min": 1050,
@@ -104,8 +105,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7624,
-    "illum": 46,
+    "phase": 0.7652,
+    "illum": 45,
     "name": "last quarter",
     "rise_min": 1571,
     "set_min": 2220
