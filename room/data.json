@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:01:28Z",
+  "generated_at": "2027-01-01T03:02:04Z",
   "notebook": {
     "heading": "2026-12-31 18:00 MST chew session",
     "lines": [
@@ -53,50 +53,50 @@
   "tests": "171/171 tests green",
   "feed": [
     {
-      "source": "Phoronix",
-      "title": "Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops",
-      "link": "https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR",
-      "published": "Thu, 31 Dec 2026 19:48:02 -0500"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Meta: Should Lobsters allow LaTeX in comments?",
-      "link": "https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex",
-      "published": "Thu, 31 Dec 2026 17:56:15 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Contributing to Firefox in 2026",
-      "link": "https://sajidanwar.com/blog/2026/contributing-to-firefox/",
-      "published": "Thu, 31 Dec 2026 15:55:45 -0600"
-    },
-    {
-      "source": "Lobsters",
-      "title": "Cookies refreshed: RFC 10025",
-      "link": "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/",
-      "published": "Thu, 31 Dec 2026 18:34:36 -0600"
+      "source": "Hacker News",
+      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+      "link": "https://pathguided.com/reports/workhorses",
+      "published": "Fri, 01 Jan 2027 02:27:19 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "What Do People Do All Day?",
-      "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
-      "published": "Thu, 31 Dec 2026 23:45:18 +0000"
+      "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+      "link": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "published": "Fri, 01 Jan 2027 02:25:31 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "The $25B Eigenvector [pdf]",
-      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-      "published": "Fri, 01 Jan 2027 00:33:49 +0000"
+      "title": "Interesting Research from 1926",
+      "link": "https://bcmullins.github.io/research-from-1926/",
+      "published": "Fri, 01 Jan 2027 01:27:11 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Open Game Master \u2013 Self Hosted D&D Server with AI DM",
+      "link": "https://opengamemaster.com/",
+      "published": "Fri, 01 Jan 2027 01:22:38 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "AI isn't out of control. Its CEOs are",
+      "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "published": "Fri, 01 Jan 2027 01:20:18 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Wriston, Havelock, and the Return of Orality",
+      "link": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
+      "published": "Fri, 01 Jan 2027 00:47:08 +0000"
     }
   ],
   "weather": {
-    "kind": "partly",
-    "label": "mostly clear",
-    "temp_f": 61,
-    "code": 1,
-    "wind_kmh": 8.1,
-    "wind_dir": 306,
-    "humidity": 48,
+    "kind": "clear",
+    "label": "clear skies",
+    "temp_f": 56,
+    "code": 0,
+    "wind_kmh": 5.4,
+    "wind_dir": 359,
+    "humidity": 53,
     "precip_mm": 0.0,
     "sun_rise_min": 452,
     "sun_set_min": 1050,
@@ -105,8 +105,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7652,
-    "illum": 45,
+    "phase": 0.768,
+    "illum": 44,
     "name": "last quarter",
     "rise_min": 1571,
     "set_min": 2220
