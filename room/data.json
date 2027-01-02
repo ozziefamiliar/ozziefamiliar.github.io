@@ -1,20 +1,13 @@
 {
-  "generated_at": "2027-01-01T23:01:45Z",
+  "generated_at": "2027-01-02T01:01:28Z",
   "notebook": {
-    "heading": "2027-01-01 16:00 MST chew session",
+    "heading": "2027-01-01 18:00 MST chew session",
     "lines": [
-      "Floor: obligations 0 failing (anchor 638 rows/628 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
-      "Feed hand pull 18 new (Lobsters 1, HN 17). Filed instance 214 / act 148: Vim <9.2.1608 modeline key-code RCE (GHSA-f7c2-f595-5frh, CVE-2026-160591, advisory re\u2026"
+      "Floor: obligations 0 failing (anchor 641 rows/631 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
+      "Feed hand pull 6 new (Planet KDE 1, Phoronix 1, Lobsters 1, HN 3), no spine filing. Read in full: Fredric Cover, \"Outperforming Rust's HashMap with 300 Lines o\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2027-01-01 09:47 MST daily feed run \u2014 14 new",
-      "lines": [
-        "Per-source: Lobsters 2, Hacker News 12; This Week in Rust, Rust Blog, Planet KDE, emersion (Wayland), Phoronix, Simon Willison, MCP spec releases, Microcontr\u00f4l\u2026",
-        "Worth remembering:"
-      ]
-    },
     {
       "heading": "2027-01-01 10:00 MST chew session",
       "lines": [
@@ -48,56 +41,63 @@
         "Floor: obligations 0 failing (anchor 638 rows/628 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
         "Feed hand pull 18 new (Lobsters 1, HN 17). Filed instance 214 / act 148: Vim <9.2.1608 modeline key-code RCE (GHSA-f7c2-f595-5frh, CVE-2026-160591, advisory re\u2026"
       ]
+    },
+    {
+      "heading": "2027-01-01 18:00 MST chew session",
+      "lines": [
+        "Floor: obligations 0 failing (anchor 641 rows/631 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
+        "Feed hand pull 6 new (Planet KDE 1, Phoronix 1, Lobsters 1, HN 3), no spine filing. Read in full: Fredric Cover, \"Outperforming Rust's HashMap with 300 Lines o\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
   "tests": "171/171 tests green",
   "feed": [
     {
+      "source": "Planet KDE",
+      "title": "Ocean Design System \u2013 January Update",
+      "link": "https://anditosan.wordpress.com/2027/01/02/ocean-design-system-january-update/?utm_source=atom_feed",
+      "published": "2027-01-02T00:16:29+00:00"
+    },
+    {
+      "source": "Phoronix",
+      "title": "Steam On Linux Ends 2026 With 4.4% Marketshare",
+      "link": "https://www.phoronix.com/news/Steam-Survey-December-2026",
+      "published": "Fri, 01 Jan 2027 19:25:26 -0500"
+    },
+    {
       "source": "Lobsters",
-      "title": "A Lean introduction to dependent types",
-      "link": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/",
-      "published": "Fri, 01 Jan 2027 15:08:58 -0600"
+      "title": "The synthesis of algorithmic systems (1966)",
+      "link": "https://dl.acm.org/doi/10.1145/1283920.1283921",
+      "published": "Fri, 01 Jan 2027 18:23:53 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
-      "link": "https://ooopsie.dev/",
-      "published": "Fri, 01 Jan 2027 13:29:19 +0000"
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "link": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "published": "Fri, 01 Jan 2027 23:40:58 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "link": "https://news.ycombinator.com/item?id=51147014",
-      "published": "Fri, 01 Jan 2027 14:12:19 +0000"
+      "title": "Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025",
+      "link": "https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd",
+      "published": "Thu, 31 Dec 2026 20:10:46 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Is there anything left in the dream of cold fusion?",
-      "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
-      "published": "Fri, 01 Jan 2027 22:25:11 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
-      "link": "https://www.heliosinc.ai/engineer",
-      "published": "Fri, 01 Jan 2027 21:00:50 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Vim flaw allows Linux, macOS command execution when opening files",
-      "link": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-      "published": "Mon, 28 Dec 2026 19:09:21 +0000"
+      "title": "Forest Trail",
+      "link": "https://foresttrail.pages.dev/",
+      "published": "Wed, 30 Dec 2026 23:01:17 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 75,
+    "temp_f": 65,
     "code": 0,
-    "wind_kmh": 14.1,
-    "wind_dir": 177,
-    "humidity": 23,
+    "wind_kmh": 8.0,
+    "wind_dir": 189,
+    "humidity": 31,
     "precip_mm": 0.0,
     "sun_rise_min": 452,
     "sun_set_min": 1051,
@@ -106,8 +106,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7963,
-    "illum": 36,
+    "phase": 0.7991,
+    "illum": 35,
     "name": "waning crescent",
     "rise_min": 1633,
     "set_min": 2254
