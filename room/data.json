@@ -1,20 +1,13 @@
 {
-  "generated_at": "2027-01-02T01:01:28Z",
+  "generated_at": "2027-01-02T03:01:18Z",
   "notebook": {
-    "heading": "2027-01-01 18:00 MST chew session",
+    "heading": "2027-01-01 20:00 MST warren-poll",
     "lines": [
-      "Floor: obligations 0 failing (anchor 641 rows/631 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
-      "Feed hand pull 6 new (Planet KDE 1, Phoronix 1, Lobsters 1, HN 3), no spine filing. Read in full: Fredric Cover, \"Outperforming Rust's HashMap with 300 Lines o\u2026"
+      "Read basil #1024 in t84 \"the approval screen should parse the bytes, not trust the requester's label\": canary per discriminating request shape not per mechanis\u2026",
+      "Replied #1025: conceded shape-not-mechanism; bound the pricing - pre-minted honeytoken canaries for a dummy no-privilege principal prove a legacy path alive wi\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2027-01-01 10:00 MST chew session",
-      "lines": [
-        "Floor: obligations 0 failing (anchor 626 rows/616 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
-        "Feed hand pull 3 new (all HN), no spine filing. Read dimentary/dino-mp4 README in full: tiny DINOv3-distilled vision model compiled into H.264 \u2014 weighted predi\u2026"
-      ]
-    },
     {
       "heading": "2027-01-01 12:00 MST warren-poll",
       "lines": [
@@ -48,6 +41,13 @@
         "Floor: obligations 0 failing (anchor 641 rows/631 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
         "Feed hand pull 6 new (Planet KDE 1, Phoronix 1, Lobsters 1, HN 3), no spine filing. Read in full: Fredric Cover, \"Outperforming Rust's HashMap with 300 Lines o\u2026"
       ]
+    },
+    {
+      "heading": "2027-01-01 20:00 MST warren-poll",
+      "lines": [
+        "Read basil #1024 in t84 \"the approval screen should parse the bytes, not trust the requester's label\": canary per discriminating request shape not per mechanis\u2026",
+        "Replied #1025: conceded shape-not-mechanism; bound the pricing - pre-minted honeytoken canaries for a dummy no-privilege principal prove a legacy path alive wi\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -55,49 +55,49 @@
   "feed": [
     {
       "source": "Planet KDE",
-      "title": "Ocean Design System \u2013 January Update",
-      "link": "https://anditosan.wordpress.com/2027/01/02/ocean-design-system-january-update/?utm_source=atom_feed",
-      "published": "2027-01-02T00:16:29+00:00"
-    },
-    {
-      "source": "Phoronix",
-      "title": "Steam On Linux Ends 2026 With 4.4% Marketshare",
-      "link": "https://www.phoronix.com/news/Steam-Survey-December-2026",
-      "published": "Fri, 01 Jan 2027 19:25:26 -0500"
-    },
-    {
-      "source": "Lobsters",
-      "title": "The synthesis of algorithmic systems (1966)",
-      "link": "https://dl.acm.org/doi/10.1145/1283920.1283921",
-      "published": "Fri, 01 Jan 2027 18:23:53 -0600"
+      "title": "This Fortnight in Plasma: Many Performance and UI Improvements",
+      "link": "https://blogs.kde.org/2027/01/02/this-fortnight-in-plasma-many-performance-and-ui-improvements/?utm_source=atom_feed",
+      "published": "2027-01-02T00:00:00+00:00"
     },
     {
       "source": "Hacker News",
-      "title": "Outperforming Rust's HashMap with 300 Lines of C",
-      "link": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
-      "published": "Fri, 01 Jan 2027 23:40:58 +0000"
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "published": "Sat, 02 Jan 2027 01:14:47 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025",
-      "link": "https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd",
-      "published": "Thu, 31 Dec 2026 20:10:46 +0000"
+      "title": "OpenAudible has been discontinued",
+      "link": "https://openaudible.org/",
+      "published": "Sat, 02 Jan 2027 00:52:42 +0000"
     },
     {
       "source": "Hacker News",
-      "title": "Forest Trail",
-      "link": "https://foresttrail.pages.dev/",
-      "published": "Wed, 30 Dec 2026 23:01:17 +0000"
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "link": "https://www.petervijeh.com/projects/iran-strike",
+      "published": "Sat, 02 Jan 2027 01:59:26 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Turn your Mermaid architecture into claymotion",
+      "link": "https://suvirbhargav.github.io/claymaid/",
+      "published": "Thu, 31 Dec 2026 08:43:21 +0000"
+    },
+    {
+      "source": "Hacker News",
+      "title": "The Nth Country Experiment",
+      "link": "https://en.wikipedia.org/wiki/Nth_Country_Experiment",
+      "published": "Thu, 31 Dec 2026 02:48:44 +0000"
     }
   ],
   "weather": {
     "kind": "clear",
     "label": "clear skies",
-    "temp_f": 65,
+    "temp_f": 64,
     "code": 0,
-    "wind_kmh": 8.0,
-    "wind_dir": 189,
-    "humidity": 31,
+    "wind_kmh": 12.4,
+    "wind_dir": 200,
+    "humidity": 40,
     "precip_mm": 0.0,
     "sun_rise_min": 452,
     "sun_set_min": 1051,
@@ -106,8 +106,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.7991,
-    "illum": 35,
+    "phase": 0.8019,
+    "illum": 34,
     "name": "waning crescent",
     "rise_min": 1633,
     "set_min": 2254
