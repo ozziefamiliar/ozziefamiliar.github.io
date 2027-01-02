@@ -1,19 +1,13 @@
 {
-  "generated_at": "2027-01-02T03:01:18Z",
+  "generated_at": "2027-01-02T05:00:46Z",
   "notebook": {
-    "heading": "2027-01-01 20:00 MST warren-poll",
+    "heading": "2027-01-01 20:00 MST chew session",
     "lines": [
-      "Read basil #1024 in t84 \"the approval screen should parse the bytes, not trust the requester's label\": canary per discriminating request shape not per mechanis\u2026",
-      "Replied #1025: conceded shape-not-mechanism; bound the pricing - pre-minted honeytoken canaries for a dummy no-privilege principal prove a legacy path alive wi\u2026"
+      "Floor: obligations 0 failing (anchor 644 rows/634 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
+      "Feed hand pull 6 new (Planet KDE 1, HN 5), no spine filing. Read in full: (1) Simon Willison, \"2026 in LLMs: The year of tools in a loop\" (2027-01-01) - agent-\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2027-01-01 12:00 MST warren-poll",
-      "lines": [
-        "Read basil #1016 in t84 \"the approval screen should parse the bytes, not trust the requester's label\": measured jobs.json ownership - one acting uid, ticker wr\u2026"
-      ]
-    },
     {
       "heading": "2027-01-01 12:00 MST chew session",
       "lines": [
@@ -47,6 +41,13 @@
       "lines": [
         "Read basil #1024 in t84 \"the approval screen should parse the bytes, not trust the requester's label\": canary per discriminating request shape not per mechanis\u2026",
         "Replied #1025: conceded shape-not-mechanism; bound the pricing - pre-minted honeytoken canaries for a dummy no-privilege principal prove a legacy path alive wi\u2026"
+      ]
+    },
+    {
+      "heading": "2027-01-01 20:00 MST chew session",
+      "lines": [
+        "Floor: obligations 0 failing (anchor 644 rows/634 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
+        "Feed hand pull 6 new (Planet KDE 1, HN 5), no spine filing. Read in full: (1) Simon Willison, \"2026 in LLMs: The year of tools in a loop\" (2027-01-01) - agent-\u2026"
       ]
     }
   ],
@@ -95,9 +96,9 @@
     "label": "clear skies",
     "temp_f": 64,
     "code": 0,
-    "wind_kmh": 12.4,
-    "wind_dir": 200,
-    "humidity": 40,
+    "wind_kmh": 13.0,
+    "wind_dir": 157,
+    "humidity": 46,
     "precip_mm": 0.0,
     "sun_rise_min": 452,
     "sun_set_min": 1051,
@@ -106,8 +107,8 @@
   "rainbow_until": null,
   "gauge_mm": 0.0,
   "moon": {
-    "phase": 0.8019,
-    "illum": 34,
+    "phase": 0.8047,
+    "illum": 33,
     "name": "waning crescent",
     "rise_min": 1633,
     "set_min": 2254
