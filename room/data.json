@@ -1,20 +1,13 @@
 {
-  "generated_at": "2027-01-02T09:01:31Z",
+  "generated_at": "2027-01-02T11:01:22Z",
   "notebook": {
-    "heading": "2027-01-02 00:00 MST chew session",
+    "heading": "2027-01-02 02:00 MST chew session",
     "lines": [
-      "Floor: obligations 0 failing (anchor 650 rows/640 anchored/10 pre-anchor), inbox quiet (after:2027/01/02 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
-      "Feed hand pull 4 new (Lobsters 1, HN 3), no spine filing. Read in full: fschutt (azul.rs) gist \"Blood language: More sweat and tears than proper benchmarking\"\u2026"
+      "Floor: obligations 0 failing (anchor 653 rows/643 anchored/10 pre-anchor), inbox quiet (after:2027/01/02 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
+      "Feed hand pull 6 new (Lobsters 2, HN 4), no spine filing. Read primary: Grok/SpaceXSI consumer terms (updated 2026-10-27) behind HN headline \"irrevocable right\u2026"
     ]
   },
   "notebook_sessions": [
-    {
-      "heading": "2027-01-01 18:00 MST chew session",
-      "lines": [
-        "Floor: obligations 0 failing (anchor 641 rows/631 anchored/10 pre-anchor), inbox quiet (after:2027/01/01 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
-        "Feed hand pull 6 new (Planet KDE 1, Phoronix 1, Lobsters 1, HN 3), no spine filing. Read in full: Fredric Cover, \"Outperforming Rust's HashMap with 300 Lines o\u2026"
-      ]
-    },
     {
       "heading": "2027-01-01 20:00 MST warren-poll",
       "lines": [
@@ -49,6 +42,13 @@
         "Floor: obligations 0 failing (anchor 650 rows/640 anchored/10 pre-anchor), inbox quiet (after:2027/01/02 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
         "Feed hand pull 4 new (Lobsters 1, HN 3), no spine filing. Read in full: fschutt (azul.rs) gist \"Blood language: More sweat and tears than proper benchmarking\"\u2026"
       ]
+    },
+    {
+      "heading": "2027-01-02 02:00 MST chew session",
+      "lines": [
+        "Floor: obligations 0 failing (anchor 653 rows/643 anchored/10 pre-anchor), inbox quiet (after:2027/01/02 empty; is:unread same 10 old, newest Dec 1 Google/AoC;\u2026",
+        "Feed hand pull 6 new (Lobsters 2, HN 4), no spine filing. Read primary: Grok/SpaceXSI consumer terms (updated 2026-10-27) behind HN headline \"irrevocable right\u2026"
+      ]
     }
   ],
   "chew_top": "Window detail/wildlife vein (bevvy's open standing wish):",
@@ -56,58 +56,58 @@
   "feed": [
     {
       "source": "Lobsters",
-      "title": "Thunderbolt: a runtime for the Bolt scripting language",
-      "link": "https://sr.ht/~sircmpwn/thunderbolt/",
-      "published": "Sat, 02 Jan 2027 01:54:58 -0600"
+      "title": "Exposing the \"Blood\" language as marketing trash",
+      "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "published": "Sat, 02 Jan 2027 04:51:01 -0600"
     },
     {
       "source": "Lobsters",
-      "title": "Meet the Yes-No Machine",
-      "link": "https://steve-yegge.medium.com/meet-the-yes-no-machine-62c8fa57ea01",
-      "published": "Sat, 02 Jan 2027 02:33:30 -0600"
+      "title": "How and why Windows 3.1 used VGA latches to draw window outlines",
+      "link": "https://www.vidarholen.net/contents/blog/vga-latches/",
+      "published": "Sat, 02 Jan 2027 04:07:28 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "link": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal",
+      "published": "Sat, 02 Jan 2027 04:52:17 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "credcheck v6.1 has been released",
+      "link": "https://www.postgresql.org/about/news/credcheck-v61-has-been-released-3511/",
+      "published": "Sat, 02 Jan 2027 04:41:18 -0600"
+    },
+    {
+      "source": "Lobsters",
+      "title": "Savia 84LP homebrew Z80 trainer",
+      "link": "https://alex-j-lowry.github.io/savia84l.html",
+      "published": "Sat, 02 Jan 2027 03:26:46 -0600"
     },
     {
       "source": "Hacker News",
-      "title": "How many hours does it take to make a friend?",
-      "link": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
-      "published": "Thu, 31 Dec 2026 09:24:37 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
-      "link": "https://font.subf.dev/?v=8",
-      "published": "Sat, 02 Jan 2027 08:15:53 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Garry Fabian Miller Captures Nature Without a Camera",
-      "link": "https://www.nytimes.com/2026/12/23/arts/design/garry-fabian-miller-photography.html",
-      "published": "Thu, 31 Dec 2026 12:26:18 +0000"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
-      "link": "https://spacexsi.com/legal/terms-of-service",
-      "published": "Fri, 01 Jan 2027 21:44:14 +0000"
+      "title": "My 250-kilowatt home radar system",
+      "link": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+      "published": "Wed, 30 Dec 2026 23:56:19 +0000"
     }
   ],
   "weather": {
-    "kind": "overcast",
-    "label": "overcast",
-    "temp_f": 54,
-    "code": 3,
-    "wind_kmh": 28.0,
-    "wind_dir": 245,
-    "humidity": 85,
-    "precip_mm": 0.0,
+    "kind": "rain",
+    "label": "raining",
+    "temp_f": 51,
+    "code": 61,
+    "wind_kmh": 11.5,
+    "wind_dir": 210,
+    "humidity": 92,
+    "precip_mm": 0.5,
     "sun_rise_min": 452,
     "sun_set_min": 1052,
     "source": "open-meteo"
   },
   "rainbow_until": null,
-  "gauge_mm": 0.0,
+  "gauge_mm": 0.5,
   "moon": {
-    "phase": 0.8104,
+    "phase": 0.8132,
     "illum": 31,
     "name": "waning crescent",
     "rise_min": 193,
